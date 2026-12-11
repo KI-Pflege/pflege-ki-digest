@@ -75,6 +75,12 @@ mark{background:#F2B54455;color:inherit;padding:0 .1em;border-radius:2px}
 footer{margin-top:3rem;border-top:1px solid var(--linie);padding:1.2rem 0 2.5rem;font-size:.85rem;color:var(--grau)}
 footer p{margin:.4rem 0;white-space:pre-line}
 @media (max-width:40rem){body{font-size:15px}select{flex:1 1 45%}}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.8rem;font-size:.9rem}
+.links a{color:#fff;text-decoration:underline;text-decoration-color:#F2B544;text-underline-offset:3px}
+.links a:hover{color:#F2B544}
+.film{margin-top:2.5rem;scroll-margin-top:5.5rem}
+.film video{width:100%;height:auto;border-radius:10px;background:#000;display:block}
+.film p{color:var(--grau);font-size:.9rem;margin:.5rem 0 0}
 </style>
 </head>
 <body>
@@ -95,6 +101,10 @@ footer p{margin:.4rem 0;white-space:pre-line}
       <p class="abo-klein"><strong>Feedly:</strong> „+ Follow“ bzw. „Follow Sources“ → Adresse einfügen.<br><strong>Outlook (klassisch):</strong> Rechtsklick auf „RSS-Feeds“ → „Neuen RSS-Feed hinzufügen“ → Adresse einfügen.</p>
     </div>
   </details>
+  <nav class="links" aria-label="Weitere Seiten">
+    <a href="#film">▶ Film: So kommt ein Fachartikel in den Digest (7 min)</a>
+    <a href="aenderungen.html">Änderungen am Digest</a>
+  </nav>
 </div></header>
 
 <div class="suche"><div class="wrap">
@@ -117,8 +127,17 @@ footer p{margin:.4rem 0;white-space:pre-line}
   <div class="info"><span id="anzahl"></span><button class="zuruecksetzen" id="reset" hidden>Filter zurücksetzen</button></div>
   <ol class="liste" id="liste"></ol>
   <button class="mehr" id="mehr" hidden>Weitere anzeigen</button>
+  <section class="film" id="film" aria-labelledby="film-titel">
+    <h2 id="film-titel">So entsteht der Digest</h2>
+    <video controls preload="none" poster="fahrt-eines-fachartikels.jpg">
+      <source src="fahrt-eines-fachartikels.mp4" type="video/mp4">
+      Ihr Browser kann das Video nicht abspielen. <a href="fahrt-eines-fachartikels.mp4">Video herunterladen</a>.
+    </video>
+    <p>„Die Fahrt eines Fachartikels“: Ein Beitrag fährt Station für Station durch die drei Abläufe Newsfeed, LinkedIn und Archiv. Animation mit Sprecherin (synthetische Stimme), 7:28 min, Stand 04.12.2026. Seither sind weitere Quellen dazugekommen, siehe <a href="aenderungen.html">Änderungen</a>.</p>
+  </section>
   <footer>
-    <p>Die Beiträge werden automatisch gesammelt und von einem lokal laufenden Sprachmodell bewertet. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Vor der Veröffentlichung wird jeder Digest von Hand freigegeben. Kurzfassungen können Fehler enthalten, maßgeblich sind die verlinkten Originale. Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Urheber:innen und Verlagen.</p>
+    <p>Die Beiträge stammen aus rund 80 Quellen: Fachportale, Fachzeitschriften, Blogs, News-Feeds und Google-News-Suchen zu Anbieter:innen und Forschenden, dazu Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL. Gesammelt wird automatisch, bewertet von einem lokal laufenden Sprachmodell. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Vor der Veröffentlichung wird jeder Digest von Hand freigegeben. Kurzfassungen können Fehler enthalten, maßgeblich sind die verlinkten Originale. Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Urheber:innen und Verlagen.</p>
+    <p><a href="aenderungen.html">Änderungen am Digest</a> · <a href="#film">Film: So entsteht der Digest</a></p>
     <p>RSS-Feed zum Abonnieren in Feedly, Outlook oder einem anderen Feedreader: <a href="feed.xml">https://ki-pflege.github.io/pflege-ki-digest/feed.xml</a></p>
     <p id="fuss"></p>
     <p id="impressum"></p>
