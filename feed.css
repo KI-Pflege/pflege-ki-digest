@@ -1,0 +1,28 @@
+/* Lesbare Browser-Ansicht für feed.xml (Pflege-KI-Digest).
+   Feedreader ignorieren diese Datei; sie wirkt nur, wenn jemand feed.xml im Browser öffnet. */
+@namespace atom url(http://www.w3.org/2005/Atom);
+
+rss{display:block;margin:0;padding:0 0 3rem;background:#FBFCFC;color:#1D2328;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+channel{display:block;max-width:60rem;margin:0 auto;padding:0 1rem}
+channel *{display:none}
+
+channel::before{display:block;margin:0 -1rem 1.4rem;padding:1.8rem 1rem 1.3rem;background:#0F4C5C;color:#fff;border-bottom:5px solid #F2B544;font-size:.95rem;white-space:pre-line;
+  content:"RSS-FEED\A Pflege-KI-Digest\A\A Das ist die Feed-Datei zum Abonnieren. Kopiere die Adresse dieser Seite aus der Adresszeile und füge sie in Feedly oder Outlook ein. Neue Beiträge erscheinen dann automatisch dort.\A\A Zum Lesen und Suchen im Browser: ki-pflege.github.io/pflege-ki-digest/"}
+
+channel > description{display:block;color:#5B6670;margin:0 0 1rem;font-size:.95rem}
+
+item{display:block;background:#fff;border:1px solid #D5DCE0;border-radius:10px;padding:1rem 1.1rem;margin:0 0 .8rem}
+item > title{display:block;font-weight:700;font-size:1.05rem;line-height:1.35;color:#0F4C5C;margin-bottom:.3rem}
+item > description{display:block;white-space:pre-line;margin:.2rem 0 .5rem}
+item > link{display:block;font-size:.8rem;color:#5B6670;word-break:break-all}
+item > link::before{content:"Original: "}
+item > category{display:inline-block;font-size:.75rem;border:1px solid #0F4C5C;color:#0F4C5C;border-radius:4px;padding:.05rem .45rem;margin:.4rem .3rem 0 0}
+atom|link{display:none}
+
+@media (prefers-color-scheme:dark){
+  rss{background:#111A1D;color:#E3EAEC}
+  channel > description, item > link{color:#9AA9AF}
+  item{background:#172327;border-color:#2C3A3F}
+  item > title{color:#7FC4D4}
+  item > category{border-color:#7FC4D4;color:#7FC4D4}
+}

@@ -36,6 +36,12 @@ h1 a{color:inherit;text-decoration:none}
 .kopflinks{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.7rem;font-size:.9rem}
 .kopflinks a,.kopflinks button{color:#fff;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:#F2B544;text-underline-offset:3px}
 .kopflinks a:hover,.kopflinks button:hover{color:#F2B544}
+.sprache{position:absolute;top:0;right:0;display:flex;background:#0F4C5C;gap:0;border:1px solid rgba(255,255,255,.55);border-radius:6px;overflow:hidden;font-size:.82rem}
+.sprache a{color:#fff;text-decoration:none;padding:.2rem .6rem}
+.sprache a[aria-current]{background:#F2B544;color:#1D2328;font-weight:700}
+.sprache a:hover:not([aria-current]){background:rgba(255,255,255,.15)}
+.ue-hinweis{background:#FFF6DF;border:1px solid #F2B544;border-radius:6px;padding:.5rem .8rem;margin:0 0 .8rem;font-size:.88rem}
+@media (max-width:600px){.sprache{position:static;display:inline-flex;margin:0 0 .6rem}}
 @media (max-width:40rem){.netz{opacity:.18;width:60%}.logo{width:2.8rem;height:2.8rem}}
 /* Suchleiste */
 .suchleiste{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--linie);padding:.7rem 0;box-shadow:0 2px 6px #0000000d}
@@ -165,76 +171,77 @@ footer p{margin:.4rem 0;white-space:pre-line}
 </head>
 <body>
 <header><svg class="netz" viewBox="235 0 285 191" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" focusable="false"><g stroke="#FFFFFF" stroke-opacity=".22" stroke-width="1.5" fill="none"><line x1="407.5" y1="141.3" x2="413.5" y2="112.3"/><line x1="297.6" y1="51.4" x2="257.5" y2="87.6"/><line x1="273.5" y1="61.5" x2="257.5" y2="87.6"/><line x1="296.2" y1="95.4" x2="257.5" y2="87.6"/><line x1="363.1" y1="103.2" x2="377.0" y2="107.7"/><line x1="495.5" y1="169.3" x2="413.5" y2="112.3"/><line x1="273.5" y1="61.5" x2="289.4" y2="14.4"/><line x1="289.4" y1="14.4" x2="297.6" y2="51.4"/><line x1="481.1" y1="87.9" x2="413.5" y2="112.3"/><line x1="363.1" y1="103.2" x2="382.1" y2="21.7"/><line x1="377.0" y1="107.7" x2="382.1" y2="21.7"/><line x1="273.5" y1="61.5" x2="272.7" y2="144.0"/><line x1="407.5" y1="141.3" x2="495.5" y2="169.3"/><line x1="296.2" y1="95.4" x2="272.7" y2="144.0"/><line x1="296.2" y1="95.4" x2="297.6" y2="51.4"/><line x1="273.5" y1="61.5" x2="297.6" y2="51.4"/><line x1="377.0" y1="107.7" x2="407.5" y2="141.3"/><line x1="363.1" y1="103.2" x2="407.5" y2="141.3"/><line x1="481.1" y1="87.9" x2="495.5" y2="169.3"/><line x1="423.4" y1="18.8" x2="413.5" y2="112.3"/><line x1="272.7" y1="144.0" x2="257.5" y2="87.6"/><line x1="296.2" y1="95.4" x2="273.5" y2="61.5"/><line x1="363.1" y1="103.2" x2="413.5" y2="112.3"/><line x1="289.4" y1="14.4" x2="257.5" y2="87.6"/><line x1="377.0" y1="107.7" x2="413.5" y2="112.3"/><line x1="481.1" y1="87.9" x2="423.4" y2="18.8"/><line x1="423.4" y1="18.8" x2="382.1" y2="21.7"/><line x1="112.5" y1="94.6" x2="129.0" y2="74.7"/><line x1="129.0" y1="74.7" x2="125.0" y2="76.9"/><line x1="129.0" y1="74.7" x2="196.4" y2="81.4"/><line x1="129.0" y1="74.7" x2="229.5" y2="109.6"/><line x1="125.0" y1="76.9" x2="116.0" y2="39.3"/><line x1="112.5" y1="94.6" x2="125.0" y2="76.9"/><line x1="229.5" y1="109.6" x2="196.4" y2="81.4"/><line x1="129.0" y1="74.7" x2="116.0" y2="39.3"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.5"><circle cx="363.1" cy="103.2" r="4"/><circle cx="481.1" cy="87.9" r="3.5"/><circle cx="377.0" cy="107.7" r="4"/><circle cx="296.2" cy="95.4" r="3"/><circle cx="407.5" cy="141.3" r="3"/><circle cx="273.5" cy="61.5" r="3"/><circle cx="272.7" cy="144.0" r="5"/><circle cx="423.4" cy="18.8" r="3"/><circle cx="495.5" cy="169.3" r="4"/><circle cx="413.5" cy="112.3" r="5"/><circle cx="289.4" cy="14.4" r="3"/><circle cx="382.1" cy="21.7" r="3"/><circle cx="297.6" cy="51.4" r="3"/><circle cx="257.5" cy="87.6" r="3.5"/><circle cx="112.5" cy="94.6" r="3.5"/><circle cx="129.0" cy="74.7" r="3"/><circle cx="125.0" cy="76.9" r="5"/><circle cx="116.0" cy="39.3" r="5"/><circle cx="229.5" cy="109.6" r="5"/><circle cx="196.4" cy="81.4" r="5"/></g><circle cx="481.1" cy="87.9" r="5" fill="#F2B544" stroke="none"/><circle cx="413.5" cy="112.3" r="5" fill="#F2B544" stroke="none"/><circle cx="289.4" cy="14.4" r="5" fill="#F2B544" stroke="none"/></svg><div class="wrap">
-  <div class="marke"><svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Logo Pflege-KI-Digest"><rect width="300" height="300" fill="#0F4C5C"/><g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none"><line x1="150" y1="152" x2="92" y2="92"/><line x1="150" y1="152" x2="214" y2="82"/><line x1="150" y1="152" x2="232" y2="190"/><line x1="150" y1="152" x2="118" y2="226"/><line x1="150" y1="152" x2="68" y2="170"/><line x1="92" y1="92" x2="68" y2="170" opacity="0.45"/><line x1="214" y1="82" x2="232" y2="190" opacity="0.45"/><line x1="118" y1="226" x2="232" y2="190" opacity="0.45"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-width="8"><circle cx="92" cy="92" r="16"/><circle cx="214" cy="82" r="19"/><circle cx="232" cy="190" r="15"/><circle cx="118" cy="226" r="18"/><circle cx="68" cy="170" r="13"/></g><circle cx="150" cy="152" r="24" fill="#F2B544"/></svg> <div><p class="kicker">Datenbank</p>
+  <nav class="sprache" aria-label="Sprache / Language"><a href="?lang=de" lang="de" hreflang="de" data-sprache="de">Deutsch</a><a href="?lang=en" lang="en" hreflang="en" data-sprache="en">English</a></nav>
+  <div class="marke"><svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Logo Pflege-KI-Digest"><rect width="300" height="300" fill="#0F4C5C"/><g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none"><line x1="150" y1="152" x2="92" y2="92"/><line x1="150" y1="152" x2="214" y2="82"/><line x1="150" y1="152" x2="232" y2="190"/><line x1="150" y1="152" x2="118" y2="226"/><line x1="150" y1="152" x2="68" y2="170"/><line x1="92" y1="92" x2="68" y2="170" opacity="0.45"/><line x1="214" y1="82" x2="232" y2="190" opacity="0.45"/><line x1="118" y1="226" x2="232" y2="190" opacity="0.45"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-width="8"><circle cx="92" cy="92" r="16"/><circle cx="214" cy="82" r="19"/><circle cx="232" cy="190" r="15"/><circle cx="118" cy="226" r="18"/><circle cx="68" cy="170" r="13"/></g><circle cx="150" cy="152" r="24" fill="#F2B544"/></svg> <div><p class="kicker" data-t="kicker">Datenbank</p>
   <h1><a href="./">Pflege-KI-Digest</a></h1></div></div>
-  <p class="unterzeile">Alle veröffentlichten Beiträge zu KI in der Pflege: suchen wie in PubMed, filtern, zitieren und für Zotero exportieren. Jeder Eintrag mit Quelle, Veröffentlichungsdatum und Link zum Original.</p>
-  <p class="stand" id="stand">Lade Datenbank …</p>
-  <nav class="kopflinks" aria-label="Weitere Seiten">
-    <a href="?merkliste=1" id="ml-link">☆ Merkliste (<span id="ml-zahl">0</span>)</a>
-    <a href="#feeds">RSS-Feeds</a>
-    <a href="#hilfe">Hilfe zur Suche</a>
-    <a href="#film">▶ Film: So entsteht der Digest</a>
-    <a href="aenderungen.html">Änderungen</a>
+  <p class="unterzeile" data-t="unterzeile">Alle veröffentlichten Beiträge zu KI in der Pflege: suchen wie in PubMed, filtern, zitieren und für Zotero exportieren. Jeder Eintrag mit Quelle, Veröffentlichungsdatum und Link zum Original. Gesammelt aus rund 80 Quellen (Fachportale, Fachzeitschriften, Blogs, News) und Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL (EBSCO).</p>
+  <p class="stand" id="stand" data-t="stand">Lade Datenbank …</p>
+  <nav class="kopflinks" aria-label="Weitere Seiten" data-ta="kopflinks">
+    <a href="?merkliste=1" id="ml-link" data-t="ml-link">☆ Merkliste (<span id="ml-zahl">0</span>)</a>
+    <a href="#feeds" data-t="k-feeds">RSS-Feeds</a>
+    <a href="#hilfe" data-t="k-hilfe">Hilfe zur Suche</a>
+    <a href="#film" data-t="k-film">▶ Film: So entsteht der Digest</a>
+    <a href="aenderungen.html" data-t="k-aend">Änderungen</a>
   </nav>
 </div></header>
 
 <div class="suchleiste"><div class="wrap">
   <form class="suchzeile" id="suchform" role="search">
-    <label class="sr" for="term">Suchbegriffe</label>
+    <label class="sr" for="term" data-t="l-term">Suchbegriffe</label>
     <input type="search" id="term" autocomplete="off" placeholder="z. B. Sturz, Dokumentation[ti] AND Pflegeheim, &quot;large language model&quot;">
-    <button class="knopf voll" type="submit">Suchen</button>
+    <button class="knopf voll" type="submit" data-t="suchen">Suchen</button>
   </form>
   <div class="unterlinks">
-    <button type="button" class="linkknopf" id="erw-auf" aria-expanded="false" aria-controls="erweitert">Erweiterte Suche</button>
-    <a href="#hilfe">Hilfe</a>
-    <button type="button" class="linkknopf filterknopf" id="filter-auf" aria-expanded="false" aria-controls="filter">Filter</button>
+    <button type="button" class="linkknopf" id="erw-auf" aria-expanded="false" aria-controls="erweitert" data-t="erw">Erweiterte Suche</button>
+    <a href="#hilfe" data-t="hilfe">Hilfe</a>
+    <button type="button" class="linkknopf filterknopf" id="filter-auf" aria-expanded="false" aria-controls="filter" data-t="filter">Filter</button>
   </div>
   <div class="erweitert" id="erweitert" hidden>
-    <h2>Suche zusammenstellen</h2>
+    <h2 data-t="zusammen">Suche zusammenstellen</h2>
     <div id="bausteine"></div>
     <div class="knopfreihe">
-      <button type="button" class="knopf klein" id="bs-plus">+ Zeile</button>
-      <button type="button" class="knopf klein voll" id="bs-suchen">Suchen</button>
-      <button type="button" class="knopf klein" id="bs-leeren">Leeren</button>
+      <button type="button" class="knopf klein" id="bs-plus" data-t="zeile">+ Zeile</button>
+      <button type="button" class="knopf klein voll" id="bs-suchen" data-t="suchen">Suchen</button>
+      <button type="button" class="knopf klein" id="bs-leeren" data-t="leeren">Leeren</button>
     </div>
     <div class="vorschau" id="bs-vorschau" aria-live="polite"></div>
-    <h2>Suchverlauf</h2>
-    <p class="hinweis" id="verlauf-leer">Noch keine Suchen. Der Verlauf bleibt nur in diesem Browser.</p>
-    <table class="verlauf" id="verlauf" hidden><thead><tr><th>Suche</th><th>Treffer</th><th>Zeit</th><th></th></tr></thead><tbody></tbody></table>
-    <p><button type="button" class="linkknopf" id="verlauf-loeschen" hidden>Verlauf löschen</button></p>
+    <h2 data-t="verlauf">Suchverlauf</h2>
+    <p class="hinweis" id="verlauf-leer" data-t="verlauf-leer">Noch keine Suchen. Der Verlauf bleibt nur in diesem Browser.</p>
+    <table class="verlauf" id="verlauf" hidden><thead data-t="verlauf-kopf"><tr><th>Suche</th><th>Treffer</th><th>Zeit</th><th></th></tr></thead><tbody></tbody></table>
+    <p><button type="button" class="linkknopf" id="verlauf-loeschen" hidden data-t="verlauf-weg">Verlauf löschen</button></p>
   </div>
 </div></div>
 
 <main class="wrap">
   <div class="raster">
     <aside id="filter" aria-label="Filter">
-      <div class="filterkopf"><h2>Filter</h2><button type="button" class="linkknopf" id="filter-weg">Alle zurücksetzen</button></div>
-      <fieldset class="filtergruppe"><legend>Veröffentlicht</legend>
+      <div class="filterkopf"><h2 data-t="filter">Filter</h2><button type="button" class="linkknopf" id="filter-weg" data-t="alle-weg">Alle zurücksetzen</button></div>
+      <fieldset class="filtergruppe"><legend data-t="lg-pub">Veröffentlicht</legend>
         <div id="f-zeit"></div>
         <div class="datumfeld" id="f-eigen" hidden>
-          <label for="von">von</label><input type="date" id="von">
-          <label for="bis">bis</label><input type="date" id="bis">
+          <label for="von" data-t="von">von</label><input type="date" id="von">
+          <label for="bis" data-t="bis">bis</label><input type="date" id="bis">
         </div>
       </fieldset>
-      <fieldset class="filtergruppe"><legend>Art</legend><div id="f-typ"></div></fieldset>
+      <fieldset class="filtergruppe"><legend data-t="lg-art">Art</legend><div id="f-typ"></div></fieldset>
       <fieldset class="filtergruppe"><legend>Region</legend><div id="f-region"></div></fieldset>
-      <fieldset class="filtergruppe"><legend>Thema</legend><div id="f-thema"></div></fieldset>
-      <fieldset class="filtergruppe"><legend>Pflegebereich</legend><div id="f-bereich"></div></fieldset>
-      <fieldset class="filtergruppe"><legend>Weitere</legend><div id="f-extra"></div></fieldset>
-      <p class="hinweis">Themen und Pflegebereiche werden nach Stichwörtern zugeordnet, Art und Region vom Sprachmodell. Beides kann danebenliegen.</p>
+      <fieldset class="filtergruppe"><legend data-t="lg-thema">Thema</legend><div id="f-thema"></div></fieldset>
+      <fieldset class="filtergruppe"><legend data-t="lg-bereich">Pflegebereich</legend><div id="f-bereich"></div></fieldset>
+      <fieldset class="filtergruppe"><legend data-t="lg-weitere">Weitere</legend><div id="f-extra"></div></fieldset>
+      <p class="hinweis" data-t="f-hinweis">Themen und Pflegebereiche werden nach Stichwörtern zugeordnet, Art und Region vom Sprachmodell. Beides kann danebenliegen.</p>
     </aside>
 
     <section id="ergebnis" aria-live="polite"></section>
   </div>
 
-  <section class="abschnitt" id="feeds" aria-labelledby="feeds-titel">
+  <section class="abschnitt" id="feeds" aria-labelledby="feeds-titel" data-t="feeds">
     <h2 id="feeds-titel">RSS-Feeds abonnieren</h2>
     <p>Adresse kopieren und in Feedly, Outlook oder einem anderen Feedreader einfügen. Neue Beiträge erscheinen dann automatisch dort.</p>
     <ul class="feedliste" id="feedliste"></ul>
     <p class="hinweis"><strong>Feedly:</strong> „+ Follow“ bzw. „Follow Sources“ → Adresse einfügen. <strong>Outlook (klassisch):</strong> Rechtsklick auf „RSS-Feeds“ → „Neuen RSS-Feed hinzufügen“ → Adresse einfügen.</p>
   </section>
 
-  <section class="abschnitt hilfe" id="hilfe" aria-labelledby="hilfe-titel">
+  <section class="abschnitt hilfe" id="hilfe" aria-labelledby="hilfe-titel" data-t="hilfe-ab">
     <h2 id="hilfe-titel">Hilfe zur Suche</h2>
     <p>Die Suche funktioniert ähnlich wie in PubMed. Ohne Feldangabe wird in Titel, Kurzfassung, Schlagworten, Autor:innen, Zeitschrift/Quelle, DOI und PMID gesucht. Mehrere Wörter werden mit UND verknüpft. Groß- und Kleinschreibung spielt keine Rolle. Wörter ab fünf Buchstaben werden auch innerhalb längerer Wörter gefunden (<code>sturz</code> findet „Sturzrisiko“).</p>
     <table>
@@ -264,17 +271,17 @@ footer p{margin:.4rem 0;white-space:pre-line}
   </section>
 
   <section class="abschnitt film" id="film" aria-labelledby="film-titel">
-    <h2 id="film-titel">So entsteht der Digest</h2>
+    <h2 id="film-titel" data-t="film-titel">So entsteht der Digest</h2>
     <video controls preload="none" poster="fahrt-eines-fachartikels.jpg">
       <source src="fahrt-eines-fachartikels.mp4" type="video/mp4">
       Ihr Browser kann das Video nicht abspielen. <a href="fahrt-eines-fachartikels.mp4">Video herunterladen</a>.
     </video>
-    <p>„Die Fahrt eines Fachartikels“: Ein Beitrag fährt Station für Station durch die drei Abläufe Newsfeed, LinkedIn und Archiv. Animation mit Sprecherin (synthetische Stimme), 7:28 min, Stand 04.12.2026. Seither ist einiges dazugekommen, siehe <a href="aenderungen.html">Änderungen</a>.</p>
+    <p data-t="film-text">„Die Fahrt eines Fachartikels“: Ein Beitrag fährt Station für Station durch die drei Abläufe Newsfeed, LinkedIn und Archiv. Animation mit Sprecherin (synthetische Stimme), 7:28 min, Stand 04.12.2026. Seither ist einiges dazugekommen, siehe <a href="aenderungen.html">Änderungen</a>.</p>
   </section>
 
   <footer>
-    <p>Die Beiträge stammen aus rund 80 Quellen: Fachportale, Fachzeitschriften, Blogs, News-Feeds und Google-News-Suchen zu Anbieter:innen und Forschenden, dazu Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL. Gesammelt wird automatisch, bewertet von einem lokal laufenden Sprachmodell. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Bibliografische Angaben: <a href="https://openalex.org/">OpenAlex</a> (CC0).</p>
-    <p><a href="aenderungen.html">Änderungen am Digest</a> · <a href="#film">Film: So entsteht der Digest</a> · <a href="#feeds">RSS-Feeds</a></p>
+    <p data-t="fuss1">Die Beiträge stammen aus rund 80 Quellen: Fachportale, Fachzeitschriften, Blogs, News-Feeds und Google-News-Suchen zu Anbieter:innen und Forschenden, dazu Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL. Gesammelt wird automatisch, bewertet von einem lokal laufenden Sprachmodell. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Bibliografische Angaben: <a href="https://openalex.org/">OpenAlex</a> (CC0).</p>
+    <p data-t="fuss2"><a href="aenderungen.html">Änderungen am Digest</a> · <a href="#film">Film: So entsteht der Digest</a> · <a href="#feeds">RSS-Feeds</a></p>
     <p id="fuss"></p>
     <p id="impressum"></p>
   </footer>
@@ -284,16 +291,84 @@ footer p{margin:.4rem 0;white-space:pre-line}
 <script>
 (function () {
   'use strict';
+  // ---------- Sprache ----------
+  // ?lang=en schaltet auf Englisch; die Wahl bleibt im Browser gespeichert.
+  var EN = (function () {
+    var p = new URLSearchParams(location.search).get('lang');
+    try { if (p) localStorage.setItem('pkd-sprache', p === 'en' ? 'en' : 'de'); return (p || localStorage.getItem('pkd-sprache')) === 'en'; } catch (e) { return p === 'en'; }
+  })();
+  function L(de, en) { return EN ? en : de; }
+  var T_EN = {
+ "kicker": "Database",
+ "unterzeile": "All published entries on AI in nursing: search like in PubMed, filter, cite and export to Zotero. Every entry with source, publication date and a link to the original. Collected from around 80 sources (specialist portals, journals, blogs, news) and literature searches in PubMed, Europe PMC, OpenAlex and CINAHL (EBSCO). The digest itself is written in German; summaries and keywords are machine-translated.",
+ "stand": "Loading database …",
+ "ml-link": "☆ Saved list (<span id=\"ml-zahl\">0</span>)",
+ "k-feeds": "RSS feeds",
+ "k-hilfe": "Search help",
+ "k-film": "▶ Film: how the digest is made (German)",
+ "k-aend": "Changes (German)",
+ "l-term": "Search terms",
+ "suchen": "Search",
+ "erw": "Advanced search",
+ "hilfe": "Help",
+ "filter": "Filters",
+ "zusammen": "Build your search",
+ "zeile": "+ Row",
+ "leeren": "Clear",
+ "verlauf": "Search history",
+ "verlauf-leer": "No searches yet. The history is kept in this browser only.",
+ "verlauf-kopf": "<tr><th>Search</th><th>Results</th><th>Time</th><th></th></tr>",
+ "verlauf-weg": "Clear history",
+ "alle-weg": "Reset all",
+ "lg-pub": "Published",
+ "von": "from",
+ "bis": "to",
+ "lg-art": "Type",
+ "lg-thema": "Topic",
+ "lg-bereich": "Care setting",
+ "lg-weitere": "More",
+ "f-hinweis": "Topics and care settings are assigned by keywords, type and region by the language model. Both can be wrong.",
+ "feeds": "\n    <h2 id=\"feeds-titel\">Subscribe to RSS feeds</h2>\n    <p>Copy the address and paste it into Feedly, Outlook or another feed reader. New entries then appear there automatically. These English feeds show translated titles and summaries; entries without a translation appear in German.</p>\n    <ul class=\"feedliste\" id=\"feedliste\"></ul>\n    <p class=\"hinweis\"><strong>Feedly:</strong> “+ Follow” or “Follow Sources” → paste the address. <strong>Outlook (classic):</strong> right-click “RSS Feeds” → “Add a New RSS Feed” → paste the address.</p>\n  ",
+ "hilfe-ab": "\n    <h2 id=\"hilfe-titel\">Search help</h2>\n    <p>Searching works much like PubMed. Without a field tag, the search covers title, summary, keywords, authors, journal/source, DOI and PMID, in German and in the English translation. Several words are combined with AND. Upper and lower case do not matter. Words of five letters or more are also found inside longer words (<code>nurse</code> finds “nurses”).</p>\n    <table>\n      <thead><tr><th>Input</th><th>Meaning</th></tr></thead>\n      <tbody>\n        <tr><td><code>delirium nursing</code></td><td>both terms (AND)</td></tr>\n        <tr><td><code>delir OR delirium</code></td><td>either term</td></tr>\n        <tr><td><code>chatbot NOT students</code></td><td>without the second term</td></tr>\n        <tr><td><code>(falls OR \"pressure injury\") AND \"nursing home\"</code></td><td>brackets set the order; AND binds more strongly than OR</td></tr>\n        <tr><td><code>\"early warning score\"</code></td><td>exact phrase</td></tr>\n        <tr><td><code>document*</code></td><td>word beginning (truncation)</td></tr>\n        <tr><td><code>sepsis[ti]</code></td><td>title only</td></tr>\n        <tr><td><code>sepsis[tiab]</code></td><td>title and summary</td></tr>\n        <tr><td><code>Müller[au]</code></td><td>author (where known)</td></tr>\n        <tr><td><code>JMIR[ta]</code></td><td>journal or source</td></tr>\n        <tr><td><code>delirium[kw]</code></td><td>keyword</td></tr>\n        <tr><td><code>ethics[th]</code>, <code>intensive[pb]</code></td><td>topic, care setting</td></tr>\n        <tr><td><code>study[pt]</code></td><td>type of entry (study, preprint, report …)</td></tr>\n        <tr><td><code>AT[region]</code></td><td>region (AT, DE, CH, DACH, international)</td></tr>\n        <tr><td><code>2026/11:2026/12[dp]</code></td><td>publication period (also <code>2026[dp]</code> or <code>2026/11/15:2026/12/01[dp]</code>)</td></tr>\n        <tr><td><code>10.2196/101826[doi]</code>, <code>43167147[pmid]</code></td><td>DOI or PubMed ID</td></tr>\n      </tbody>\n    </table>\n    <p><strong>Synonyms:</strong> common terms are searched in both languages, e.g. <code>falls</code> also as “Sturz”, <code>pressure injury</code> also as “Dekubitus”, <code>AI</code> also as “KI”. “Search details” above the results shows exactly how the search was run. A term in quotation marks is searched without additions.</p>\n    <p><strong>Export:</strong> tick results (or all) and save them under “Export” as CSV (Excel), RIS (Zotero, Citavi, EndNote) or BibTeX. In Zotero: File → Import. The saved list is kept in this browser only.</p>\n    <p class=\"hinweis\">Authors, journal, DOI, PMID and “free full text” come from OpenAlex and are missing for news items and for articles OpenAlex does not (yet) know. The summaries are generated automatically in German, then machine-translated into English by Claude (Anthropic). They are not abstracts; the original is always authoritative.</p>\n  ",
+ "film-titel": "How the digest is made",
+ "film-text": "“Die Fahrt eines Fachartikels” (The journey of a journal article): an entry travels station by station through the three workflows newsfeed, LinkedIn and archive. Animation with German narration (synthetic voice), 7:28 min, as of 4 December 2026. More has been added since, see <a href=\"aenderungen.html\">changes</a> (German).",
+ "fuss1": "The entries come from around 80 sources: specialist portals, journals, blogs, news feeds and Google News searches on providers and researchers, plus literature searches in PubMed, Europe PMC, OpenAlex and CINAHL. Collection is automatic; a locally running language model rates the entries. Since 23 November 2026 the German summaries have been written by Claude (Anthropic), older ones by the local model. English titles, summaries and keywords are machine-translated by Claude. Bibliographic data: <a href=\"https://openalex.org/\">OpenAlex</a> (CC0).",
+ "fuss2": "<a href=\"aenderungen.html\">Changes to the digest</a> (German) · <a href=\"#film\">Film: how the digest is made</a> · <a href=\"#feeds\">RSS feeds</a>"
+};
+  // Feste Texte der Seite übersetzen und Sprachumschalter einrichten
+  (function () {
+    if (EN) {
+      document.documentElement.lang = 'en';
+      Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (el) {
+        var v = T_EN[el.getAttribute('data-t')]; if (v != null) el.innerHTML = v;
+      });
+      var t = document.getElementById('term');
+      t.placeholder = 'e.g. falls, documentation[ti] AND "nursing home", "large language model"';
+      document.querySelector('.kopflinks').setAttribute('aria-label', 'More pages');
+      document.getElementById('ml-link').href = '?lang=en&merkliste=1';
+      document.title = 'Database · Pflege-KI-Digest';
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('[data-sprache]'), function (a) {
+      var ziel = a.getAttribute('data-sprache');
+      if ((ziel === 'en') === EN) a.setAttribute('aria-current', 'true');
+      var p = new URLSearchParams(location.search); p.set('lang', ziel);
+      a.href = '?' + p.toString() + location.hash;
+      a.addEventListener('click', function () { try { localStorage.setItem('pkd-sprache', ziel); } catch (e) {} });
+    });
+  })();
+
+  var LOC = EN ? 'en-GB' : 'de-AT';
   // ---------- Grundlagen ----------
-  var REGIONEN = { AT: 'Österreich', DE: 'Deutschland', CH: 'Schweiz', DACH: 'DACH', international: 'International' };
-  var ZEITEN = [['', 'Gesamter Zeitraum'], ['7', 'Letzte 7 Tage'], ['30', 'Letzte 30 Tage'], ['90', 'Letzte 3 Monate'], ['365', 'Letztes Jahr'], ['eigen', 'Eigener Zeitraum']];
-  var EXTRAS = [['lesetipp', '★ Lesetipp (Nutzwert ab 4)', function (e) { return e.n >= 4; }],
-    ['frei', 'Volltext frei zugänglich', function (e) { return !!e.fz; }],
-    ['doi', 'Mit DOI oder PMID', function (e) { return !!(e.doi || e.pmid); }],
-    ['archiv', 'Aus dem Archiv nachgereicht', function (e) { return !!e.a; }]];
-  var SORT = [['rel', 'Beste Übereinstimmung'], ['pub', 'Veröffentlicht: neueste zuerst'], ['pubalt', 'Veröffentlicht: älteste zuerst'],
-    ['digest', 'Im Digest: neueste zuerst'], ['nutz', 'Nutzwert'], ['titel', 'Titel A–Z'], ['autor', 'Erstautor:in A–Z']];
-  var MONATE = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  var REGIONEN = EN ? { AT: 'Austria', DE: 'Germany', CH: 'Switzerland', DACH: 'DACH', international: 'International' }
+    : { AT: 'Österreich', DE: 'Deutschland', CH: 'Schweiz', DACH: 'DACH', international: 'International' };
+  var ZEITEN = [['', L('Gesamter Zeitraum', 'All dates')], ['7', L('Letzte 7 Tage', 'Last 7 days')], ['30', L('Letzte 30 Tage', 'Last 30 days')], ['90', L('Letzte 3 Monate', 'Last 3 months')], ['365', L('Letztes Jahr', 'Last year')], ['eigen', L('Eigener Zeitraum', 'Custom range')]];
+  var EXTRAS = [['lesetipp', L('★ Lesetipp (Nutzwert ab 4)', '★ Reading tip (usefulness 4+)'), function (e) { return e.n >= 4; }],
+    ['frei', L('Volltext frei zugänglich', 'Free full text'), function (e) { return !!e.fz; }],
+    ['doi', L('Mit DOI oder PMID', 'With DOI or PMID'), function (e) { return !!(e.doi || e.pmid); }],
+    ['archiv', L('Aus dem Archiv nachgereicht', 'Added from the archive'), function (e) { return !!e.a; }]];
+  var SORT = [['rel', L('Beste Übereinstimmung', 'Best match')], ['pub', L('Veröffentlicht: neueste zuerst', 'Published: newest first')], ['pubalt', L('Veröffentlicht: älteste zuerst', 'Published: oldest first')],
+    ['digest', L('Im Digest: neueste zuerst', 'In digest: newest first')], ['nutz', L('Nutzwert', 'Usefulness')], ['titel', L('Titel A–Z', 'Title A–Z')], ['autor', L('Erstautor:in A–Z', 'First author A–Z')]];
+  var MONATE = EN ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'] : ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
   var SYNONYME = [
     ['ki', 'künstliche intelligenz', 'ai', 'artificial intelligence'],
     ['maschinelles lernen', 'machine learning'],
@@ -328,12 +403,15 @@ footer p{margin:.4rem 0;white-space:pre-line}
     ['deutschland', 'germany', 'german'],
     ['schweiz', 'switzerland', 'swiss']
   ];
-  var FELDER = {
+  var FELDER = EN ? {
+    ti: 'Title', tiab: 'Title/summary', au: 'Author', ta: 'Journal/source', kw: 'Keyword', th: 'Topic', pb: 'Care setting',
+    pt: 'Type', region: 'Region', dp: 'Published', doi: 'DOI', pmid: 'PMID', alle: 'All fields'
+  } : {
     ti: 'Titel', tiab: 'Titel/Kurzfassung', au: 'Autor:in', ta: 'Zeitschrift/Quelle', kw: 'Schlagwort', th: 'Thema', pb: 'Pflegebereich',
     pt: 'Art', region: 'Region', dp: 'Veröffentlicht', doi: 'DOI', pmid: 'PMID', alle: 'Alle Felder'
   };
   var FELD_ALIAS = { title: 'ti', tw: 'tiab', ab: 'tiab', author: 'au', jour: 'ta', so: 'ta', journal: 'ta', quelle: 'ta', mh: 'kw', sw: 'kw',
-    thema: 'th', bereich: 'pb', ty: 'pt', typ: 'pt', art: 'pt', rg: 'region', pdat: 'dp', datum: 'dp', all: 'alle', af: 'alle' };
+    thema: 'th', topic: 'th', bereich: 'pb', setting: 'pb', ty: 'pt', typ: 'pt', art: 'pt', rg: 'region', pdat: 'dp', datum: 'dp', all: 'alle', af: 'alle' };
   var STOP = {};
   ('der die das und oder für mit von zur zum ein eine einer eines den dem des auf aus bei als auch sich wie wird werden wurde ist sind nicht zu im in an the and of for with to on by from a an or as is are was were be this that these using based study studie analysis via its their into among between ki ai artificial intelligence künstliche pflege nursing nurse nurses care health').split(' ').forEach(function (w) { STOP[w] = 1; });
 
@@ -348,7 +426,15 @@ footer p{margin:.4rem 0;white-space:pre-line}
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function norm(s) { return String(s || '').toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
   function dt(iso) { var d = new Date(iso); return isNaN(d) ? null : d; }
-  function datum(iso) { var d = dt(iso); return d ? d.toLocaleDateString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Vienna' }) : ''; }
+  function datum(iso) { var d = dt(iso); return d ? d.toLocaleDateString(LOC, EN ? { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Europe/Vienna' } : { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Vienna' }) : ''; }
+  // Inhalte in der gewählten Sprache (englisch nur, wo eine Übersetzung vorliegt)
+  function hatEn(e) { return !!(e.en && e.en.z); }
+  function TI(e) { return EN && e.en && e.en.t ? e.en.t : e.t; }
+  function ZF(e) { return EN && hatEn(e) ? e.en.z : e.z; }
+  function SW(e) { return EN && hatEn(e) && e.en.s && e.en.s.length ? e.en.s : e.s; }
+  function TH(t) { return EN ? ((info.themen_en || {})[t] || t) : t; }
+  function BE(b) { return EN ? ((info.bereiche_en || {})[b] || b) : b; }
+  function TY(t) { return EN ? ((info.typen_en || {})[t] || t) : t; }
   // Veröffentlichungsdatum: Online-Datum. Liegt das gelieferte Datum deutlich nach der Aufnahme in den Digest,
   // ist es ein Heftdatum: dann gilt das OpenAlex-Datum, sonst zum Sortieren das Digest-Datum.
   function pubIso(e) { return e._pubIso !== undefined ? e._pubIso : pubBerechnen(e); }
@@ -362,20 +448,20 @@ footer p{margin:.4rem 0;white-space:pre-line}
   }
   function pubAnzeige(e) {
     var p = pubIso(e);
-    if (p) return '<strong>' + datum(p) + '</strong>' + (e._heft ? ' (Heft ' + datum(e._heft) + ')' : '');
-    if (e._heft) return '<strong>Heft ' + datum(e._heft) + '</strong> (online bereits erschienen)';
-    return '<strong>unbekannt</strong>';
+    if (p) return '<strong>' + datum(p) + '</strong>' + (e._heft ? ' (' + L('Heft', 'issue') + ' ' + datum(e._heft) + ')' : '');
+    if (e._heft) return '<strong>' + L('Heft', 'Issue') + ' ' + datum(e._heft) + '</strong> (' + L('online bereits erschienen', 'already published online') + ')';
+    return '<strong>' + L('unbekannt', 'unknown') + '</strong>';
   }
   function vorWann(iso) {
     var d = dt(iso); if (!d) return '';
     var t = Math.floor((Date.now() - d.getTime()) / 864e5);
-    if (t < 1) return 'heute'; if (t === 1) return 'gestern'; if (t < 60) return 'vor ' + t + ' Tagen';
-    var m = Math.round(t / 30.4); if (m < 24) return 'vor ' + m + ' Monaten'; return 'vor ' + Math.round(t / 365) + ' Jahren';
+    if (t < 1) return L('heute', 'today'); if (t === 1) return L('gestern', 'yesterday'); if (t < 60) return L('vor ' + t + ' Tagen', t + ' days ago');
+    var m = Math.round(t / 30.4); if (m < 24) return L('vor ' + m + ' Monaten', m + ' months ago'); return L('vor ' + Math.round(t / 365) + ' Jahren', Math.round(t / 365) + ' years ago');
   }
   function meldung(text) { var m = $('meldung'); m.textContent = text; m.hidden = false; clearTimeout(meldung.t); meldung.t = setTimeout(function () { m.hidden = true; }, 2600); }
   function kopieren(text, ok) {
-    function fertig() { meldung(ok || 'Kopiert.'); }
-    function alt() { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); fertig(); } catch (e) { meldung('Kopieren nicht möglich.'); } t.remove(); }
+    function fertig() { meldung(ok || L('Kopiert.', 'Copied.')); }
+    function alt() { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); fertig(); } catch (e) { meldung(L('Kopieren nicht möglich.', 'Copying is not possible.')); } t.remove(); }
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(fertig, alt); else alt();
   }
   function fnv(s, seed) { var h = seed >>> 0; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h; }
@@ -408,14 +494,15 @@ footer p{margin:.4rem 0;white-space:pre-line}
   function vorbereiten(e) {
     e.s = e.s || []; e.k = e.k || []; e.b = e.b || []; e.au = e.au || null;
     if (!e.id) e.id = kennung(e.l);
-    e._ti = norm(e.t);
-    e._ab = norm(e.z);
-    e._kw = norm(e.s.join(' | '));
+    var en = e.en || {};
+    e._ti = norm(e.t + (en.t ? ' | ' + en.t : ''));
+    e._ab = norm(e.z + (en.z ? ' | ' + en.z : ''));
+    e._kw = norm(e.s.join(' | ') + (en.s ? ' | ' + en.s.join(' | ') : ''));
     e._au = norm((e.au || []).join(' | '));
     e._ta = norm(zeitschrift(e) + ' | ' + e.q);
-    e._th = norm(e.k.join(' | '));
-    e._pb = norm(e.b.join(' | '));
-    e._pt = norm(e.ty);
+    e._th = norm(e.k.join(' | ') + ' | ' + e.k.map(function (t) { return (info.themen_en || {})[t] || ''; }).join(' | '));
+    e._pb = norm(e.b.join(' | ') + ' | ' + e.b.map(function (t) { return (info.bereiche_en || {})[t] || ''; }).join(' | '));
+    e._pt = norm(e.ty + ' ' + ((info.typen_en || {})[e.ty] || ''));
     e._rg = norm(e.r + (['AT', 'DE', 'CH', 'DACH'].indexOf(e.r) >= 0 ? ' dach' : ''));
     e._id = norm((e.doi || '') + ' ' + (e.pmid || ''));
     e._pub = (dt(pubBerechnen(e)) || dt(e.d + 'T12:00:00Z') || new Date(0)).getTime();
@@ -609,9 +696,9 @@ footer p{margin:.4rem 0;white-space:pre-line}
     var v = lies('pkd-verlauf', []);
     $('verlauf').hidden = !v.length; $('verlauf-leer').hidden = !!v.length; $('verlauf-loeschen').hidden = !v.length;
     $('verlauf').querySelector('tbody').innerHTML = v.map(function (x, i) {
-      return '<tr><td><a href="?term=' + encodeURIComponent(x.term) + '" data-term="' + esc(x.term) + '">' + esc(x.term) + '</a></td><td class="n">' + x.n + '</td><td>' +
-        new Date(x.zeit).toLocaleString('de-AT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) +
-        '</td><td><button type="button" class="linkknopf" data-verlauf-und="' + i + '">mit UND</button> <button type="button" class="linkknopf" data-verlauf-oder="' + i + '">mit ODER</button></td></tr>';
+      return '<tr><td><a href="' + esc(url(Object.assign(neuerZustand(), { term: x.term }))) + '" data-term="' + esc(x.term) + '">' + esc(x.term) + '</a></td><td class="n">' + x.n + '</td><td>' +
+        new Date(x.zeit).toLocaleString(LOC, { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) +
+        '</td><td><button type="button" class="linkknopf" data-verlauf-und="' + i + '">' + L('mit UND', 'with AND') + '</button> <button type="button" class="linkknopf" data-verlauf-oder="' + i + '">' + L('mit ODER', 'with OR') + '</button></td></tr>';
     }).join('');
   }
 
@@ -631,6 +718,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
   function url(z) {
     z = z || zustand;
     var p = new URLSearchParams();
+    if (EN) p.set('lang', 'en');
     if (z.id) { p.set('id', z.id); return '?' + p.toString(); }
     if (z.merkliste) p.set('merkliste', '1');
     if (z.term) p.set('term', z.term);
@@ -648,7 +736,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     if (ersetzen) history.replaceState(null, '', u); else history.pushState(null, '', u);
     zeichne();
   }
-  function vollUrl(z) { return location.href.split(/[?#]/)[0] + url(z).replace(location.pathname, ''); }
+  function vollUrl(z) { var u = url(Object.assign(neuerZustand(), z)); return location.href.split(/[?#]/)[0] + (u.charAt(0) === '?' ? u : ''); }
 
   // ---------- Darstellung: Filter ----------
   function optionen(ziel, gruppe, werte, zaehlen, beschriftung) {
@@ -657,7 +745,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
       if (!n && !an) return '';
       return '<label class="option' + (n ? '' : ' leer') + '"><input type="checkbox" data-gruppe="' + gruppe + '" value="' + esc(w) + '"' + (an ? ' checked' : '') + '><span>' + esc(beschriftung ? beschriftung(w) : w) + '</span><span class="n">' + n + '</span></label>';
     }).join('');
-    $(ziel).innerHTML = html || '<p class="hinweis">keine</p>';
+    $(ziel).innerHTML = html || '<p class="hinweis">' + L('keine', 'none') + '</p>';
   }
   function zeichneFilter(basis) {
     function z(gruppe, test) { var l = basis.filter(function (e) { return passt(e, gruppe); }); return function (w) { return l.filter(function (e) { return test(e, w); }).length; }; }
@@ -665,19 +753,19 @@ footer p{margin:.4rem 0;white-space:pre-line}
       return '<label class="option"><input type="radio" name="zeit" value="' + x[0] + '"' + (zustand.zeit === x[0] ? ' checked' : '') + '><span>' + x[1] + '</span></label>';
     }).join('');
     $('f-eigen').hidden = zustand.zeit !== 'eigen'; $('von').value = zustand.von; $('bis').value = zustand.bis;
-    optionen('f-typ', 'typ', typen, z('typ', function (e, w) { return e.ty === w; }));
+    optionen('f-typ', 'typ', typen, z('typ', function (e, w) { return e.ty === w; }), TY);
     optionen('f-region', 'region', ['AT', 'DE', 'CH', 'DACH', 'international'], z('region', function (e, w) { return e.r === w; }), function (w) { return REGIONEN[w] || w; });
-    optionen('f-thema', 'thema', themen, z('thema', function (e, w) { return e.k.indexOf(w) >= 0; }));
-    optionen('f-bereich', 'bereich', bereiche, z('bereich', function (e, w) { return e.b.indexOf(w) >= 0; }));
+    optionen('f-thema', 'thema', themen, z('thema', function (e, w) { return e.k.indexOf(w) >= 0; }), TH);
+    optionen('f-bereich', 'bereich', bereiche, z('bereich', function (e, w) { return e.b.indexOf(w) >= 0; }), BE);
     var ze = z('extra', function (e, w) { for (var i = 0; i < EXTRAS.length; i++) if (EXTRAS[i][0] === w) return EXTRAS[i][2](e); return false; });
     optionen('f-extra', 'extra', EXTRAS.map(function (x) { return x[0]; }), ze, function (w) { for (var i = 0; i < EXTRAS.length; i++) if (EXTRAS[i][0] === w) return EXTRAS[i][1]; return w; });
   }
   function aktiveFilter() {
     var c = [];
-    ['typ', 'region', 'thema', 'bereich'].forEach(function (g) { zustand[g].forEach(function (w) { c.push([g, w, g === 'region' ? REGIONEN[w] || w : w]); }); });
+    ['typ', 'region', 'thema', 'bereich'].forEach(function (g) { zustand[g].forEach(function (w) { c.push([g, w, g === 'region' ? REGIONEN[w] || w : g === 'typ' ? TY(w) : g === 'thema' ? TH(w) : g === 'bereich' ? BE(w) : w]); }); });
     zustand.extra.forEach(function (w) { EXTRAS.forEach(function (x) { if (x[0] === w) c.push(['extra', w, x[1]]); }); });
     if (zustand.zeit) {
-      var t = zustand.zeit === 'eigen' ? 'Veröffentlicht ' + (zustand.von ? 'ab ' + datum(zustand.von) : '') + (zustand.bis ? ' bis ' + datum(zustand.bis) : '') : ZEITEN.filter(function (x) { return x[0] === zustand.zeit; })[0][1];
+      var t = zustand.zeit === 'eigen' ? L('Veröffentlicht ', 'Published ') + (zustand.von ? L('ab ', 'from ') + datum(zustand.von) : '') + (zustand.bis ? L(' bis ', ' to ') + datum(zustand.bis) : '') : ZEITEN.filter(function (x) { return x[0] === zustand.zeit; })[0][1];
       c.push(['zeit', '', t]);
     }
     return c;
@@ -688,34 +776,35 @@ footer p{margin:.4rem 0;white-space:pre-line}
     var teile = [];
     var j = zeitschrift(e);
     teile.push((j ? '<i>' + esc(j) + '</i>' : esc(e.q || '')) + '.');
-    teile.push('Veröffentlicht ' + pubAnzeige(e) + '.');
+    teile.push(L('Veröffentlicht ', 'Published ') + pubAnzeige(e) + '.');
     if (e.doi) teile.push('doi: ' + esc(e.doi) + '.');
     if (e.pmid) teile.push('PMID: ' + esc(e.pmid) + '.');
     return teile.join(' ');
   }
   function marken(e) {
     var m = [];
-    if (e.n >= 4) m.push('<span class="marke-t tipp">★ Lesetipp</span>');
-    m.push('<span class="marke-t">' + esc(e.ty || 'Beitrag') + '</span>');
-    if (e.ty === 'Preprint') m.push('<span class="marke-t pre">nicht begutachtet</span>');
+    if (e.n >= 4) m.push('<span class="marke-t tipp">★ ' + L('Lesetipp', 'Reading tip') + '</span>');
+    m.push('<span class="marke-t">' + esc(TY(e.ty) || L('Beitrag', 'Entry')) + '</span>');
+    if (e.ty === 'Preprint') m.push('<span class="marke-t pre">' + L('nicht begutachtet', 'not peer-reviewed') + '</span>');
     m.push('<span class="marke-t">' + esc(REGIONEN[e.r] || e.r || '') + '</span>');
-    if (e.fz) m.push('<span class="marke-t frei">frei zugänglich</span>');
-    if (e.a) m.push('<span class="marke-t">aus dem Archiv</span>');
+    if (e.fz) m.push('<span class="marke-t frei">' + L('frei zugänglich', 'free full text') + '</span>');
+    if (e.a) m.push('<span class="marke-t">' + L('aus dem Archiv', 'from the archive') + '</span>');
+    if (EN && !hatEn(e)) m.push('<span class="marke-t">German only</span>');
     return m.join('');
   }
   function kurz(t, n) { t = String(t || ''); if (t.length <= n) return t; var c = t.lastIndexOf(' ', n); return t.slice(0, c > n * 0.6 ? c : n) + ' …'; }
   function eintragHtml(e, nr, bs) {
     var a = autorenZeile(e, 6);
-    return '<li class="eintrag"><input type="checkbox" data-wahl="' + e.id + '" aria-label="Auswählen: ' + esc(kurz(e.t, 60)) + '"' + (auswahl[e.id] ? ' checked' : '') + '>' +
+    return '<li class="eintrag"><input type="checkbox" data-wahl="' + e.id + '" aria-label="' + L('Auswählen: ', 'Select: ') + esc(kurz(TI(e), 60)) + '"' + (auswahl[e.id] ? ' checked' : '') + '>' +
       '<span class="nr">' + nr + '</span><div>' +
-      '<h3><a href="?id=' + e.id + '" data-id="' + e.id + '">' + markiere(e.t, bs) + '</a></h3>' +
+      '<h3><a href="' + esc(url({ id: e.id })) + '" data-id="' + e.id + '">' + markiere(TI(e), bs) + '</a></h3>' +
       (a ? '<p class="autor">' + esc(a) + '</p>' : '') +
-      '<p class="zit">' + zitierzeile(e) + ' Im Digest vom ' + datum(e.d) + '.</p>' +
+      '<p class="zit">' + zitierzeile(e) + L(' Im Digest vom ', ' In the digest on ') + datum(e.d) + '.</p>' +
       '<div class="marken">' + marken(e) + '</div>' +
-      '<p class="schnipsel">' + markiere(kurz(e.z, 280), bs) + '</p>' +
+      '<p class="schnipsel">' + markiere(kurz(ZF(e), 280), bs) + '</p>' +
       '<p class="zeilenlinks"><a href="' + esc(e.l) + '" target="_blank" rel="noopener">Original ↗</a>' +
-      '<button type="button" class="linkknopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? '★ gemerkt' : '☆ merken') + '</button>' +
-      '<a href="?id=' + e.id + '#aehnliche" data-id="' + e.id + '" data-ziel="aehnliche">Ähnliche Artikel</a></p>' +
+      '<button type="button" class="linkknopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? L('★ gemerkt', '★ saved') : L('☆ merken', '☆ save')) + '</button>' +
+      '<a href="' + esc(url({ id: e.id })) + '#aehnliche" data-id="' + e.id + '" data-ziel="aehnliche">' + L('Ähnliche Artikel', 'Similar articles') + '</a></p>' +
       '</div></li>';
   }
   function sortiere(liste, schl) {
@@ -727,7 +816,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
       pubalt: function (a, b) { return a._pub - b._pub; },
       digest: function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : nachPub(a, b); },
       nutz: function (a, b) { return (b.n - a.n) || (b.rel - a.rel) || nachPub(a, b); },
-      titel: function (a, b) { return a.t.localeCompare(b.t, 'de'); },
+      titel: function (a, b) { return TI(a).localeCompare(TI(b), LOC); },
       autor: function (a, b) { var x = a.au && a.au[0] ? teileName(a.au[0]).nach : '\uffff', y = b.au && b.au[0] ? teileName(b.au[0]).nach : '\uffff'; return x.localeCompare(y, 'de') || nachPub(a, b); }
     }[s] || nachPub;
     return liste.sort(f);
@@ -748,36 +837,37 @@ footer p{margin:.4rem 0;white-space:pre-line}
     var ab = (zustand.seite - 1) * zustand.anzahl, sichtbar = liste.slice(ab, ab + zustand.anzahl);
     var anzahlAusgewaehlt = Object.keys(auswahl).length;
     var h = '';
-    if (zustand.merkliste) h += '<p class="zurueck"><a href="./" data-nav="start">← Zur Suche</a></p><h2 style="margin:.3rem 0 .6rem">Merkliste</h2>';
-    h += '<div class="werkzeug"><div class="trefferzahl"><strong>' + liste.length.toLocaleString('de-AT') + '</strong> ' + (liste.length === 1 ? 'Treffer' : 'Treffer') +
-      (zustand.term || aktiveFilter().length ? ' <span class="hinweis">von ' + basis.length + '</span>' : '') + '</div><div class="rechts">' +
-      '<label class="sr" for="sort">Sortierung</label><select id="sort">' + SORT.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === sort ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>' +
-      '<label class="sr" for="anzahl">Treffer pro Seite</label><select id="anzahl">' + [10, 20, 50, 100].map(function (n) { return '<option value="' + n + '"' + (n === zustand.anzahl ? ' selected' : '') + '>' + n + ' pro Seite</option>'; }).join('') + '</select>' +
-      '<div class="menue"><button type="button" class="knopf klein" data-menue="export" aria-expanded="false">Exportieren ▾</button><div id="m-export" hidden>' +
-      '<p>Was exportieren?</p><div class="wahl"><label><input type="radio" name="umfang" value="auswahl"' + (anzahlAusgewaehlt ? ' checked' : ' disabled') + '> Auswahl (' + anzahlAusgewaehlt + ')</label>' +
-      '<label><input type="radio" name="umfang" value="seite"' + (anzahlAusgewaehlt ? '' : ' checked') + '> Diese Seite (' + sichtbar.length + ')</label>' +
-      '<label><input type="radio" name="umfang" value="alle"> Alle Treffer (' + liste.length + ')</label></div>' +
+    if (zustand.merkliste) h += '<p class="zurueck"><a href="./" data-nav="start">' + L('← Zur Suche', '← Back to search') + '</a></p><h2 style="margin:.3rem 0 .6rem">' + L('Merkliste', 'Saved list') + '</h2>';
+    if (EN) h += '<p class="ue-hinweis">English view: titles, summaries and keywords are machine-translated from German (Claude, Anthropic). Entries marked “German only” have no translation yet. The original article is always authoritative.</p>';
+    h += '<div class="werkzeug"><div class="trefferzahl"><strong>' + liste.length.toLocaleString(LOC) + '</strong> ' + L('Treffer', liste.length === 1 ? 'result' : 'results') +
+      (zustand.term || aktiveFilter().length ? ' <span class="hinweis">' + L('von ', 'of ') + basis.length + '</span>' : '') + '</div><div class="rechts">' +
+      '<label class="sr" for="sort">' + L('Sortierung', 'Sort by') + '</label><select id="sort">' + SORT.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === sort ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>' +
+      '<label class="sr" for="anzahl">' + L('Treffer pro Seite', 'Results per page') + '</label><select id="anzahl">' + [10, 20, 50, 100].map(function (n) { return '<option value="' + n + '"' + (n === zustand.anzahl ? ' selected' : '') + '>' + n + L(' pro Seite', ' per page') + '</option>'; }).join('') + '</select>' +
+      '<div class="menue"><button type="button" class="knopf klein" data-menue="export" aria-expanded="false">' + L('Exportieren ▾', 'Export ▾') + '</button><div id="m-export" hidden>' +
+      '<p>' + L('Was exportieren?', 'What to export?') + '</p><div class="wahl"><label><input type="radio" name="umfang" value="auswahl"' + (anzahlAusgewaehlt ? ' checked' : ' disabled') + '> ' + L('Auswahl', 'Selection') + ' (' + anzahlAusgewaehlt + ')</label>' +
+      '<label><input type="radio" name="umfang" value="seite"' + (anzahlAusgewaehlt ? '' : ' checked') + '> ' + L('Diese Seite', 'This page') + ' (' + sichtbar.length + ')</label>' +
+      '<label><input type="radio" name="umfang" value="alle"> ' + L('Alle Treffer', 'All results') + ' (' + liste.length + ')</label></div>' +
       '<p>Format</p><div class="knoepfe"><button type="button" class="knopf klein" data-export="ris">RIS (Zotero)</button><button type="button" class="knopf klein" data-export="bib">BibTeX</button><button type="button" class="knopf klein" data-export="csv">CSV (Excel)</button></div></div></div>' +
-      '<button type="button" class="knopf klein" data-aktion="merken">' + (zustand.merkliste ? 'Aus Merkliste entfernen' : '☆ Merken') + '</button>' +
-      '<button type="button" class="knopf klein" data-aktion="link">Link zur Suche</button>' +
-      (zustand.merkliste ? '<button type="button" class="knopf klein" data-aktion="leeren">Merkliste leeren</button>' : '') +
+      '<button type="button" class="knopf klein" data-aktion="merken">' + (zustand.merkliste ? L('Aus Merkliste entfernen', 'Remove from list') : L('☆ Merken', '☆ Save')) + '</button>' +
+      '<button type="button" class="knopf klein" data-aktion="link">' + L('Link zur Suche', 'Link to this search') + '</button>' +
+      (zustand.merkliste ? '<button type="button" class="knopf klein" data-aktion="leeren">' + L('Merkliste leeren', 'Clear list') + '</button>' : '') +
       '</div></div>';
     var chips = aktiveFilter().map(function (c) { return '<button type="button" class="chip" data-weg="' + c[0] + '" data-wert="' + esc(c[1]) + '">' + esc(c[2]) + '</button>'; }).join('');
     h += '<div class="aktiv">' + chips + '</div>';
-    if (baum) h += '<details class="suchdetails"><summary>Suchdetails</summary><p>Gesucht wurde: <code>' + esc(alsText(baum, true)) + '</code></p></details>';
-    h += '<div class="auswahlzeile"><label><input type="checkbox" id="alle-waehlen"' + (sichtbar.length && sichtbar.every(function (e) { return auswahl[e.id]; }) ? ' checked' : '') + '> alle auf dieser Seite auswählen</label>' +
-      (anzahlAusgewaehlt ? '<span>' + anzahlAusgewaehlt + ' ausgewählt</span><button type="button" class="linkknopf" data-aktion="auswahl-weg">Auswahl aufheben</button>' : '') + '</div>';
+    if (baum) h += '<details class="suchdetails"><summary>' + L('Suchdetails', 'Search details') + '</summary><p>' + L('Gesucht wurde: ', 'Search run as: ') + '<code>' + esc(alsText(baum, true)) + '</code></p></details>';
+    h += '<div class="auswahlzeile"><label><input type="checkbox" id="alle-waehlen"' + (sichtbar.length && sichtbar.every(function (e) { return auswahl[e.id]; }) ? ' checked' : '') + '> ' + L('alle auf dieser Seite auswählen', 'select all on this page') + '</label>' +
+      (anzahlAusgewaehlt ? '<span>' + anzahlAusgewaehlt + L(' ausgewählt', ' selected') + '</span><button type="button" class="linkknopf" data-aktion="auswahl-weg">' + L('Auswahl aufheben', 'Clear selection') + '</button>' : '') + '</div>';
     if (!liste.length) {
-      h += '<p class="leer">' + (zustand.merkliste && !basis.length ? 'Die Merkliste ist leer. Mit „☆ merken“ bei einem Treffer kommt er hierher.' :
-        'Keine Treffer. Andere Schreibweise, ODER statt UND oder weniger Filter versuchen. ' + (aktiveFilter().length ? '<button type="button" class="linkknopf" id="filter-weg2">Filter zurücksetzen</button>' : '')) + '</p>';
+      h += '<p class="leer">' + (zustand.merkliste && !basis.length ? L('Die Merkliste ist leer. Mit „☆ merken“ bei einem Treffer kommt er hierher.', 'Your list is empty. Use “☆ save” on a result to add it here.') :
+        L('Keine Treffer. Andere Schreibweise, ODER statt UND oder weniger Filter versuchen. ', 'No results. Try another spelling, OR instead of AND, or fewer filters. ') + (aktiveFilter().length ? '<button type="button" class="linkknopf" id="filter-weg2">' + L('Filter zurücksetzen', 'Reset filters') + '</button>' : '')) + '</p>';
     } else {
       h += '<ol class="treffer">' + sichtbar.map(function (e, i) { return eintragHtml(e, ab + i + 1, bs); }).join('') + '</ol>';
-      if (seiten > 1) h += '<nav class="blaettern" aria-label="Seiten">' +
-        '<button type="button" class="knopf klein" data-seite="1"' + (zustand.seite === 1 ? ' disabled' : '') + '>« Erste</button>' +
-        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite - 1) + '"' + (zustand.seite === 1 ? ' disabled' : '') + '>‹ Zurück</button>' +
-        '<span>Seite <input type="number" id="seitennr" min="1" max="' + seiten + '" value="' + zustand.seite + '" aria-label="Seite"> von ' + seiten + '</span>' +
-        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite + 1) + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>Weiter ›</button>' +
-        '<button type="button" class="knopf klein" data-seite="' + seiten + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>Letzte »</button></nav>';
+      if (seiten > 1) h += '<nav class="blaettern" aria-label="' + L('Seiten', 'Pages') + '">' +
+        '<button type="button" class="knopf klein" data-seite="1"' + (zustand.seite === 1 ? ' disabled' : '') + '>' + L('« Erste', '« First') + '</button>' +
+        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite - 1) + '"' + (zustand.seite === 1 ? ' disabled' : '') + '>' + L('‹ Zurück', '‹ Previous') + '</button>' +
+        '<span>' + L('Seite', 'Page') + ' <input type="number" id="seitennr" min="1" max="' + seiten + '" value="' + zustand.seite + '" aria-label="' + L('Seite', 'Page') + '"> ' + L('von', 'of') + ' ' + seiten + '</span>' +
+        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite + 1) + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>' + L('Weiter ›', 'Next ›') + '</button>' +
+        '<button type="button" class="knopf klein" data-seite="' + seiten + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>' + L('Letzte »', 'Last »') + '</button></nav>';
     }
     $('ergebnis').innerHTML = h;
     return liste.length;
@@ -790,7 +880,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     alle.forEach(function (e) {
       var v = {};
       var add = function (w, g) { v[w] = (v[w] || 0) + g; };
-      woerter(e.t).forEach(function (w) { add(w, 2); });
+      woerter(e.t + ' ' + ((e.en || {}).t || '')).forEach(function (w) { add(w, 2); });
       e.s.forEach(function (s) { woerter(s).forEach(function (w) { add(w, 2); }); add('kw:' + norm(s), 2); });
       woerter(e.z).forEach(function (w) { add(w, 1); });
       e.k.forEach(function (t) { if (t !== 'Weitere Themen') add('th:' + t, 1.5); });
@@ -813,44 +903,47 @@ footer p{margin:.4rem 0;white-space:pre-line}
     }).filter(function (p) { return p[0] > 0.08; }).sort(function (p, q) { return q[0] - p[0]; }).slice(0, n).map(function (p) { return p[1]; });
   }
   function zeichneDetail(e) {
-    if (!e) { $('ergebnis').innerHTML = '<p class="zurueck"><a href="./" data-nav="start">← Zur Suche</a></p><p class="leer">Diesen Eintrag gibt es nicht (mehr). Vielleicht hat sich der Link geändert.</p>'; return; }
-    document.title = e.t + ' · Pflege-KI-Digest';
+    if (!e) { $('ergebnis').innerHTML = '<p class="zurueck"><a href="./" data-nav="start">' + L('← Zur Suche', '← Back to search') + '</a></p><p class="leer">' + L('Diesen Eintrag gibt es nicht (mehr). Vielleicht hat sich der Link geändert.', 'This entry does not exist (any more). The link may have changed.') + '</p>'; return; }
+    document.title = TI(e) + ' · Pflege-KI-Digest';
     var auList = e.au && e.au.length ? e.au.map(function (a) { return esc(a); }).join(', ') + (e.al ? ' et al.' : '') : '';
     var kenn = '';
     if (e.doi) kenn += '<dt>DOI</dt><dd><a href="https://doi.org/' + esc(e.doi) + '" target="_blank" rel="noopener">' + esc(e.doi) + '</a></dd>';
     if (e.pmid) kenn += '<dt>PMID</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/' + esc(e.pmid) + '/" target="_blank" rel="noopener">' + esc(e.pmid) + '</a></dd>';
     kenn += '<dt>Original</dt><dd><a href="' + esc(e.l) + '" target="_blank" rel="noopener">' + esc(e.l) + '</a></dd>';
-    if (e.ou && e.ou !== e.l) kenn += '<dt>Freier Volltext</dt><dd><a href="' + esc(e.ou) + '" target="_blank" rel="noopener">' + esc(e.ou) + '</a> <span class="hinweis">(laut OpenAlex)</span></dd>';
-    kenn += '<dt>Zeitschrift/Quelle</dt><dd>' + esc(zeitschrift(e) || e.q) + (zeitschrift(e) && e.q && e.q !== zeitschrift(e) ? '<br><span class="hinweis">gefunden über: ' + esc(e.q) + '</span>' : '') + '</dd>';
-    kenn += '<dt>Kennung</dt><dd>' + esc(e.id) + '</dd>';
+    if (e.ou && e.ou !== e.l) kenn += '<dt>' + L('Freier Volltext', 'Free full text') + '</dt><dd><a href="' + esc(e.ou) + '" target="_blank" rel="noopener">' + esc(e.ou) + '</a> <span class="hinweis">(' + L('laut OpenAlex', 'according to OpenAlex') + ')</span></dd>';
+    kenn += '<dt>' + L('Zeitschrift/Quelle', 'Journal/source') + '</dt><dd>' + esc(zeitschrift(e) || e.q) + (zeitschrift(e) && e.q && e.q !== zeitschrift(e) ? '<br><span class="hinweis">' + L('gefunden über: ', 'found via: ') + esc(e.q) + '</span>' : '') + '</dd>';
+    kenn += '<dt>' + L('Kennung', 'ID') + '</dt><dd>' + esc(e.id) + '</dd>';
     var ae = aehnliche(e, 6);
     var h = '<article class="detail">' +
-      '<p class="zurueck"><a href="' + esc(url(Object.assign({}, zustand, { id: '' }))) + '" data-nav="zurueck">← Zurück zu den Treffern</a></p>' +
+      '<p class="zurueck"><a href="' + esc(url(Object.assign({}, zustand, { id: '' }))) + '" data-nav="zurueck">' + L('← Zurück zu den Treffern', '← Back to results') + '</a></p>' +
       '<div class="marken">' + marken(e) + '</div>' +
-      '<h2>' + esc(e.t) + '</h2>' +
+      '<h2>' + esc(TI(e)) + '</h2>' + (EN && e.en && e.en.t ? '<p class="hinweis">' + L('', 'Original title: ') + esc(e.t) + '</p>' : '') +
       (auList ? '<p class="autor">' + auList + '</p>' : '') +
       '<p class="zit">' + zitierzeile(e) + '</p>' +
-      '<div class="datumbox"><div>Veröffentlicht<strong>' + (datum(pubIso(e)) || (e._heft ? 'Heft ' + datum(e._heft) : 'unbekannt')) + '</strong>' + (pubIso(e) ? esc(vorWann(pubIso(e))) + (e._heft ? ', Heft ' + datum(e._heft) : '') : (e._heft ? 'online bereits erschienen' : '')) + '</div>' +
-      '<div>Im Digest<strong>' + (e.seite ? '<a href="' + esc(e.seite) + '">' + datum(e.d) + '</a>' : datum(e.d)) + '</strong>' + (e.a ? 'aus dem Archiv nachgereicht' : 'als neuer Beitrag') + '</div>' +
-      '<div>Nutzwert<strong>' + (e.n || '–') + ' von 5</strong>' + (e.n >= 4 ? 'Lesetipp' : '&nbsp;') + '</div></div>' +
-      '<div class="knopfreihe"><a class="knopf voll" href="' + esc(e.l) + '" target="_blank" rel="noopener">Original öffnen ↗</a>' +
-      '<button type="button" class="knopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? '★ gemerkt' : '☆ merken') + '</button>' +
-      '<button type="button" class="knopf" data-zitieren="' + e.id + '">Zitieren</button>' +
+      '<div class="datumbox"><div>' + L('Veröffentlicht', 'Published') + '<strong>' + (datum(pubIso(e)) || (e._heft ? L('Heft ', 'Issue ') + datum(e._heft) : L('unbekannt', 'unknown'))) + '</strong>' + (pubIso(e) ? esc(vorWann(pubIso(e))) + (e._heft ? L(', Heft ', ', issue ') + datum(e._heft) : '') : (e._heft ? L('online bereits erschienen', 'already published online') : '')) + '</div>' +
+      '<div>' + L('Im Digest', 'In the digest') + '<strong>' + (e.seite ? '<a href="' + esc(e.seite) + '">' + datum(e.d) + '</a>' : datum(e.d)) + '</strong>' + (e.a ? L('aus dem Archiv nachgereicht', 'added from the archive') : L('als neuer Beitrag', 'as a new entry')) + '</div>' +
+      '<div>' + L('Nutzwert', 'Usefulness') + '<strong>' + (e.n || '–') + L(' von 5', ' of 5') + '</strong>' + (e.n >= 4 ? L('Lesetipp', 'Reading tip') : '&nbsp;') + '</div></div>' +
+      '<div class="knopfreihe"><a class="knopf voll" href="' + esc(e.l) + '" target="_blank" rel="noopener">' + L('Original öffnen ↗', 'Open original ↗') + '</a>' +
+      '<button type="button" class="knopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? L('★ gemerkt', '★ saved') : L('☆ merken', '☆ save')) + '</button>' +
+      '<button type="button" class="knopf" data-zitieren="' + e.id + '">' + L('Zitieren', 'Cite') + '</button>' +
       '<button type="button" class="knopf" data-einzel="ris" data-eid="' + e.id + '">RIS</button>' +
       '<button type="button" class="knopf" data-einzel="bib" data-eid="' + e.id + '">BibTeX</button>' +
-      '<button type="button" class="knopf" data-link="' + e.id + '">Link kopieren</button></div>' +
+      '<button type="button" class="knopf" data-link="' + e.id + '">' + L('Link kopieren', 'Copy link') + '</button></div>' +
       '<div class="zitat" id="zitat" hidden></div>' +
-      '<section><h3>Kurzfassung</h3><p>' + esc(e.z) + '</p><p class="hinweis">Automatisch erstellte Zusammenfassung, kein Abstract. Sie kann Fehler enthalten; maßgeblich ist das Original.</p></section>' +
-      '<section><h3>Schlagworte, Themen, Pflegebereiche</h3><div class="tagliste">' +
-      e.s.map(function (s) { return '<button type="button" data-suche="' + esc('"' + s + '"[kw]') + '">' + esc(s) + '</button>'; }).join('') +
-      e.k.map(function (t) { return '<button type="button" data-filter="thema" data-wert="' + esc(t) + '">Thema: ' + esc(t) + '</button>'; }).join('') +
-      e.b.map(function (t) { return '<button type="button" data-filter="bereich" data-wert="' + esc(t) + '">Bereich: ' + esc(t) + '</button>'; }).join('') +
+      '<section><h3>' + L('Kurzfassung', 'Summary') + '</h3><p>' + esc(ZF(e)) + '</p><p class="hinweis">' +
+      (EN ? (hatEn(e) ? 'Summary written automatically in German and machine-translated into English (Claude). Not an abstract; it may contain errors. The original is authoritative.'
+        : 'No English translation yet; the German summary is shown. Not an abstract; the original is authoritative.')
+        : 'Automatisch erstellte Zusammenfassung, kein Abstract. Sie kann Fehler enthalten; maßgeblich ist das Original.') + '</p></section>' +
+      '<section><h3>' + L('Schlagworte, Themen, Pflegebereiche', 'Keywords, topics, care settings') + '</h3><div class="tagliste">' +
+      SW(e).map(function (s) { return '<button type="button" data-suche="' + esc('"' + s + '"[kw]') + '">' + esc(s) + '</button>'; }).join('') +
+      e.k.map(function (t) { return '<button type="button" data-filter="thema" data-wert="' + esc(t) + '">' + L('Thema: ', 'Topic: ') + esc(TH(t)) + '</button>'; }).join('') +
+      e.b.map(function (t) { return '<button type="button" data-filter="bereich" data-wert="' + esc(t) + '">' + L('Bereich: ', 'Setting: ') + esc(BE(t)) + '</button>'; }).join('') +
       '</div></section>' +
-      '<section><h3>Angaben</h3><dl class="kennungen">' + kenn + '</dl></section>' +
-      '<section id="aehnliche"><h3>Ähnliche Artikel</h3>' + (ae.length ? '<ol class="aehnlich">' + ae.map(function (x) {
+      '<section><h3>' + L('Angaben', 'Details') + '</h3><dl class="kennungen">' + kenn + '</dl></section>' +
+      '<section id="aehnliche"><h3>' + L('Ähnliche Artikel', 'Similar articles') + '</h3>' + (ae.length ? '<ol class="aehnlich">' + ae.map(function (x) {
         var au = autorenZeile(x, 3);
-        return '<li><a href="?id=' + x.id + '" data-id="' + x.id + '">' + esc(x.t) + '</a><div class="zit">' + (au ? esc(au) + ' ' : '') + zitierzeile(x) + '</div></li>';
-      }).join('') + '</ol><p class="hinweis">Berechnet aus gemeinsamen Wörtern in Titel, Schlagworten, Kurzfassung, Themen und Pflegebereichen.</p>' : '<p class="hinweis">Keine ähnlichen Beiträge gefunden.</p>') + '</section>' +
+        return '<li><a href="' + esc(url({ id: x.id })) + '" data-id="' + x.id + '">' + esc(TI(x)) + '</a><div class="zit">' + (au ? esc(au) + ' ' : '') + zitierzeile(x) + '</div></li>';
+      }).join('') + '</ol><p class="hinweis">' + L('Berechnet aus gemeinsamen Wörtern in Titel, Schlagworten, Kurzfassung, Themen und Pflegebereichen.', 'Based on shared words in title, keywords, summary, topics and care settings.') + '</p>' : '<p class="hinweis">' + L('Keine ähnlichen Beiträge gefunden.', 'No similar entries found.') + '</p>') + '</section>' +
       '</article>';
     $('ergebnis').innerHTML = h;
   }
@@ -864,7 +957,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     var link = e.doi ? 'https://doi.org/' + e.doi : e.l;
     var t = e.t.replace(/\.$/, '');
     if (/Studie|Preprint/.test(e.ty) && zeitschrift(e)) return (autoren ? autoren + ' (' + j + '). ' : t + '. (' + j + '). ') + (autoren ? t + '. ' : '') + '<i>' + esc(zeitschrift(e)) + '</i>.' + (e.ty === 'Preprint' ? ' [Preprint].' : '') + ' ' + link;
-    var tag = d ? d.getUTCDate() + '. ' + MONATE[d.getUTCMonth()] : '';
+    var tag = d ? (EN ? MONATE[d.getUTCMonth()] + ' ' + d.getUTCDate() : d.getUTCDate() + '. ' + MONATE[d.getUTCMonth()]) : '';
     return (autoren || esc(quelleKurz(e))) + ' (' + j + (tag ? ', ' + tag : '') + '). <i>' + esc(t) + '</i>.' + (autoren ? ' ' + esc(quelleKurz(e)) + '.' : '') + ' ' + link;
   }
   function apaText(e) { var d = document.createElement('div'); d.innerHTML = apa(e); return d.textContent; }
@@ -879,9 +972,9 @@ footer p{margin:.4rem 0;white-space:pre-line}
       if (d) { f('PY', d.getUTCFullYear()); f('DA', d.getUTCFullYear() + '/' + ('0' + (d.getUTCMonth() + 1)).slice(-2) + '/' + ('0' + d.getUTCDate()).slice(-2)); }
       f('DO', e.doi); f('UR', e.doi ? 'https://doi.org/' + e.doi : e.l);
       if (e.pmid) f('AN', 'PMID: ' + e.pmid);
-      e.s.forEach(function (s) { f('KW', s); });
-      f('N1', 'Kurzfassung (Pflege-KI-Digest, automatisch erstellt, kein Abstract): ' + e.z);
-      f('N1', 'Art: ' + e.ty + (e.ty === 'Preprint' ? ' (nicht begutachtet)' : '') + '; Region: ' + (REGIONEN[e.r] || e.r) + '; Im Digest vom ' + datum(e.d) + '; Original: ' + e.l);
+      SW(e).forEach(function (s) { f('KW', s); });
+      f('N1', EN && hatEn(e) ? 'Summary (Pflege-KI-Digest, generated automatically and machine-translated, not an abstract): ' + e.en.z : 'Kurzfassung (Pflege-KI-Digest, automatisch erstellt, kein Abstract): ' + e.z);
+      f('N1', L('Art: ', 'Type: ') + TY(e.ty) + (e.ty === 'Preprint' ? L(' (nicht begutachtet)', ' (not peer-reviewed)') : '') + '; Region: ' + (REGIONEN[e.r] || e.r) + L('; Im Digest vom ', '; In the digest on ') + datum(e.d) + '; Original: ' + e.l);
       f('LA', ''); f('DB', 'Pflege-KI-Digest'); f('ER', ' ');
       return z.join('\r\n').replace(/ER  - $/, 'ER  - ');
     }).join('\r\n\r\n') + '\r\n';
@@ -904,19 +997,21 @@ footer p{margin:.4rem 0;white-space:pre-line}
       f('doi', tex(e.doi)); f('url', e.doi ? 'https://doi.org/' + e.doi : e.l);
       if (e.pmid) f('pmid', e.pmid);
       if (e.ty === 'Preprint') f('pubstate', 'preprint');
-      f('keywords', tex(e.s.join(', ')));
-      f('note', tex('Pflege-KI-Digest: ' + e.ty + ', im Digest vom ' + datum(e.d)));
+      f('keywords', tex(SW(e).join(', ')));
+      f('note', tex('Pflege-KI-Digest: ' + TY(e.ty) + L(', im Digest vom ', ', in the digest on ') + datum(e.d)));
       return z.join(',\n') + '\n}';
     }).join('\n\n') + '\n';
   }
   function csv(liste) {
-    var kopf = ['Kennung', 'Titel', 'Autor:innen', 'Zeitschrift/Quelle', 'Gefunden über', 'Veröffentlicht', 'Im Digest', 'Art', 'Region', 'Nutzwert', 'Lesetipp', 'Themen', 'Pflegebereiche', 'Schlagworte', 'DOI', 'PMID', 'Frei zugänglich', 'Link', 'Digest-Seite', 'Archiv-Link', 'Kurzfassung'];
+    var kopf = EN ? ['ID', 'Title', 'Original title', 'Authors', 'Journal/source', 'Found via', 'Published', 'In digest', 'Type', 'Region', 'Usefulness', 'Reading tip', 'Topics', 'Care settings', 'Keywords', 'DOI', 'PMID', 'Free full text', 'Link', 'Digest page', 'Archive link', 'Summary (machine-translated)']
+      : ['Kennung', 'Titel', 'Autor:innen', 'Zeitschrift/Quelle', 'Gefunden über', 'Veröffentlicht', 'Im Digest', 'Art', 'Region', 'Nutzwert', 'Lesetipp', 'Themen', 'Pflegebereiche', 'Schlagworte', 'DOI', 'PMID', 'Frei zugänglich', 'Link', 'Digest-Seite', 'Archiv-Link', 'Kurzfassung'];
     var q = function (v) { v = String(v == null ? '' : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
     var zeilen = liste.map(function (e) {
-      return [e.id, e.t, (e.au || []).join('; ') + (e.al ? '; et al.' : ''), zeitschrift(e), e.q, (pubIso(e) || e._heft || '').slice(0, 10), e.d, e.ty, REGIONEN[e.r] || e.r, e.n, e.n >= 4 ? 'ja' : 'nein',
-        e.k.join('; '), e.b.join('; '), e.s.join('; '), e.doi, e.pmid, e.fz ? 'ja' : '', e.l, e.seite, vollUrl({ id: e.id }), e.z].map(q).join(';');
+      var ja = L('ja', 'yes'), nein = L('nein', 'no');
+      return [e.id, TI(e)].concat(EN ? [e.t] : []).concat([(e.au || []).join('; ') + (e.al ? '; et al.' : ''), zeitschrift(e), e.q, (pubIso(e) || e._heft || '').slice(0, 10), e.d, TY(e.ty), REGIONEN[e.r] || e.r, e.n, e.n >= 4 ? ja : nein,
+        e.k.map(TH).join('; '), e.b.map(BE).join('; '), SW(e).join('; '), e.doi, e.pmid, e.fz ? ja : '', e.l, e.seite, vollUrl({ id: e.id }), ZF(e)]).map(q).join(EN ? ',' : ';');
     });
-    return '\ufeff' + [kopf.map(q).join(';')].concat(zeilen).join('\r\n') + '\r\n';
+    return '\ufeff' + [kopf.map(q).join(EN ? ',' : ';')].concat(zeilen).join('\r\n') + '\r\n';
   }
   function speichern(inhalt, endung, typ) {
     var b = new Blob([inhalt], { type: typ + ';charset=utf-8' });
@@ -925,19 +1020,19 @@ footer p{margin:.4rem 0;white-space:pre-line}
     document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
   }
   function exportiere(format, liste) {
-    if (!liste.length) { meldung('Nichts zum Exportieren.'); return; }
+    if (!liste.length) { meldung(L('Nichts zum Exportieren.', 'Nothing to export.')); return; }
     if (format === 'ris') speichern(ris(liste), 'ris', 'application/x-research-info-systems');
     else if (format === 'bib') speichern(bib(liste), 'bib', 'application/x-bibtex');
     else speichern(csv(liste), 'csv', 'text/csv');
-    meldung(liste.length + (liste.length === 1 ? ' Eintrag' : ' Einträge') + ' exportiert.');
+    meldung(liste.length + (liste.length === 1 ? L(' Eintrag', ' entry') : L(' Einträge', ' entries')) + L(' exportiert.', ' exported.'));
   }
 
   // ---------- Erweiterte Suche ----------
   var BS_FELDER = ['alle', 'ti', 'tiab', 'au', 'ta', 'kw', 'th', 'pb', 'pt', 'region', 'dp', 'doi', 'pmid'];
   function bausteinZeile(i) {
-    return '<div class="baustein">' + (i ? '<select aria-label="Verknüpfung" data-bs="op"><option>AND</option><option>OR</option><option>NOT</option></select>' : '') +
-      '<select aria-label="Feld" data-bs="feld">' + BS_FELDER.map(function (f) { return '<option value="' + f + '">' + FELDER[f] + '</option>'; }).join('') + '</select>' +
-      '<input type="text" data-bs="wert" aria-label="Begriff" placeholder="Begriff, z. B. Dekubitus oder 2026/11:2026/12 bei Veröffentlicht"></div>';
+    return '<div class="baustein">' + (i ? '<select aria-label="' + L('Verknüpfung', 'Operator') + '" data-bs="op"><option>AND</option><option>OR</option><option>NOT</option></select>' : '') +
+      '<select aria-label="' + L('Feld', 'Field') + '" data-bs="feld">' + BS_FELDER.map(function (f) { return '<option value="' + f + '">' + FELDER[f] + '</option>'; }).join('') + '</select>' +
+      '<input type="text" data-bs="wert" aria-label="' + L('Begriff', 'Term') + '" placeholder="' + L('Begriff, z. B. Dekubitus oder 2026/11:2026/12 bei Veröffentlicht', 'Term, e.g. pressure injury, or 2026/11:2026/12 for Published') + '"></div>';
   }
   function bausteinText() {
     var t = '';
@@ -951,7 +1046,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     });
     return t;
   }
-  function bsVorschau() { $('bs-vorschau').textContent = bausteinText() || 'Hier erscheint die Suche.'; }
+  function bsVorschau() { $('bs-vorschau').textContent = bausteinText() || L('Hier erscheint die Suche.', 'Your search appears here.'); }
 
   // ---------- Gesamtdarstellung ----------
   function zeichne() {
@@ -962,7 +1057,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     if (zustand.id) {
       zeichneDetail(nachId[zustand.id]);
     } else {
-      document.title = (zustand.merkliste ? 'Merkliste' : zustand.term ? zustand.term + ' · Suche' : 'Datenbank') + ' · Pflege-KI-Digest';
+      document.title = (zustand.merkliste ? L('Merkliste', 'Saved list') : zustand.term ? zustand.term + L(' · Suche', ' · Search') : L('Datenbank', 'Database')) + ' · Pflege-KI-Digest';
       var n = zeichneListe();
       if (zustand.term && zeichne.letzte !== zustand.term) { verlaufMerken(zustand.term, n); }
       zeichne.letzte = zustand.term;
@@ -1015,7 +1110,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
       else { var l = zustand[g].filter(function (x) { return x !== w; }), x = { seite: 1 }; x[g] = l; gehe(x); }
     }
     else if (b.id === 'filter-weg2') filterWeg();
-    else if (b.hasAttribute('data-merk')) { var id = b.getAttribute('data-merk'), an = !gemerkt(id); merken([id], an); b.textContent = an ? '★ gemerkt' : '☆ merken'; meldung(an ? 'In die Merkliste übernommen.' : 'Aus der Merkliste entfernt.'); if (zustand.merkliste && !an) zeichne(); }
+    else if (b.hasAttribute('data-merk')) { var id = b.getAttribute('data-merk'), an = !gemerkt(id); merken([id], an); b.textContent = an ? L('★ gemerkt', '★ saved') : L('☆ merken', '☆ save'); meldung(an ? L('In die Merkliste übernommen.', 'Saved to your list.') : L('Aus der Merkliste entfernt.', 'Removed from your list.')); if (zustand.merkliste && !an) zeichne(); }
     else if (b.hasAttribute('data-export')) {
       var umf = (document.querySelector('input[name=umfang]:checked') || {}).value || 'seite';
       var liste = umf === 'auswahl' ? letzteTreffer.filter(function (e) { return auswahl[e.id]; }).concat(Object.keys(auswahl).filter(function (i) { return !letzteTreffer.some(function (e) { return e.id === i; }); }).map(function (i) { return nachId[i]; }).filter(Boolean))
@@ -1023,12 +1118,12 @@ footer p{margin:.4rem 0;white-space:pre-line}
       exportiere(b.getAttribute('data-export'), liste); b.closest('.menue > div').hidden = true;
     }
     else if (b.hasAttribute('data-einzel')) exportiere(b.getAttribute('data-einzel'), [nachId[b.getAttribute('data-eid')]]);
-    else if (b.hasAttribute('data-zitieren')) { var e = nachId[b.getAttribute('data-zitieren')], z2 = $('zitat'); z2.hidden = !z2.hidden; z2.innerHTML = '<p style="margin:0 0 .5rem">' + apa(e) + '</p><button type="button" class="knopf klein" data-apa="' + e.id + '">Kopieren</button> <span class="hinweis">APA 7 (vereinfacht). Angaben vor Verwendung am Original prüfen.</span>'; }
-    else if (b.hasAttribute('data-apa')) kopieren(apaText(nachId[b.getAttribute('data-apa')]), 'Zitat kopiert.');
-    else if (b.hasAttribute('data-link')) kopieren(vollUrl({ id: b.getAttribute('data-link') }), 'Link kopiert.');
+    else if (b.hasAttribute('data-zitieren')) { var e = nachId[b.getAttribute('data-zitieren')], z2 = $('zitat'); z2.hidden = !z2.hidden; z2.innerHTML = '<p style="margin:0 0 .5rem">' + apa(e) + '</p><button type="button" class="knopf klein" data-apa="' + e.id + '">' + L('Kopieren', 'Copy') + '</button> <span class="hinweis">' + L('APA 7 (vereinfacht). Angaben vor Verwendung am Original prüfen.', 'APA 7 (simplified), with the original title. Check against the original before use.') + '</span>'; }
+    else if (b.hasAttribute('data-apa')) kopieren(apaText(nachId[b.getAttribute('data-apa')]), L('Zitat kopiert.', 'Citation copied.'));
+    else if (b.hasAttribute('data-link')) kopieren(vollUrl({ id: b.getAttribute('data-link') }), L('Link kopiert.', 'Link copied.'));
     else if (b.hasAttribute('data-suche')) { gehe({ term: b.getAttribute('data-suche'), id: '', seite: 1, merkliste: false, sort: '' }); window.scrollTo({ top: 0 }); }
     else if (b.hasAttribute('data-filter')) { var nz = neuerZustand(); nz[b.getAttribute('data-filter')] = [b.getAttribute('data-wert')]; gehe(nz); window.scrollTo({ top: 0 }); }
-    else if (b.hasAttribute('data-kopier')) kopieren(b.getAttribute('data-kopier'), 'Feed-Adresse kopiert. Jetzt im Feedreader einfügen.');
+    else if (b.hasAttribute('data-kopier')) kopieren(b.getAttribute('data-kopier'), L('Feed-Adresse kopiert. Jetzt im Feedreader einfügen.', 'Feed address copied. Paste it into your feed reader.'));
     else if (b.hasAttribute('data-verlauf-und') || b.hasAttribute('data-verlauf-oder')) {
       var vl = lies('pkd-verlauf', [])[+(b.getAttribute('data-verlauf-und') || b.getAttribute('data-verlauf-oder'))]; if (!vl) return;
       var cur = $('term').value.trim(), op = b.hasAttribute('data-verlauf-und') ? ' AND ' : ' OR ';
@@ -1036,10 +1131,10 @@ footer p{margin:.4rem 0;white-space:pre-line}
     }
     else if (b.getAttribute('data-aktion') === 'merken') {
       var ids = Object.keys(auswahl); if (!ids.length) ids = letzteTreffer.slice((zustand.seite - 1) * zustand.anzahl, zustand.seite * zustand.anzahl).map(function (e) { return e.id; });
-      merken(ids, !zustand.merkliste); meldung(zustand.merkliste ? ids.length + ' entfernt.' : ids.length + ' in die Merkliste übernommen.'); auswahl = {}; zeichne();
+      merken(ids, !zustand.merkliste); meldung(zustand.merkliste ? ids.length + L(' entfernt.', ' removed.') : ids.length + L(' in die Merkliste übernommen.', ' saved to your list.')); auswahl = {}; zeichne();
     }
     else if (b.getAttribute('data-aktion') === 'leeren') { schreib('pkd-merkliste', []); auswahl = {}; zeichne(); }
-    else if (b.getAttribute('data-aktion') === 'link') kopieren(vollUrl(Object.assign({}, zustand, { seite: 1 })), 'Link zu dieser Suche kopiert.');
+    else if (b.getAttribute('data-aktion') === 'link') kopieren(vollUrl(Object.assign({}, zustand, { seite: 1 })), L('Link zu dieser Suche kopiert.', 'Link to this search copied.'));
     else if (b.getAttribute('data-aktion') === 'auswahl-weg') { auswahl = {}; zeichne(); }
   });
   $('ergebnis').addEventListener('change', function (ev) {
@@ -1064,17 +1159,18 @@ footer p{margin:.4rem 0;white-space:pre-line}
     typen = Object.keys(ty).sort(function (a, b) { return ty[b] - ty[a]; });
     feeds = daten.feeds || [{ titel: 'Alle Beiträge', datei: 'feed.xml' }];
     var mitAu = alle.filter(function (e) { return e.au && e.au.length; }).length;
-    $('stand').textContent = alle.length.toLocaleString('de-AT') + ' Beiträge aus ' + daten.tage + ' Digests · Stand ' + datum(daten.stand) +
-      (daten.bereiche ? ' · ' + mitAu + ' mit Autor:innen und Zeitschrift (OpenAlex)' : '');
-    $('fuss').textContent = daten.fussnote || ''; $('impressum').textContent = daten.impressum || '';
+    var mitEn = alle.filter(hatEn).length;
+    $('stand').textContent = EN ? alle.length.toLocaleString(LOC) + ' entries from ' + daten.tage + ' digests · updated ' + datum(daten.stand) + ' · ' + mitEn + ' translated into English'
+      : alle.length.toLocaleString(LOC) + ' Beiträge aus ' + daten.tage + ' Digests · Stand ' + datum(daten.stand) + (daten.bereiche ? ' · ' + mitAu + ' mit Autor:innen und Zeitschrift (OpenAlex)' : '');
+    $('fuss').textContent = EN ? '' : (daten.fussnote || ''); $('impressum').textContent = daten.impressum || '';
     var basis = location.href.split(/[?#]/)[0].replace(/index\.html$/, '');
     $('feedliste').innerHTML = feeds.map(function (f) {
-      var u = basis + f.datei;
-      return '<li><a href="' + esc(f.datei) + '">' + esc(f.titel) + '</a><button type="button" class="knopf klein" data-kopier="' + esc(u) + '">Adresse kopieren</button></li>';
+      var d = EN && f.datei_en ? f.datei_en : f.datei, u = basis + d;
+      return '<li><a href="' + esc(d) + '">' + esc(EN && f.titel_en ? f.titel_en : f.titel) + '</a><button type="button" class="knopf klein" data-kopier="' + esc(u) + '">' + L('Adresse kopieren', 'Copy address') + '</button></li>';
     }).join('');
     ausUrl(); zeichneVerlauf(); zeichne.letzte = zustand.term; zeichne();
     if (location.hash) { var z = document.querySelector(location.hash); if (z) z.scrollIntoView(); }
-  }).catch(function () { $('stand').textContent = 'Die Datenbank konnte nicht geladen werden. Bitte später noch einmal versuchen.'; $('ergebnis').innerHTML = ''; });
+  }).catch(function () { $('stand').textContent = L('Die Datenbank konnte nicht geladen werden. Bitte später noch einmal versuchen.', 'The database could not be loaded. Please try again later.'); $('ergebnis').innerHTML = ''; });
 })();
 </script>
 </body>
