@@ -3,251 +3,1078 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pflege-KI-Digest · Archiv</title>
-<meta name="description" content="Durchsuchbares Archiv aller Beiträge aus dem Pflege-KI-Digest: KI in der Pflege, nach Themen sortiert, mit Quelle und Link zum Original.">
-<meta property="og:title" content="Pflege-KI-Digest · Archiv">
-<meta property="og:description" content="Alle Beiträge zu KI in der Pflege, nach Themen sortiert und durchsuchbar. Jede Meldung mit Quelle.">
+<title>Pflege-KI-Digest · Datenbank</title>
+<meta name="description" content="Durchsuchbare Datenbank aller Beiträge aus dem Pflege-KI-Digest: KI in der Pflege, mit Feldsuche, Filtern, Zitierexport für Zotero und Link zum Original.">
+<meta property="og:title" content="Pflege-KI-Digest · Datenbank">
+<meta property="og:description" content="Alle Beiträge zu KI in der Pflege: suchen, filtern, zitieren, exportieren. Jede Meldung mit Quelle und Veröffentlichungsdatum.">
 <meta property="og:image" content="https://ki-pflege.github.io/pflege-ki-digest/banner.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20300%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20fill%3D%22%230F4C5C%22/%3E%3Cg%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cline%20x1%3D%22150%22%20y1%3D%22152%22%20x2%3D%2292%22%20y2%3D%2292%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22152%22%20x2%3D%22214%22%20y2%3D%2282%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22152%22%20x2%3D%22232%22%20y2%3D%22190%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22152%22%20x2%3D%22118%22%20y2%3D%22226%22/%3E%3Cline%20x1%3D%22150%22%20y1%3D%22152%22%20x2%3D%2268%22%20y2%3D%22170%22/%3E%3Cline%20x1%3D%2292%22%20y1%3D%2292%22%20x2%3D%2268%22%20y2%3D%22170%22%20opacity%3D%220.45%22/%3E%3Cline%20x1%3D%22214%22%20y1%3D%2282%22%20x2%3D%22232%22%20y2%3D%22190%22%20opacity%3D%220.45%22/%3E%3Cline%20x1%3D%22118%22%20y1%3D%22226%22%20x2%3D%22232%22%20y2%3D%22190%22%20opacity%3D%220.45%22/%3E%3C/g%3E%3Cg%20fill%3D%22%230F4C5C%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%228%22%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2292%22%20r%3D%2216%22/%3E%3Ccircle%20cx%3D%22214%22%20cy%3D%2282%22%20r%3D%2219%22/%3E%3Ccircle%20cx%3D%22232%22%20cy%3D%22190%22%20r%3D%2215%22/%3E%3Ccircle%20cx%3D%22118%22%20cy%3D%22226%22%20r%3D%2218%22/%3E%3Ccircle%20cx%3D%2268%22%20cy%3D%22170%22%20r%3D%2213%22/%3E%3C/g%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%22152%22%20r%3D%2224%22%20fill%3D%22%23F2B544%22/%3E%3C/svg%3E%20">
 <link rel="alternate" type="application/rss+xml" title="Pflege-KI-Digest (RSS)" href="feed.xml">
 <style>
-:root{--petrol:#0F4C5C;--petrol-hell:#E6F0F2;--amber:#F2B544;--amber-dunkel:#9A6A00;--text:#1D2328;--grau:#5B6670;--linie:#D5DCE0;--bg:#FBFCFC;--karte:#FFFFFF}
-@media (prefers-color-scheme:dark){:root{--petrol:#7FC4D4;--petrol-hell:#16303A;--amber:#E7B24A;--amber-dunkel:#E7B24A;--text:#E3EAEC;--grau:#9AA9AF;--linie:#2C3A3F;--bg:#111A1D;--karte:#172327}}
+:root{--petrol:#0F4C5C;--petrol-hell:#E6F0F2;--amber:#F2B544;--amber-dunkel:#9A6A00;--text:#1D2328;--grau:#5B6670;--linie:#D5DCE0;--bg:#FBFCFC;--karte:#FFFFFF;--rot:#A3352B}
+@media (prefers-color-scheme:dark){:root{--petrol:#7FC4D4;--petrol-hell:#16303A;--amber:#E7B24A;--amber-dunkel:#E7B24A;--text:#E3EAEC;--grau:#9AA9AF;--linie:#2C3A3F;--bg:#111A1D;--karte:#172327;--rot:#E08A80}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[hidden]{display:none!important}
+html{scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--petrol)}
-header{position:relative;overflow:hidden;background:linear-gradient(100deg,#0F4C5C 0%,#0F4C5C 55%,#13596B 100%);color:#fff;padding:2.2rem 1rem 1.6rem;border-bottom:5px solid #F2B544}
-header .wrap{position:relative;z-index:1}
-.netz{position:absolute;right:2%;top:0;height:100%;width:min(34%,24rem);opacity:.9}
-.marke{display:flex;align-items:center;gap:1rem}
-.logo{width:4.2rem;height:4.2rem;flex:none;border-radius:12px;box-shadow:0 0 0 1px #FFFFFF33}
-@media (max-width:40rem){.netz{opacity:.18;width:60%}.logo{width:3.2rem;height:3.2rem}}
-.wrap{max-width:60rem;margin:0 auto;padding:0 1rem}
-header .wrap{padding:0}
-.kicker{color:#F2B544;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:0}
-h1{margin:.3rem 0 .4rem;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.1}
-header p{margin:0;color:#D3E4E8;max-width:42rem}
-.stand{font-size:.85rem;color:#B5CDD3;margin-top:.6rem}
-.rss{display:inline-block;margin-top:.8rem;color:#0F4C5C;background:#F2B544;font-weight:600;font-size:.9rem;text-decoration:none;padding:.35rem .8rem;border-radius:6px}
-.rss:hover{background:#fff}
-.abo{margin-top:.8rem}
-.abo summary{list-style:none;cursor:pointer;margin-top:0}
-.abo summary::-webkit-details-marker{display:none}
-.abo summary::after{content:" ▾"}
-.abo[open] summary::after{content:" ▴"}
-.abo summary:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.abo-box{margin-top:.6rem;max-width:36rem;background:#0B3A46;border:1px solid #FFFFFF33;border-radius:8px;padding:.8rem .9rem}
-.abo-box p{margin:0 0 .5rem;color:#E6F0F2}
-.abo-zeile{display:flex;gap:.4rem;flex-wrap:wrap}
-.abo-zeile input{flex:1 1 16rem;min-width:0;font:inherit;font-size:.9rem;padding:.4rem .6rem;border:1px solid #FFFFFF55;border-radius:6px;background:#fff;color:#1D2328}
-.abo-zeile button{font:inherit;font-size:.9rem;font-weight:600;padding:.4rem .8rem;border:0;border-radius:6px;background:#F2B544;color:#0F4C5C;cursor:pointer}
-.abo-zeile button:hover{background:#fff}
-.abo-box p.abo-klein{font-size:.82rem;color:#B5CDD3;margin:.5rem 0 0}
-.abo-box p.abo-klein:empty{display:none}
-.suche{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--linie);padding:.8rem 0}
-.zeile{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
-input[type=search]{flex:1 1 18rem;min-width:0;font:inherit;padding:.6rem .8rem;border:2px solid var(--linie);border-radius:8px;background:var(--karte);color:var(--text)}
-input[type=search]:focus{outline:none;border-color:var(--petrol)}
-select{font:inherit;font-size:.9rem;padding:.5rem;border:1px solid var(--linie);border-radius:8px;background:var(--karte);color:var(--text)}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 .2rem}
-.chip{font:inherit;font-size:.85rem;border:1px solid var(--linie);background:var(--karte);color:var(--text);border-radius:999px;padding:.25rem .75rem;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--petrol);border-color:var(--petrol);color:var(--bg)}
-.chip .n{opacity:.7;margin-left:.3rem;font-variant-numeric:tabular-nums}
-.chip:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
-h2{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grau);margin:1.2rem 0 .3rem}
-.wolke{display:flex;flex-wrap:wrap;gap:.3rem .8rem}
-.wolke button{font:inherit;background:none;border:0;padding:0;color:var(--petrol);cursor:pointer;text-decoration:underline;text-decoration-color:var(--linie);text-underline-offset:3px}
-.info{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0 .4rem;color:var(--grau);font-size:.9rem}
-.zuruecksetzen{font:inherit;font-size:.9rem;background:none;border:0;color:var(--petrol);cursor:pointer;text-decoration:underline}
-ol.liste{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
-.karte{background:var(--karte);border:1px solid var(--linie);border-radius:10px;padding:1rem 1.1rem}
-.karte h3{margin:0 0 .3rem;font-size:1.05rem;line-height:1.35}
-.meta{font-size:.85rem;color:var(--grau);margin:0 0 .4rem}
-.meta strong{color:var(--text)}
-.karte p.z{margin:.2rem 0 .5rem}
-.tags{display:flex;flex-wrap:wrap;gap:.3rem}
-.tag{font-size:.75rem;background:var(--petrol-hell);color:var(--text);border-radius:4px;padding:.1rem .45rem;border:0;cursor:pointer;font-family:inherit}
-.tag.thema{background:transparent;border:1px solid var(--petrol);color:var(--petrol)}
-.stern{color:var(--amber-dunkel);font-weight:700}
-mark{background:#F2B54455;color:inherit;padding:0 .1em;border-radius:2px}
-.mehr{display:block;margin:1.2rem auto;font:inherit;padding:.6rem 1.2rem;border-radius:8px;border:1px solid var(--petrol);background:var(--karte);color:var(--petrol);cursor:pointer}
-.leer{padding:2rem 0;text-align:center;color:var(--grau)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:76rem;margin:0 auto;padding:0 1rem}
+/* Kopf */
+header{position:relative;overflow:hidden;background:linear-gradient(100deg,#0F4C5C 0%,#0F4C5C 55%,#13596B 100%);color:#fff;padding:1.4rem 1rem 1.1rem;border-bottom:5px solid #F2B544}
+header .wrap{position:relative;z-index:1;padding:0}
+.netz{position:absolute;right:2%;top:0;height:100%;width:min(30%,22rem);opacity:.9}
+.marke{display:flex;align-items:center;gap:.9rem}
+.logo{width:3.4rem;height:3.4rem;flex:none;border-radius:10px;box-shadow:0 0 0 1px #FFFFFF33}
+.kicker{color:#F2B544;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;margin:0}
+h1{margin:.15rem 0 0;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.1}
+h1 a{color:inherit;text-decoration:none}
+.unterzeile{margin:.55rem 0 0;color:#D3E4E8;max-width:46rem}
+.stand{font-size:.85rem;color:#B5CDD3;margin:.35rem 0 0}
+.kopflinks{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.7rem;font-size:.9rem}
+.kopflinks a,.kopflinks button{color:#fff;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-decoration-color:#F2B544;text-underline-offset:3px}
+.kopflinks a:hover,.kopflinks button:hover{color:#F2B544}
+@media (max-width:40rem){.netz{opacity:.18;width:60%}.logo{width:2.8rem;height:2.8rem}}
+/* Suchleiste */
+.suchleiste{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--linie);padding:.7rem 0;box-shadow:0 2px 6px #0000000d}
+.suchzeile{display:flex;gap:.5rem;align-items:stretch}
+.suchzeile input{flex:1 1 auto;min-width:0;padding:.6rem .8rem;border:2px solid var(--linie);border-radius:8px;background:var(--karte)}
+.suchzeile input:focus{outline:none;border-color:var(--petrol)}
+.knopf{border:1px solid var(--petrol);background:var(--karte);color:var(--petrol);border-radius:8px;padding:.45rem .9rem;cursor:pointer;font-weight:600;white-space:nowrap}
+.knopf:hover{background:var(--petrol-hell)}
+.knopf.voll{background:var(--petrol);color:var(--bg)}
+.knopf.voll:hover{filter:brightness(1.1)}
+.knopf.klein{font-size:.85rem;padding:.3rem .65rem;font-weight:500}
+.knopf[disabled]{opacity:.45;cursor:default}
+.unterlinks{display:flex;flex-wrap:wrap;gap:.3rem 1rem;margin-top:.4rem;font-size:.85rem}
+.linkknopf{background:none;border:0;padding:0;color:var(--petrol);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+/* Erweiterte Suche */
+.erweitert{margin-top:.7rem;background:var(--karte);border:1px solid var(--linie);border-radius:10px;padding:.8rem}
+.erweitert h2{margin:0 0 .5rem;font-size:1rem}
+.baustein{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.4rem}
+.baustein select,.baustein input,.feld select,.feld input{padding:.4rem .5rem;border:1px solid var(--linie);border-radius:6px;background:var(--karte)}
+.baustein input{flex:1 1 14rem;min-width:0}
+.vorschau{font-family:ui-monospace,Consolas,monospace;font-size:.85rem;background:var(--petrol-hell);border-radius:6px;padding:.5rem .6rem;margin:.5rem 0;word-break:break-word}
+.verlauf{width:100%;border-collapse:collapse;font-size:.85rem;margin-top:.4rem}
+.verlauf th,.verlauf td{text-align:left;border-bottom:1px solid var(--linie);padding:.3rem .4rem;vertical-align:top}
+.verlauf td.n{text-align:right;font-variant-numeric:tabular-nums}
+/* Raster */
+.raster{display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:1.6rem;margin-top:1.1rem}
+@media (max-width:56rem){.raster{grid-template-columns:minmax(0,1fr)}}
+.raster.einzel{grid-template-columns:minmax(0,1fr)}
+.raster.einzel aside{display:none!important}
+.detail{max-width:54rem}
+aside .filterkopf{display:flex;justify-content:space-between;align-items:baseline}
+aside h2{font-size:1rem;margin:0}
+.filtergruppe{border-top:1px solid var(--linie);padding:.6rem 0 .5rem;margin:0}
+.filtergruppe legend{float:left;width:100%}
+.filtergruppe legend+*{clear:both}
+.filtergruppe legend,.filtergruppe h3{font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--grau);margin:0 0 .3rem;padding:0}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.option{display:flex;align-items:flex-start;gap:.45rem;font-size:.9rem;padding:.12rem 0;cursor:pointer}
+.option input{margin:.25rem 0 0;accent-color:var(--petrol)}
+.option .n{margin-left:auto;color:var(--grau);font-variant-numeric:tabular-nums;font-size:.8rem;padding-left:.4rem}
+.option.leer{opacity:.45}
+.datumfeld{display:grid;grid-template-columns:auto 1fr;gap:.3rem .4rem;align-items:center;font-size:.85rem;margin-top:.3rem}
+.datumfeld input{padding:.25rem .35rem;border:1px solid var(--linie);border-radius:6px;background:var(--karte);min-width:0}
+.filterknopf{display:none}
+@media (max-width:56rem){
+  .filterknopf{display:inline-block}
+  aside{display:none;background:var(--karte);border:1px solid var(--linie);border-radius:10px;padding:.8rem}
+  aside.offen{display:block}
+}
+/* Ergebnisse */
+.werkzeug{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;justify-content:space-between;border-bottom:1px solid var(--linie);padding-bottom:.6rem}
+.trefferzahl{font-size:1.05rem}
+.trefferzahl strong{font-size:1.25rem}
+.werkzeug .rechts{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.werkzeug select{padding:.3rem .4rem;border:1px solid var(--linie);border-radius:6px;background:var(--karte);font-size:.88rem}
+.menue{position:relative}
+.menue>div{position:absolute;right:0;top:calc(100% + .3rem);z-index:20;background:var(--karte);border:1px solid var(--linie);border-radius:8px;box-shadow:0 6px 20px #0000002a;padding:.6rem .7rem;width:17rem}
+.menue p{margin:.1rem 0 .4rem;font-size:.85rem;color:var(--grau)}
+.menue .wahl{display:flex;flex-direction:column;gap:.15rem;margin-bottom:.5rem;font-size:.9rem}
+.menue .knoepfe{display:flex;flex-wrap:wrap;gap:.35rem}
+.aktiv{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 0}
+.aktiv:empty{display:none}
+.chip{font-size:.8rem;border:1px solid var(--petrol);background:var(--petrol-hell);color:var(--text);border-radius:999px;padding:.12rem .6rem;cursor:pointer}
+.chip::after{content:" ✕";color:var(--grau)}
+.suchdetails{font-size:.85rem;color:var(--grau);margin:.5rem 0 0}
+.suchdetails code{font-family:ui-monospace,Consolas,monospace;color:var(--text);background:var(--petrol-hell);padding:.05rem .3rem;border-radius:4px;word-break:break-word}
+.auswahlzeile{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;font-size:.85rem;color:var(--grau);margin:.5rem 0 0}
+ol.treffer{list-style:none;margin:0;padding:0}
+.eintrag{display:grid;grid-template-columns:auto 2.2rem minmax(0,1fr);gap:0 .4rem;padding:.9rem 0;border-bottom:1px solid var(--linie)}
+.eintrag input[type=checkbox]{margin:.35rem 0 0;accent-color:var(--petrol);width:1rem;height:1rem}
+.eintrag .nr{color:var(--grau);font-size:.85rem;text-align:right;padding-top:.1rem;font-variant-numeric:tabular-nums}
+.eintrag h3{margin:0;font-size:1.05rem;line-height:1.35}
+.eintrag h3 a{text-decoration:none}
+.eintrag h3 a:hover{text-decoration:underline}
+.autor{margin:.2rem 0 0;font-size:.88rem}
+.zit{margin:.1rem 0 0;font-size:.85rem;color:var(--grau)}
+.zit i{color:var(--text)}
+.zit strong{color:var(--text)}
+.marken{display:flex;flex-wrap:wrap;gap:.3rem;margin:.35rem 0 0}
+.marke-t{font-size:.72rem;border-radius:4px;padding:.05rem .4rem;background:var(--petrol-hell);color:var(--text);white-space:nowrap}
+.marke-t.pre{background:transparent;border:1px solid var(--rot);color:var(--rot)}
+.marke-t.tipp{background:var(--amber);color:#1D2328;font-weight:600}
+.marke-t.frei{background:transparent;border:1px solid var(--petrol);color:var(--petrol)}
+.schnipsel{margin:.35rem 0 0;font-size:.92rem}
+.zeilenlinks{display:flex;flex-wrap:wrap;gap:.2rem .9rem;margin:.3rem 0 0;font-size:.85rem}
+mark{background:#F2B54466;color:inherit;padding:0;border-radius:2px}
+.leer{padding:2rem 0;color:var(--grau)}
+.blaettern{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:center;margin:1.2rem 0;font-size:.9rem}
+.blaettern input{width:3.6rem;padding:.25rem;border:1px solid var(--linie);border-radius:6px;text-align:center;background:var(--karte)}
+/* Detail */
+.zurueck{font-size:.9rem}
+.detail h2{font-size:clamp(1.3rem,3vw,1.7rem);line-height:1.25;margin:.6rem 0 .5rem}
+.detail .autor{font-size:.95rem}
+.datumbox{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;background:var(--petrol-hell);border-left:4px solid var(--amber);border-radius:6px;padding:.6rem .9rem;margin:.8rem 0}
+.datumbox div{font-size:.85rem;color:var(--grau)}
+.datumbox strong{display:block;font-size:1.15rem;color:var(--text)}
+.detail section{margin:1.2rem 0}
+.detail h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--grau);margin:0 0 .4rem}
+.kennungen{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.25rem .9rem;margin:0;font-size:.92rem}
+.kennungen dt{color:var(--grau)}
+.kennungen dd{margin:0;word-break:break-word}
+.hinweis{font-size:.82rem;color:var(--grau)}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}
+.zitat{background:var(--karte);border:1px solid var(--linie);border-radius:8px;padding:.6rem .8rem;font-size:.92rem}
+.tagliste{display:flex;flex-wrap:wrap;gap:.3rem}
+.tagliste button{font-size:.8rem;border:1px solid var(--linie);background:var(--karte);border-radius:4px;padding:.1rem .45rem;cursor:pointer}
+.tagliste button:hover{border-color:var(--petrol)}
+.aehnlich{list-style:none;margin:0;padding:0}
+.aehnlich li{padding:.5rem 0;border-bottom:1px solid var(--linie)}
+.aehnlich a{font-weight:600;text-decoration:none}
+.aehnlich a:hover{text-decoration:underline}
+/* Seitenteile */
+.abschnitt{margin-top:2.5rem;border-top:1px solid var(--linie);padding-top:1rem}
+.abschnitt h2{font-size:1.15rem;margin:0 0 .6rem}
+.feedliste{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:.5rem}
+.feedliste li{display:flex;gap:.5rem;align-items:center;justify-content:space-between;background:var(--karte);border:1px solid var(--linie);border-radius:8px;padding:.45rem .6rem;font-size:.9rem}
+.hilfe table{border-collapse:collapse;width:100%;font-size:.9rem}
+.hilfe th,.hilfe td{text-align:left;border-bottom:1px solid var(--linie);padding:.35rem .5rem;vertical-align:top}
+.hilfe code{font-family:ui-monospace,Consolas,monospace;background:var(--petrol-hell);padding:.05rem .3rem;border-radius:4px}
+.film video{width:100%;max-width:52rem;height:auto;border-radius:10px;background:#000;display:block}
+.film p{color:var(--grau);font-size:.9rem;margin:.5rem 0 0}
+.meldung{position:fixed;left:50%;bottom:1.2rem;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:.5rem 1rem;border-radius:8px;font-size:.9rem;z-index:50;box-shadow:0 4px 14px #0004}
 footer{margin-top:3rem;border-top:1px solid var(--linie);padding:1.2rem 0 2.5rem;font-size:.85rem;color:var(--grau)}
 footer p{margin:.4rem 0;white-space:pre-line}
-@media (max-width:40rem){body{font-size:15px}select{flex:1 1 45%}}
-.links{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;margin-top:.8rem;font-size:.9rem}
-.links a{color:#fff;text-decoration:underline;text-decoration-color:#F2B544;text-underline-offset:3px}
-.links a:hover{color:#F2B544}
-.film{margin-top:2.5rem;scroll-margin-top:5.5rem}
-.film video{width:100%;height:auto;border-radius:10px;background:#000;display:block}
-.film p{color:var(--grau);font-size:.9rem;margin:.5rem 0 0}
+@media print{.suchleiste,aside,.zeilenlinks,.knopfreihe,.blaettern,.abschnitt,header .kopflinks,.eintrag input{display:none!important}.raster{display:block}}
 </style>
 </head>
 <body>
 <header><svg class="netz" viewBox="235 0 285 191" preserveAspectRatio="xMaxYMid meet" aria-hidden="true" focusable="false"><g stroke="#FFFFFF" stroke-opacity=".22" stroke-width="1.5" fill="none"><line x1="407.5" y1="141.3" x2="413.5" y2="112.3"/><line x1="297.6" y1="51.4" x2="257.5" y2="87.6"/><line x1="273.5" y1="61.5" x2="257.5" y2="87.6"/><line x1="296.2" y1="95.4" x2="257.5" y2="87.6"/><line x1="363.1" y1="103.2" x2="377.0" y2="107.7"/><line x1="495.5" y1="169.3" x2="413.5" y2="112.3"/><line x1="273.5" y1="61.5" x2="289.4" y2="14.4"/><line x1="289.4" y1="14.4" x2="297.6" y2="51.4"/><line x1="481.1" y1="87.9" x2="413.5" y2="112.3"/><line x1="363.1" y1="103.2" x2="382.1" y2="21.7"/><line x1="377.0" y1="107.7" x2="382.1" y2="21.7"/><line x1="273.5" y1="61.5" x2="272.7" y2="144.0"/><line x1="407.5" y1="141.3" x2="495.5" y2="169.3"/><line x1="296.2" y1="95.4" x2="272.7" y2="144.0"/><line x1="296.2" y1="95.4" x2="297.6" y2="51.4"/><line x1="273.5" y1="61.5" x2="297.6" y2="51.4"/><line x1="377.0" y1="107.7" x2="407.5" y2="141.3"/><line x1="363.1" y1="103.2" x2="407.5" y2="141.3"/><line x1="481.1" y1="87.9" x2="495.5" y2="169.3"/><line x1="423.4" y1="18.8" x2="413.5" y2="112.3"/><line x1="272.7" y1="144.0" x2="257.5" y2="87.6"/><line x1="296.2" y1="95.4" x2="273.5" y2="61.5"/><line x1="363.1" y1="103.2" x2="413.5" y2="112.3"/><line x1="289.4" y1="14.4" x2="257.5" y2="87.6"/><line x1="377.0" y1="107.7" x2="413.5" y2="112.3"/><line x1="481.1" y1="87.9" x2="423.4" y2="18.8"/><line x1="423.4" y1="18.8" x2="382.1" y2="21.7"/><line x1="112.5" y1="94.6" x2="129.0" y2="74.7"/><line x1="129.0" y1="74.7" x2="125.0" y2="76.9"/><line x1="129.0" y1="74.7" x2="196.4" y2="81.4"/><line x1="129.0" y1="74.7" x2="229.5" y2="109.6"/><line x1="125.0" y1="76.9" x2="116.0" y2="39.3"/><line x1="112.5" y1="94.6" x2="125.0" y2="76.9"/><line x1="229.5" y1="109.6" x2="196.4" y2="81.4"/><line x1="129.0" y1="74.7" x2="116.0" y2="39.3"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.5"><circle cx="363.1" cy="103.2" r="4"/><circle cx="481.1" cy="87.9" r="3.5"/><circle cx="377.0" cy="107.7" r="4"/><circle cx="296.2" cy="95.4" r="3"/><circle cx="407.5" cy="141.3" r="3"/><circle cx="273.5" cy="61.5" r="3"/><circle cx="272.7" cy="144.0" r="5"/><circle cx="423.4" cy="18.8" r="3"/><circle cx="495.5" cy="169.3" r="4"/><circle cx="413.5" cy="112.3" r="5"/><circle cx="289.4" cy="14.4" r="3"/><circle cx="382.1" cy="21.7" r="3"/><circle cx="297.6" cy="51.4" r="3"/><circle cx="257.5" cy="87.6" r="3.5"/><circle cx="112.5" cy="94.6" r="3.5"/><circle cx="129.0" cy="74.7" r="3"/><circle cx="125.0" cy="76.9" r="5"/><circle cx="116.0" cy="39.3" r="5"/><circle cx="229.5" cy="109.6" r="5"/><circle cx="196.4" cy="81.4" r="5"/></g><circle cx="481.1" cy="87.9" r="5" fill="#F2B544" stroke="none"/><circle cx="413.5" cy="112.3" r="5" fill="#F2B544" stroke="none"/><circle cx="289.4" cy="14.4" r="5" fill="#F2B544" stroke="none"/></svg><div class="wrap">
-  <div class="marke"><svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Logo Pflege-KI-Digest"><rect width="300" height="300" fill="#0F4C5C"/><g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none"><line x1="150" y1="152" x2="92" y2="92"/><line x1="150" y1="152" x2="214" y2="82"/><line x1="150" y1="152" x2="232" y2="190"/><line x1="150" y1="152" x2="118" y2="226"/><line x1="150" y1="152" x2="68" y2="170"/><line x1="92" y1="92" x2="68" y2="170" opacity="0.45"/><line x1="214" y1="82" x2="232" y2="190" opacity="0.45"/><line x1="118" y1="226" x2="232" y2="190" opacity="0.45"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-width="8"><circle cx="92" cy="92" r="16"/><circle cx="214" cy="82" r="19"/><circle cx="232" cy="190" r="15"/><circle cx="118" cy="226" r="18"/><circle cx="68" cy="170" r="13"/></g><circle cx="150" cy="152" r="24" fill="#F2B544"/></svg> <div><p class="kicker">Archiv</p>
-  <h1>Pflege-KI-Digest</h1></div></div>
-  <p>Alle bisher veröffentlichten Beiträge zu KI in der Pflege, nach Themen sortiert und durchsuchbar. Jede Meldung mit Quelle und Link zum Original.</p>
-  <p class="stand" id="stand">Lade Archiv …</p>
-  <details class="abo">
-    <summary class="rss">RSS-Feed abonnieren</summary>
-    <div class="abo-box">
-      <p>Feed-Adresse kopieren und in Feedly oder Outlook einfügen. Neue Beiträge erscheinen dann automatisch dort.</p>
-      <div class="abo-zeile">
-        <input id="feedurl" type="text" readonly value="https://ki-pflege.github.io/pflege-ki-digest/feed.xml" aria-label="Adresse des RSS-Feeds">
-        <button type="button" id="kopieren">Adresse kopieren</button>
-      </div>
-      <p class="abo-klein" id="kopiert" role="status"></p>
-      <p class="abo-klein"><strong>Feedly:</strong> „+ Follow“ bzw. „Follow Sources“ → Adresse einfügen.<br><strong>Outlook (klassisch):</strong> Rechtsklick auf „RSS-Feeds“ → „Neuen RSS-Feed hinzufügen“ → Adresse einfügen.</p>
-    </div>
-  </details>
-  <nav class="links" aria-label="Weitere Seiten">
-    <a href="#film">▶ Film: So kommt ein Fachartikel in den Digest (7 min)</a>
-    <a href="aenderungen.html">Änderungen am Digest</a>
+  <div class="marke"><svg class="logo" viewBox="0 0 300 300" role="img" aria-label="Logo Pflege-KI-Digest"><rect width="300" height="300" fill="#0F4C5C"/><g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" fill="none"><line x1="150" y1="152" x2="92" y2="92"/><line x1="150" y1="152" x2="214" y2="82"/><line x1="150" y1="152" x2="232" y2="190"/><line x1="150" y1="152" x2="118" y2="226"/><line x1="150" y1="152" x2="68" y2="170"/><line x1="92" y1="92" x2="68" y2="170" opacity="0.45"/><line x1="214" y1="82" x2="232" y2="190" opacity="0.45"/><line x1="118" y1="226" x2="232" y2="190" opacity="0.45"/></g><g fill="#0F4C5C" stroke="#FFFFFF" stroke-width="8"><circle cx="92" cy="92" r="16"/><circle cx="214" cy="82" r="19"/><circle cx="232" cy="190" r="15"/><circle cx="118" cy="226" r="18"/><circle cx="68" cy="170" r="13"/></g><circle cx="150" cy="152" r="24" fill="#F2B544"/></svg> <div><p class="kicker">Datenbank</p>
+  <h1><a href="./">Pflege-KI-Digest</a></h1></div></div>
+  <p class="unterzeile">Alle veröffentlichten Beiträge zu KI in der Pflege: suchen wie in PubMed, filtern, zitieren und für Zotero exportieren. Jeder Eintrag mit Quelle, Veröffentlichungsdatum und Link zum Original.</p>
+  <p class="stand" id="stand">Lade Datenbank …</p>
+  <nav class="kopflinks" aria-label="Weitere Seiten">
+    <a href="?merkliste=1" id="ml-link">☆ Merkliste (<span id="ml-zahl">0</span>)</a>
+    <a href="#feeds">RSS-Feeds</a>
+    <a href="#hilfe">Hilfe zur Suche</a>
+    <a href="#film">▶ Film: So entsteht der Digest</a>
+    <a href="aenderungen.html">Änderungen</a>
   </nav>
 </div></header>
 
-<div class="suche"><div class="wrap">
-  <div class="zeile">
-    <input type="search" id="q" placeholder="Suchen: z. B. Dokumentation, Sturz, Chatbot …" aria-label="Archiv durchsuchen">
-    <select id="typ" aria-label="Art des Beitrags"><option value="">Alle Arten</option></select>
-    <select id="region" aria-label="Region"><option value="">Alle Regionen</option></select>
-    <select id="zeit" aria-label="Zeitraum">
-      <option value="">Gesamter Zeitraum</option><option value="7">Letzte 7 Tage</option><option value="30">Letzte 30 Tage</option><option value="90">Letzte 3 Monate</option><option value="365">Letztes Jahr</option>
-    </select>
-    <select id="sort" aria-label="Sortierung"><option value="neu">Neueste zuerst</option><option value="nutz">Nützlichste zuerst</option></select>
+<div class="suchleiste"><div class="wrap">
+  <form class="suchzeile" id="suchform" role="search">
+    <label class="sr" for="term">Suchbegriffe</label>
+    <input type="search" id="term" autocomplete="off" placeholder="z. B. Sturz, Dokumentation[ti] AND Pflegeheim, &quot;large language model&quot;">
+    <button class="knopf voll" type="submit">Suchen</button>
+  </form>
+  <div class="unterlinks">
+    <button type="button" class="linkknopf" id="erw-auf" aria-expanded="false" aria-controls="erweitert">Erweiterte Suche</button>
+    <a href="#hilfe">Hilfe</a>
+    <button type="button" class="linkknopf filterknopf" id="filter-auf" aria-expanded="false" aria-controls="filter">Filter</button>
+  </div>
+  <div class="erweitert" id="erweitert" hidden>
+    <h2>Suche zusammenstellen</h2>
+    <div id="bausteine"></div>
+    <div class="knopfreihe">
+      <button type="button" class="knopf klein" id="bs-plus">+ Zeile</button>
+      <button type="button" class="knopf klein voll" id="bs-suchen">Suchen</button>
+      <button type="button" class="knopf klein" id="bs-leeren">Leeren</button>
+    </div>
+    <div class="vorschau" id="bs-vorschau" aria-live="polite"></div>
+    <h2>Suchverlauf</h2>
+    <p class="hinweis" id="verlauf-leer">Noch keine Suchen. Der Verlauf bleibt nur in diesem Browser.</p>
+    <table class="verlauf" id="verlauf" hidden><thead><tr><th>Suche</th><th>Treffer</th><th>Zeit</th><th></th></tr></thead><tbody></tbody></table>
+    <p><button type="button" class="linkknopf" id="verlauf-loeschen" hidden>Verlauf löschen</button></p>
   </div>
 </div></div>
 
 <main class="wrap">
-  <h2>Themen</h2>
-  <div class="chips" id="themen"></div>
-  <h2>Häufige Suchbegriffe</h2>
-  <div class="wolke" id="wolke"></div>
-  <div class="info"><span id="anzahl"></span><button class="zuruecksetzen" id="reset" hidden>Filter zurücksetzen</button></div>
-  <ol class="liste" id="liste"></ol>
-  <button class="mehr" id="mehr" hidden>Weitere anzeigen</button>
-  <section class="film" id="film" aria-labelledby="film-titel">
+  <div class="raster">
+    <aside id="filter" aria-label="Filter">
+      <div class="filterkopf"><h2>Filter</h2><button type="button" class="linkknopf" id="filter-weg">Alle zurücksetzen</button></div>
+      <fieldset class="filtergruppe"><legend>Veröffentlicht</legend>
+        <div id="f-zeit"></div>
+        <div class="datumfeld" id="f-eigen" hidden>
+          <label for="von">von</label><input type="date" id="von">
+          <label for="bis">bis</label><input type="date" id="bis">
+        </div>
+      </fieldset>
+      <fieldset class="filtergruppe"><legend>Art</legend><div id="f-typ"></div></fieldset>
+      <fieldset class="filtergruppe"><legend>Region</legend><div id="f-region"></div></fieldset>
+      <fieldset class="filtergruppe"><legend>Thema</legend><div id="f-thema"></div></fieldset>
+      <fieldset class="filtergruppe"><legend>Pflegebereich</legend><div id="f-bereich"></div></fieldset>
+      <fieldset class="filtergruppe"><legend>Weitere</legend><div id="f-extra"></div></fieldset>
+      <p class="hinweis">Themen und Pflegebereiche werden nach Stichwörtern zugeordnet, Art und Region vom Sprachmodell. Beides kann danebenliegen.</p>
+    </aside>
+
+    <section id="ergebnis" aria-live="polite"></section>
+  </div>
+
+  <section class="abschnitt" id="feeds" aria-labelledby="feeds-titel">
+    <h2 id="feeds-titel">RSS-Feeds abonnieren</h2>
+    <p>Adresse kopieren und in Feedly, Outlook oder einem anderen Feedreader einfügen. Neue Beiträge erscheinen dann automatisch dort.</p>
+    <ul class="feedliste" id="feedliste"></ul>
+    <p class="hinweis"><strong>Feedly:</strong> „+ Follow“ bzw. „Follow Sources“ → Adresse einfügen. <strong>Outlook (klassisch):</strong> Rechtsklick auf „RSS-Feeds“ → „Neuen RSS-Feed hinzufügen“ → Adresse einfügen.</p>
+  </section>
+
+  <section class="abschnitt hilfe" id="hilfe" aria-labelledby="hilfe-titel">
+    <h2 id="hilfe-titel">Hilfe zur Suche</h2>
+    <p>Die Suche funktioniert ähnlich wie in PubMed. Ohne Feldangabe wird in Titel, Kurzfassung, Schlagworten, Autor:innen, Zeitschrift/Quelle, DOI und PMID gesucht. Mehrere Wörter werden mit UND verknüpft. Groß- und Kleinschreibung spielt keine Rolle. Wörter ab fünf Buchstaben werden auch innerhalb längerer Wörter gefunden (<code>sturz</code> findet „Sturzrisiko“).</p>
+    <table>
+      <thead><tr><th>Eingabe</th><th>Bedeutung</th></tr></thead>
+      <tbody>
+        <tr><td><code>delir pflege</code></td><td>beide Begriffe (UND)</td></tr>
+        <tr><td><code>delir OR delirium</code></td><td>einer der Begriffe (auch <code>ODER</code>)</td></tr>
+        <tr><td><code>chatbot NOT studierende</code></td><td>ohne den zweiten Begriff (auch <code>NICHT</code>)</td></tr>
+        <tr><td><code>(sturz OR dekubitus) AND pflegeheim</code></td><td>Klammern legen die Reihenfolge fest; UND bindet stärker als ODER</td></tr>
+        <tr><td><code>"early warning score"</code></td><td>genaue Wortfolge</td></tr>
+        <tr><td><code>dokument*</code></td><td>Wortanfang (Trunkierung)</td></tr>
+        <tr><td><code>sepsis[ti]</code></td><td>nur im Titel</td></tr>
+        <tr><td><code>sepsis[tiab]</code></td><td>Titel und Kurzfassung</td></tr>
+        <tr><td><code>Müller[au]</code></td><td>Autor:in (soweit bekannt)</td></tr>
+        <tr><td><code>JMIR[ta]</code></td><td>Zeitschrift oder Quelle</td></tr>
+        <tr><td><code>Delir[kw]</code></td><td>Schlagwort</td></tr>
+        <tr><td><code>Ethik[th]</code>, <code>Intensiv[pb]</code></td><td>Thema, Pflegebereich</td></tr>
+        <tr><td><code>Studie[pt]</code></td><td>Art des Beitrags (Studie, Preprint, Bericht …)</td></tr>
+        <tr><td><code>AT[region]</code></td><td>Region (AT, DE, CH, DACH, international)</td></tr>
+        <tr><td><code>2026/11:2026/12[dp]</code></td><td>Veröffentlichungszeitraum (auch <code>2026[dp]</code> oder <code>2026/11/15:2026/12/01[dp]</code>)</td></tr>
+        <tr><td><code>10.2196/101826[doi]</code>, <code>43167147[pmid]</code></td><td>DOI oder PubMed-ID</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Synonyme:</strong> Gängige Begriffe werden zweisprachig ergänzt, z. B. <code>Sturz</code> auch als „falls“, <code>Dekubitus</code> auch als „pressure injury“, <code>KI</code> auch als „AI“ und „artificial intelligence“. Wie genau gesucht wurde, steht unter „Suchdetails“ über der Trefferliste. Ohne Ergänzung sucht ein Begriff in Anführungszeichen.</p>
+    <p><strong>Export:</strong> Treffer anhaken (oder alle) und unter „Exportieren“ als CSV (Excel), RIS (Zotero, Citavi, EndNote) oder BibTeX speichern. In Zotero: Datei → Importieren. Die Merkliste bleibt nur in diesem Browser gespeichert.</p>
+    <p class="hinweis">Autor:innen, Zeitschrift, DOI, PMID und „frei zugänglich“ stammen von OpenAlex und fehlen bei Nachrichten und bei Artikeln, die OpenAlex (noch) nicht kennt. Die Kurzfassungen sind automatisch erstellt und keine Abstracts; maßgeblich ist immer das Original.</p>
+  </section>
+
+  <section class="abschnitt film" id="film" aria-labelledby="film-titel">
     <h2 id="film-titel">So entsteht der Digest</h2>
     <video controls preload="none" poster="fahrt-eines-fachartikels.jpg">
       <source src="fahrt-eines-fachartikels.mp4" type="video/mp4">
       Ihr Browser kann das Video nicht abspielen. <a href="fahrt-eines-fachartikels.mp4">Video herunterladen</a>.
     </video>
-    <p>„Die Fahrt eines Fachartikels“: Ein Beitrag fährt Station für Station durch die drei Abläufe Newsfeed, LinkedIn und Archiv. Animation mit Sprecherin (synthetische Stimme), 7:28 min, Stand 04.12.2026. Seither sind weitere Quellen dazugekommen, siehe <a href="aenderungen.html">Änderungen</a>.</p>
+    <p>„Die Fahrt eines Fachartikels“: Ein Beitrag fährt Station für Station durch die drei Abläufe Newsfeed, LinkedIn und Archiv. Animation mit Sprecherin (synthetische Stimme), 7:28 min, Stand 04.12.2026. Seither ist einiges dazugekommen, siehe <a href="aenderungen.html">Änderungen</a>.</p>
   </section>
+
   <footer>
-    <p>Die Beiträge stammen aus rund 80 Quellen: Fachportale, Fachzeitschriften, Blogs, News-Feeds und Google-News-Suchen zu Anbieter:innen und Forschenden, dazu Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL. Gesammelt wird automatisch, bewertet von einem lokal laufenden Sprachmodell. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Vor der Veröffentlichung wird jeder Digest von Hand freigegeben. Kurzfassungen können Fehler enthalten, maßgeblich sind die verlinkten Originale. Alle Rechte an den verlinkten Inhalten liegen bei den jeweiligen Urheber:innen und Verlagen.</p>
-    <p><a href="aenderungen.html">Änderungen am Digest</a> · <a href="#film">Film: So entsteht der Digest</a></p>
-    <p>RSS-Feed zum Abonnieren in Feedly, Outlook oder einem anderen Feedreader: <a href="feed.xml">https://ki-pflege.github.io/pflege-ki-digest/feed.xml</a></p>
+    <p>Die Beiträge stammen aus rund 80 Quellen: Fachportale, Fachzeitschriften, Blogs, News-Feeds und Google-News-Suchen zu Anbieter:innen und Forschenden, dazu Literatursuchen in PubMed, Europe PMC, OpenAlex und CINAHL. Gesammelt wird automatisch, bewertet von einem lokal laufenden Sprachmodell. Die Kurzfassungen formuliert seit 23.11.2026 Claude (Anthropic), ältere stammen vom lokalen Modell. Bibliografische Angaben: <a href="https://openalex.org/">OpenAlex</a> (CC0).</p>
+    <p><a href="aenderungen.html">Änderungen am Digest</a> · <a href="#film">Film: So entsteht der Digest</a> · <a href="#feeds">RSS-Feeds</a></p>
     <p id="fuss"></p>
     <p id="impressum"></p>
   </footer>
 </main>
+<div class="meldung" id="meldung" role="status" hidden></div>
 
 <script>
 (function () {
+  'use strict';
+  // ---------- Grundlagen ----------
   var REGIONEN = { AT: 'Österreich', DE: 'Deutschland', CH: 'Schweiz', DACH: 'DACH', international: 'International' };
-  var OHNE = /^(?:(?:ki|k\.i\.|ai|a\.i\.|künstliche|künstlicher|intelligenz|artificial|intelligence|generativ|generative|generativer|generativen|genai|pflege|pflegearbeit|pflegekräfte|pflegekraft|pflegepersonal|pflegefachpersonen|pflegefachkräfte|pflegepraxis|pflegebereich|pflegewesen|krankenpflege|nursing|nurses|care|healthcare|gesundheit|gesundheitswesen|gesundheitsversorgung|digitalisierung|digital|digitale|technologie|technologien|technik|innovation|innovationen|studie|forschung|maschinelles|lernen|machine|learning|in|im|der|die|das|und|für|of|and)[\s\-–/]*)+$/i;
-  var SEITE = 30;
-  var alle = [], themen = [], zustand = { q: '', thema: '', typ: '', region: '', zeit: '', sort: 'neu', n: SEITE };
+  var ZEITEN = [['', 'Gesamter Zeitraum'], ['7', 'Letzte 7 Tage'], ['30', 'Letzte 30 Tage'], ['90', 'Letzte 3 Monate'], ['365', 'Letztes Jahr'], ['eigen', 'Eigener Zeitraum']];
+  var EXTRAS = [['lesetipp', '★ Lesetipp (Nutzwert ab 4)', function (e) { return e.n >= 4; }],
+    ['frei', 'Volltext frei zugänglich', function (e) { return !!e.fz; }],
+    ['doi', 'Mit DOI oder PMID', function (e) { return !!(e.doi || e.pmid); }],
+    ['archiv', 'Aus dem Archiv nachgereicht', function (e) { return !!e.a; }]];
+  var SORT = [['rel', 'Beste Übereinstimmung'], ['pub', 'Veröffentlicht: neueste zuerst'], ['pubalt', 'Veröffentlicht: älteste zuerst'],
+    ['digest', 'Im Digest: neueste zuerst'], ['nutz', 'Nutzwert'], ['titel', 'Titel A–Z'], ['autor', 'Erstautor:in A–Z']];
+  var MONATE = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  var SYNONYME = [
+    ['ki', 'künstliche intelligenz', 'ai', 'artificial intelligence'],
+    ['maschinelles lernen', 'machine learning'],
+    ['deep learning', 'tiefes lernen'],
+    ['sprachmodell', 'sprachmodelle', 'llm', 'llms', 'large language model', 'large language models', 'language model', 'language models'],
+    ['chatbot', 'chatbots', 'conversational agent', 'conversational agents'],
+    ['generative ki', 'generative ai', 'genai'],
+    ['pflege', 'nursing', 'nurse', 'nurses'],
+    ['pflegeperson', 'pflegepersonen', 'pflegekräfte', 'pflegefachpersonen', 'nurse', 'nurses'],
+    ['sturz', 'stürze', 'sturzrisiko', 'falls', 'fall risk', 'fall prevention', 'fall detection'],
+    ['dekubitus', 'pressure injury', 'pressure injuries', 'pressure ulcer', 'pressure ulcers'],
+    ['delir', 'delirium'],
+    ['demenz', 'dementia', 'alzheimer'],
+    ['sepsis', 'septic'],
+    ['dokumentation', 'documentation', 'pflegedokumentation', 'clinical documentation'],
+    ['ausbildung', 'education', 'nursing education', 'curriculum'],
+    ['studierende', 'students', 'student'],
+    ['roboter', 'robotik', 'robot', 'robots', 'robotics'],
+    ['frühwarnscore', 'frühwarnsystem', 'early warning', 'early warning score'],
+    ['telemedizin', 'telepflege', 'telehealth', 'telemedicine', 'telenursing'],
+    ['intensivstation', 'intensivpflege', 'intensive care', 'icu', 'critical care'],
+    ['pflegeheim', 'langzeitpflege', 'nursing home', 'nursing homes', 'long-term care', 'care home'],
+    ['hauskrankenpflege', 'häusliche pflege', 'mobile pflege', 'home care', 'home health'],
+    ['ethik', 'ethics', 'ethical'],
+    ['datenschutz', 'privacy', 'data protection'],
+    ['schmerz', 'pain'],
+    ['wunde', 'wunden', 'wound', 'wounds'],
+    ['medikation', 'medication', 'medikamente'],
+    ['patientensicherheit', 'patient safety'],
+    ['dienstplan', 'dienstplanung', 'staffing', 'scheduling'],
+    ['österreich', 'austria', 'austrian'],
+    ['deutschland', 'germany', 'german'],
+    ['schweiz', 'switzerland', 'swiss']
+  ];
+  var FELDER = {
+    ti: 'Titel', tiab: 'Titel/Kurzfassung', au: 'Autor:in', ta: 'Zeitschrift/Quelle', kw: 'Schlagwort', th: 'Thema', pb: 'Pflegebereich',
+    pt: 'Art', region: 'Region', dp: 'Veröffentlicht', doi: 'DOI', pmid: 'PMID', alle: 'Alle Felder'
+  };
+  var FELD_ALIAS = { title: 'ti', tw: 'tiab', ab: 'tiab', author: 'au', jour: 'ta', so: 'ta', journal: 'ta', quelle: 'ta', mh: 'kw', sw: 'kw',
+    thema: 'th', bereich: 'pb', ty: 'pt', typ: 'pt', art: 'pt', rg: 'region', pdat: 'dp', datum: 'dp', all: 'alle', af: 'alle' };
+  var STOP = {};
+  ('der die das und oder für mit von zur zum ein eine einer eines den dem des auf aus bei als auch sich wie wird werden wurde ist sind nicht zu im in an the and of for with to on by from a an or as is are was were be this that these using based study studie analysis via its their into among between ki ai artificial intelligence künstliche pflege nursing nurse nurses care health').split(' ').forEach(function (w) { STOP[w] = 1; });
+
   var $ = function (id) { return document.getElementById(id); };
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-  function datum(iso) { var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric' }); }
-  function markiere(text, woerter) {
-    var t = esc(text); if (!woerter.length) return t;
-    woerter.forEach(function (w) { if (w.length < 2) return; var re = new RegExp('(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'); t = t.replace(re, '<mark>$1</mark>'); });
+  var alle = [], nachId = {}, info = {}, themen = [], bereiche = [], typen = [], feeds = [];
+  var zustand = neuerZustand();
+  var auswahl = {};          // angehakte Treffer (ids)
+  var letzteTreffer = [];    // aktuelle Trefferliste (für Export „alle Treffer“)
+  var aehnlichVek = null;
+
+  function neuerZustand() { return { term: '', typ: [], region: [], thema: [], bereich: [], extra: [], zeit: '', von: '', bis: '', sort: '', seite: 1, anzahl: 20, id: '', merkliste: false }; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function norm(s) { return String(s || '').toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  function dt(iso) { var d = new Date(iso); return isNaN(d) ? null : d; }
+  function datum(iso) { var d = dt(iso); return d ? d.toLocaleDateString('de-AT', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Vienna' }) : ''; }
+  // Veröffentlichungsdatum: Online-Datum. Liegt das gelieferte Datum deutlich nach der Aufnahme in den Digest,
+  // ist es ein Heftdatum: dann gilt das OpenAlex-Datum, sonst zum Sortieren das Digest-Datum.
+  function pubIso(e) { return e._pubIso !== undefined ? e._pubIso : pubBerechnen(e); }
+  function pubBerechnen(e) {
+    var dg = e.d ? Date.parse(e.d + 'T23:59:59Z') + 2 * 864e5 : Infinity, v = dt(e.v), pd = e.pd ? dt(e.pd + 'T12:00:00Z') : null;
+    e._heft = '';
+    if (v && v.getTime() <= dg) return (e._pubIso = e.v);
+    if (pd && pd.getTime() <= dg) { if (v) e._heft = e.v; return (e._pubIso = e.pd + 'T12:00:00Z'); }
+    if (v) { e._heft = e.v; e._pubIso = ''; return ''; }
+    return (e._pubIso = pd ? e.pd + 'T12:00:00Z' : '');
+  }
+  function pubAnzeige(e) {
+    var p = pubIso(e);
+    if (p) return '<strong>' + datum(p) + '</strong>' + (e._heft ? ' (Heft ' + datum(e._heft) + ')' : '');
+    if (e._heft) return '<strong>Heft ' + datum(e._heft) + '</strong> (online bereits erschienen)';
+    return '<strong>unbekannt</strong>';
+  }
+  function vorWann(iso) {
+    var d = dt(iso); if (!d) return '';
+    var t = Math.floor((Date.now() - d.getTime()) / 864e5);
+    if (t < 1) return 'heute'; if (t === 1) return 'gestern'; if (t < 60) return 'vor ' + t + ' Tagen';
+    var m = Math.round(t / 30.4); if (m < 24) return 'vor ' + m + ' Monaten'; return 'vor ' + Math.round(t / 365) + ' Jahren';
+  }
+  function meldung(text) { var m = $('meldung'); m.textContent = text; m.hidden = false; clearTimeout(meldung.t); meldung.t = setTimeout(function () { m.hidden = true; }, 2600); }
+  function kopieren(text, ok) {
+    function fertig() { meldung(ok || 'Kopiert.'); }
+    function alt() { var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); fertig(); } catch (e) { meldung('Kopieren nicht möglich.'); } t.remove(); }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(fertig, alt); else alt();
+  }
+  function fnv(s, seed) { var h = seed >>> 0; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h; }
+  function kennung(l) { return ('000000' + fnv(l, 0x811c9dc5).toString(36)).slice(-7) + ('000000' + fnv(l, 0x9747b28c).toString(36)).slice(-7).slice(0, 3); }
+  function zeitschrift(e) { return e.jm || e.j || ''; }
+  function quelleKurz(e) { return zeitschrift(e) || e.q || ''; }
+
+  // ---------- Namen ----------
+  function teileName(n) {
+    n = String(n || '').trim();
+    if (n.indexOf(',') > 0) { var p = n.split(','); return { nach: p[0].trim(), vor: p.slice(1).join(' ').trim() }; }
+    var w = n.split(/\s+/); if (w.length === 1) return { nach: w[0], vor: '' };
+    var i = w.length - 1;
+    while (i > 1 && /^(van|von|der|den|de|da|del|di|du|le|la|zu|ten|ter)$/i.test(w[i - 1])) i--;
+    return { nach: w.slice(i).join(' '), vor: w.slice(0, i).join(' ') };
+  }
+  function initialen(vor, mitPunkt) {
+    return vor.split(/[\s.]+/).filter(Boolean).map(function (t) { return t.split('-').map(function (x) { return x.charAt(0).toUpperCase() + (mitPunkt ? '.' : ''); }).join(mitPunkt ? '-' : ''); }).join(mitPunkt ? ' ' : '');
+  }
+  function namePubmed(n) { var t = teileName(n); return t.nach + (t.vor ? ' ' + initialen(t.vor, false) : ''); }
+  function nameApa(n) { var t = teileName(n); return t.nach + (t.vor ? ', ' + initialen(t.vor, true) : ''); }
+  function autorenZeile(e, max) {
+    if (!e.au || !e.au.length) return '';
+    var a = e.au.map(namePubmed);
+    if (max && a.length > max) return a.slice(0, max).join(', ') + ' et al.';
+    return a.join(', ') + (e.al ? ' et al.' : '') + '.';
+  }
+
+  // ---------- Daten vorbereiten ----------
+  function vorbereiten(e) {
+    e.s = e.s || []; e.k = e.k || []; e.b = e.b || []; e.au = e.au || null;
+    if (!e.id) e.id = kennung(e.l);
+    e._ti = norm(e.t);
+    e._ab = norm(e.z);
+    e._kw = norm(e.s.join(' | '));
+    e._au = norm((e.au || []).join(' | '));
+    e._ta = norm(zeitschrift(e) + ' | ' + e.q);
+    e._th = norm(e.k.join(' | '));
+    e._pb = norm(e.b.join(' | '));
+    e._pt = norm(e.ty);
+    e._rg = norm(e.r + (['AT', 'DE', 'CH', 'DACH'].indexOf(e.r) >= 0 ? ' dach' : ''));
+    e._id = norm((e.doi || '') + ' ' + (e.pmid || ''));
+    e._pub = (dt(pubBerechnen(e)) || dt(e.d + 'T12:00:00Z') || new Date(0)).getTime();
+    return e;
+  }
+
+  // ---------- Suchsprache ----------
+  function zerlege(text) {
+    var t = [], i = 0, s = String(text || '');
+    while (i < s.length) {
+      var c = s.charAt(i);
+      if (/\s/.test(c)) { i++; continue; }
+      if (c === '(' || c === ')') { t.push({ art: c }); i++; continue; }
+      var wert, phrase = false;
+      if (c === '"' || c === '„' || c === '“' || c === '”') {
+        var j = i + 1; while (j < s.length && !/["“”]/.test(s.charAt(j))) j++;
+        wert = s.slice(i + 1, j); phrase = true; i = j + 1;
+      } else {
+        var k = i; while (k < s.length && !/[\s()\[]/.test(s.charAt(k))) k++;
+        wert = s.slice(i, k); i = k;
+      }
+      var feld = '';
+      var m = /^\s*\[([^\]]*)\]/.exec(s.slice(i));
+      if (m) { feld = m[1].trim().toLowerCase(); feld = FELD_ALIAS[feld] || feld; if (!FELDER[feld]) feld = ''; i += m[0].length; }
+      if (!phrase && !feld) {
+        var op = wert.toUpperCase();
+        if (op === 'AND' || op === 'UND' || op === '&&') { t.push({ art: 'AND' }); continue; }
+        if (op === 'OR' || op === 'ODER' || op === '||') { t.push({ art: 'OR' }); continue; }
+        if (op === 'NOT' || op === 'NICHT') { t.push({ art: 'NOT' }); continue; }
+      }
+      if (wert.trim() === '') continue;
+      t.push({ art: 'wort', wert: wert.trim(), phrase: phrase, feld: feld || 'alle' });
+    }
     return t;
   }
-  function ausUrl() {
-    var p = new URLSearchParams(location.search);
-    ['q', 'thema', 'typ', 'region', 'zeit', 'sort'].forEach(function (k) { if (p.get(k)) zustand[k] = p.get(k); });
+  function parse(tokens) {
+    var p = 0;
+    function oder() {
+      var l = und(); while (p < tokens.length && tokens[p].art === 'OR') { p++; var r = und(); l = r ? (l ? { op: 'OR', l: l, r: r } : r) : l; } return l;
+    }
+    function und() {
+      var l = null;
+      while (p < tokens.length) {
+        var t = tokens[p];
+        if (t.art === ')' || t.art === 'OR') break;
+        var nicht = false;
+        if (t.art === 'AND') { p++; continue; }
+        if (t.art === 'NOT') { nicht = true; p++; }
+        var r = einzel(); if (!r) continue;
+        if (nicht) r = { op: 'NOT', k: r };
+        l = l ? { op: 'AND', l: l, r: r } : r;
+      }
+      return l;
+    }
+    function einzel() {
+      var t = tokens[p]; if (!t) return null;
+      if (t.art === '(') { p++; var e = oder(); if (tokens[p] && tokens[p].art === ')') p++; return e; }
+      if (t.art === 'wort') { p++; return begriff(t); }
+      p++; return null;
+    }
+    var baum = oder();
+    return baum;
   }
-  function inUrl() {
-    var p = new URLSearchParams();
-    ['q', 'thema', 'typ', 'region', 'zeit'].forEach(function (k) { if (zustand[k]) p.set(k, zustand[k]); });
-    if (zustand.sort !== 'neu') p.set('sort', zustand.sort);
-    var s = p.toString(); history.replaceState(null, '', s ? '?' + s : location.pathname);
+  function synonyme(w) {
+    var n = norm(w), erg = [];
+    SYNONYME.forEach(function (g) { if (g.some(function (x) { return norm(x) === n; })) g.forEach(function (x) { if (norm(x) !== n && erg.indexOf(x) < 0) erg.push(x); }); });
+    return erg;
   }
-  function gefiltert(ohneThema) {
-    var woerter = norm(zustand.q).split(/\s+/).filter(Boolean);
-    var grenze = zustand.zeit ? Date.now() - Number(zustand.zeit) * 864e5 : 0;
-    return alle.filter(function (e) {
-      if (!ohneThema && zustand.thema && e.k.indexOf(zustand.thema) < 0) return false;
-      if (zustand.typ && e.ty !== zustand.typ) return false;
-      if (zustand.region && e.r !== zustand.region) return false;
-      if (grenze && new Date(e.d).getTime() < grenze) return false;
-      for (var i = 0; i < woerter.length; i++) if (e._such.indexOf(woerter[i]) < 0) return false;
-      return true;
+  function begriff(t) {
+    var w = t.wert, b = { op: 'T', feld: t.feld, wert: w, phrase: t.phrase };
+    if (t.feld === 'dp') { b.bereich = zeitraum(w); return b; }
+    if (!t.phrase && /^(alle|ti|tiab|kw)$/.test(t.feld) && w.indexOf('*') < 0) {
+      var syn = synonyme(w);
+      if (syn.length) return { op: 'SYN', feld: t.feld, haupt: b, syn: syn.map(function (x) { return { op: 'T', feld: t.feld, wert: x, phrase: true }; }) };
+    }
+    return b;
+  }
+  function zeitraum(w) {
+    function teil(x, ende) {
+      var m = /^(\d{4})(?:[\/\-.](\d{1,2}))?(?:[\/\-.](\d{1,2}))?$/.exec(x.trim()); if (!m) return null;
+      var j = +m[1], mo = m[2] ? +m[2] - 1 : (ende ? 11 : 0), d = m[3] ? +m[3] : (ende ? new Date(Date.UTC(j, mo + 1, 0)).getUTCDate() : 1);
+      return Date.UTC(j, mo, d, ende ? 23 : 0, ende ? 59 : 0, ende ? 59 : 0);
+    }
+    var p = w.split(':');
+    var a = teil(p[0], false), z = teil(p[1] || p[0], true);
+    if (p[1] === '3000' || /^jetzt|heute|now|present$/i.test(p[1] || '')) z = Date.now() + 864e5;
+    return a === null || z === null ? null : [a, z];
+  }
+  var FELDTEXT = { ti: ['_ti'], tiab: ['_ti', '_ab'], au: ['_au'], ta: ['_ta'], kw: ['_kw'], th: ['_th'], pb: ['_pb'], pt: ['_pt'], region: ['_rg'], doi: ['_id'], pmid: ['_id'],
+    alle: ['_ti', '_ab', '_kw', '_au', '_ta', '_id'] };
+  var GEWICHT = { _ti: 4, _kw: 2.5, _ab: 1.2, _au: 2, _ta: 1, _th: 1, _pb: 1, _pt: .5, _rg: .5, _id: 3 };
+  function regexFuer(b) {
+    if (b._re !== undefined) return b._re;
+    var w = norm(b.wert).trim(), stern = /\*$/.test(w);
+    w = w.replace(/\*+$/, '');
+    if (!w) return (b._re = null);
+    var q = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[\\s\\-–]+');
+    var anfang = '(?:^|[^a-z0-9])';
+    var re;
+    if (b.feld === 'pt' || b.feld === 'region') re = new RegExp(anfang + q, 'i');
+    else if (b.phrase) re = new RegExp(anfang + q + '(?![a-z0-9])', 'i');
+    else if (stern) re = new RegExp(anfang + q, 'i');
+    else if (w.length >= 5) re = new RegExp(q, 'i');
+    else if (w.length === 4) re = new RegExp(anfang + q, 'i');
+    else re = new RegExp(anfang + q + '(?![a-z0-9])', 'i');
+    return (b._re = re);
+  }
+  // liefert Punktzahl > 0 bei Treffer, 0 sonst
+  function pruefe(b, e) {
+    if (!b) return 1;
+    switch (b.op) {
+      case 'AND': var l = pruefe(b.l, e); if (!l) return 0; var r = pruefe(b.r, e); return r ? l + r : 0;
+      case 'OR': var a = pruefe(b.l, e), c = pruefe(b.r, e); return a + c;
+      case 'NOT': return pruefe(b.k, e) ? 0 : 0.0001;
+      case 'SYN': var s = pruefe(b.haupt, e); b.syn.forEach(function (x) { s += pruefe(x, e) * 0.8; }); return s;
+      case 'T':
+        if (b.feld === 'dp') { return b.bereich && e._pub >= b.bereich[0] && e._pub <= b.bereich[1] ? 0.5 : 0; }
+        var re = regexFuer(b); if (!re) return 0.0001;
+        var p = 0; FELDTEXT[b.feld].forEach(function (f) { if (re.test(e[f])) p += GEWICHT[f] || 1; });
+        return p;
+    }
+    return 0;
+  }
+  function begriffe(b, liste) {
+    liste = liste || [];
+    if (!b) return liste;
+    if (b.op === 'AND' || b.op === 'OR') { begriffe(b.l, liste); begriffe(b.r, liste); }
+    else if (b.op === 'SYN') { begriffe(b.haupt, liste); b.syn.forEach(function (x) { begriffe(x, liste); }); }
+    else if (b.op === 'T' && b.feld !== 'dp') liste.push(b);
+    return liste;
+  }
+  function alsText(b, oben) {
+    if (!b) return '';
+    var fe = function (f) { return f === 'alle' ? '' : '[' + f + ']'; };
+    switch (b.op) {
+      case 'AND': return (oben ? '' : '(') + alsText(b.l) + ' AND ' + alsText(b.r) + (oben ? '' : ')');
+      case 'OR': return '(' + alsText(b.l) + ' OR ' + alsText(b.r) + ')';
+      case 'NOT': return 'NOT ' + alsText(b.k);
+      case 'SYN': return '(' + [b.haupt].concat(b.syn).map(function (x) { return alsText(x); }).join(' OR ') + ')';
+      case 'T': return (b.phrase || /\s/.test(b.wert) ? '"' + b.wert + '"' : b.wert) + fe(b.feld);
+    }
+    return '';
+  }
+  function markiere(text, bs) {
+    var t = esc(text);
+    bs.forEach(function (b) {
+      if (b.feld !== 'alle' && b.feld !== 'ti' && b.feld !== 'tiab' && b.feld !== 'kw') return;
+      var w = String(b.wert).replace(/\*+$/, ''); if (w.length < 2) return;
+      var q = esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '[\\s\\-–]+');
+      try { t = t.replace(new RegExp('(' + q + ')(?![^<]*>)', 'gi'), '<mark>$1</mark>'); } catch (e) {}
     });
+    return t;
   }
-  function zeichneThemen() {
-    var basis = gefiltert(true), html = '';
-    var zahl = function (t) { return basis.filter(function (e) { return e.k.indexOf(t) >= 0; }).length; };
-    html += '<button class="chip" data-thema="" aria-pressed="' + (!zustand.thema) + '">Alle<span class="n">' + basis.length + '</span></button>';
-    themen.forEach(function (t) { var n = zahl(t); if (!n && zustand.thema !== t) return;
-      html += '<button class="chip" data-thema="' + esc(t) + '" aria-pressed="' + (zustand.thema === t) + '">' + esc(t) + '<span class="n">' + n + '</span></button>'; });
-    $('themen').innerHTML = html;
+
+  // ---------- Filtern ----------
+  function zeitGrenzen() {
+    if (zustand.zeit === 'eigen') {
+      var a = zustand.von ? Date.parse(zustand.von + 'T00:00:00') : -Infinity, z = zustand.bis ? Date.parse(zustand.bis + 'T23:59:59') : Infinity;
+      return [a, z];
+    }
+    if (zustand.zeit) return [Date.now() - Number(zustand.zeit) * 864e5, Infinity];
+    return null;
   }
-  function zeichneWolke() {
-    var z = {};
-    alle.forEach(function (e) { e.s.forEach(function (w) { if (OHNE.test(w)) return; var k = w.toLowerCase(); z[k] = z[k] || { w: w, n: 0 }; z[k].n++; }); });
-    var top = Object.keys(z).map(function (k) { return z[k]; }).filter(function (x) { return x.n > 1; }).sort(function (a, b) { return b.n - a.n; }).slice(0, 24);
-    if (!top.length) top = Object.keys(z).map(function (k) { return z[k]; }).slice(0, 16);
-    $('wolke').innerHTML = top.map(function (x) { return '<button data-q="' + esc(x.w) + '">' + esc(x.w) + '</button>'; }).join('');
+  function passt(e, ohne) {
+    var g = zeitGrenzen();
+    if (g && (e._pub < g[0] || e._pub > g[1])) return false;
+    if (ohne !== 'typ' && zustand.typ.length && zustand.typ.indexOf(e.ty) < 0) return false;
+    if (ohne !== 'region' && zustand.region.length && zustand.region.indexOf(e.r) < 0) return false;
+    if (ohne !== 'thema' && zustand.thema.length && !zustand.thema.some(function (t) { return e.k.indexOf(t) >= 0; })) return false;
+    if (ohne !== 'bereich' && zustand.bereich.length && !zustand.bereich.some(function (t) { return e.b.indexOf(t) >= 0; })) return false;
+    if (ohne !== 'extra') for (var i = 0; i < EXTRAS.length; i++) if (zustand.extra.indexOf(EXTRAS[i][0]) >= 0 && !EXTRAS[i][2](e)) return false;
+    return true;
+  }
+
+  // ---------- Merkliste und Verlauf (nur im Browser) ----------
+  function lies(k, std) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? std : v; } catch (e) { return std; } }
+  function schreib(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function merkliste() { return lies('pkd-merkliste', []); }
+  function gemerkt(id) { return merkliste().indexOf(id) >= 0; }
+  function merken(ids, an) {
+    var m = merkliste();
+    ids.forEach(function (id) { var i = m.indexOf(id); if (an && i < 0) m.push(id); if (!an && i >= 0) m.splice(i, 1); });
+    schreib('pkd-merkliste', m); $('ml-zahl').textContent = m.length;
+  }
+  function verlaufMerken(term, n) {
+    if (!term) return;
+    var v = lies('pkd-verlauf', []).filter(function (x) { return x.term !== term; });
+    v.unshift({ term: term, n: n, zeit: Date.now() }); schreib('pkd-verlauf', v.slice(0, 15)); zeichneVerlauf();
+  }
+  function zeichneVerlauf() {
+    var v = lies('pkd-verlauf', []);
+    $('verlauf').hidden = !v.length; $('verlauf-leer').hidden = !!v.length; $('verlauf-loeschen').hidden = !v.length;
+    $('verlauf').querySelector('tbody').innerHTML = v.map(function (x, i) {
+      return '<tr><td><a href="?term=' + encodeURIComponent(x.term) + '" data-term="' + esc(x.term) + '">' + esc(x.term) + '</a></td><td class="n">' + x.n + '</td><td>' +
+        new Date(x.zeit).toLocaleString('de-AT', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) +
+        '</td><td><button type="button" class="linkknopf" data-verlauf-und="' + i + '">mit UND</button> <button type="button" class="linkknopf" data-verlauf-oder="' + i + '">mit ODER</button></td></tr>';
+    }).join('');
+  }
+
+  // ---------- URL ----------
+  function ausUrl() {
+    var p = new URLSearchParams(location.search), z = neuerZustand();
+    z.term = p.get('term') || p.get('q') || '';
+    ['typ', 'region', 'thema', 'bereich', 'extra'].forEach(function (k) { var v = p.get(k); if (v) z[k] = v.split('|').filter(Boolean); });
+    if (p.get('lesetipp') === '1' && z.extra.indexOf('lesetipp') < 0) z.extra.push('lesetipp');
+    z.zeit = p.get('zeit') || ''; z.von = p.get('von') || ''; z.bis = p.get('bis') || '';
+    if ((z.von || z.bis) && !z.zeit) z.zeit = 'eigen';
+    z.sort = p.get('sort') || ''; z.seite = Math.max(1, parseInt(p.get('seite'), 10) || 1);
+    z.anzahl = [10, 20, 50, 100].indexOf(parseInt(p.get('anzahl'), 10)) >= 0 ? parseInt(p.get('anzahl'), 10) : 20;
+    z.id = p.get('id') || ''; z.merkliste = p.get('merkliste') === '1';
+    zustand = z;
+  }
+  function url(z) {
+    z = z || zustand;
+    var p = new URLSearchParams();
+    if (z.id) { p.set('id', z.id); return '?' + p.toString(); }
+    if (z.merkliste) p.set('merkliste', '1');
+    if (z.term) p.set('term', z.term);
+    ['typ', 'region', 'thema', 'bereich', 'extra'].forEach(function (k) { if (z[k].length) p.set(k, z[k].join('|')); });
+    if (z.zeit) p.set('zeit', z.zeit);
+    if (z.zeit === 'eigen') { if (z.von) p.set('von', z.von); if (z.bis) p.set('bis', z.bis); }
+    if (z.sort) p.set('sort', z.sort);
+    if (z.anzahl !== 20) p.set('anzahl', z.anzahl);
+    if (z.seite > 1) p.set('seite', z.seite);
+    var s = p.toString(); return s ? '?' + s : location.pathname;
+  }
+  function gehe(aenderung, ersetzen) {
+    for (var k in aenderung) zustand[k] = aenderung[k];
+    var u = url();
+    if (ersetzen) history.replaceState(null, '', u); else history.pushState(null, '', u);
+    zeichne();
+  }
+  function vollUrl(z) { return location.href.split(/[?#]/)[0] + url(z).replace(location.pathname, ''); }
+
+  // ---------- Darstellung: Filter ----------
+  function optionen(ziel, gruppe, werte, zaehlen, beschriftung) {
+    var html = werte.map(function (w) {
+      var n = zaehlen(w), an = zustand[gruppe].indexOf(w) >= 0;
+      if (!n && !an) return '';
+      return '<label class="option' + (n ? '' : ' leer') + '"><input type="checkbox" data-gruppe="' + gruppe + '" value="' + esc(w) + '"' + (an ? ' checked' : '') + '><span>' + esc(beschriftung ? beschriftung(w) : w) + '</span><span class="n">' + n + '</span></label>';
+    }).join('');
+    $(ziel).innerHTML = html || '<p class="hinweis">keine</p>';
+  }
+  function zeichneFilter(basis) {
+    function z(gruppe, test) { var l = basis.filter(function (e) { return passt(e, gruppe); }); return function (w) { return l.filter(function (e) { return test(e, w); }).length; }; }
+    $('f-zeit').innerHTML = ZEITEN.map(function (x) {
+      return '<label class="option"><input type="radio" name="zeit" value="' + x[0] + '"' + (zustand.zeit === x[0] ? ' checked' : '') + '><span>' + x[1] + '</span></label>';
+    }).join('');
+    $('f-eigen').hidden = zustand.zeit !== 'eigen'; $('von').value = zustand.von; $('bis').value = zustand.bis;
+    optionen('f-typ', 'typ', typen, z('typ', function (e, w) { return e.ty === w; }));
+    optionen('f-region', 'region', ['AT', 'DE', 'CH', 'DACH', 'international'], z('region', function (e, w) { return e.r === w; }), function (w) { return REGIONEN[w] || w; });
+    optionen('f-thema', 'thema', themen, z('thema', function (e, w) { return e.k.indexOf(w) >= 0; }));
+    optionen('f-bereich', 'bereich', bereiche, z('bereich', function (e, w) { return e.b.indexOf(w) >= 0; }));
+    var ze = z('extra', function (e, w) { for (var i = 0; i < EXTRAS.length; i++) if (EXTRAS[i][0] === w) return EXTRAS[i][2](e); return false; });
+    optionen('f-extra', 'extra', EXTRAS.map(function (x) { return x[0]; }), ze, function (w) { for (var i = 0; i < EXTRAS.length; i++) if (EXTRAS[i][0] === w) return EXTRAS[i][1]; return w; });
+  }
+  function aktiveFilter() {
+    var c = [];
+    ['typ', 'region', 'thema', 'bereich'].forEach(function (g) { zustand[g].forEach(function (w) { c.push([g, w, g === 'region' ? REGIONEN[w] || w : w]); }); });
+    zustand.extra.forEach(function (w) { EXTRAS.forEach(function (x) { if (x[0] === w) c.push(['extra', w, x[1]]); }); });
+    if (zustand.zeit) {
+      var t = zustand.zeit === 'eigen' ? 'Veröffentlicht ' + (zustand.von ? 'ab ' + datum(zustand.von) : '') + (zustand.bis ? ' bis ' + datum(zustand.bis) : '') : ZEITEN.filter(function (x) { return x[0] === zustand.zeit; })[0][1];
+      c.push(['zeit', '', t]);
+    }
+    return c;
+  }
+
+  // ---------- Darstellung: Trefferliste ----------
+  function zitierzeile(e) {
+    var teile = [];
+    var j = zeitschrift(e);
+    teile.push((j ? '<i>' + esc(j) + '</i>' : esc(e.q || '')) + '.');
+    teile.push('Veröffentlicht ' + pubAnzeige(e) + '.');
+    if (e.doi) teile.push('doi: ' + esc(e.doi) + '.');
+    if (e.pmid) teile.push('PMID: ' + esc(e.pmid) + '.');
+    return teile.join(' ');
+  }
+  function marken(e) {
+    var m = [];
+    if (e.n >= 4) m.push('<span class="marke-t tipp">★ Lesetipp</span>');
+    m.push('<span class="marke-t">' + esc(e.ty || 'Beitrag') + '</span>');
+    if (e.ty === 'Preprint') m.push('<span class="marke-t pre">nicht begutachtet</span>');
+    m.push('<span class="marke-t">' + esc(REGIONEN[e.r] || e.r || '') + '</span>');
+    if (e.fz) m.push('<span class="marke-t frei">frei zugänglich</span>');
+    if (e.a) m.push('<span class="marke-t">aus dem Archiv</span>');
+    return m.join('');
+  }
+  function kurz(t, n) { t = String(t || ''); if (t.length <= n) return t; var c = t.lastIndexOf(' ', n); return t.slice(0, c > n * 0.6 ? c : n) + ' …'; }
+  function eintragHtml(e, nr, bs) {
+    var a = autorenZeile(e, 6);
+    return '<li class="eintrag"><input type="checkbox" data-wahl="' + e.id + '" aria-label="Auswählen: ' + esc(kurz(e.t, 60)) + '"' + (auswahl[e.id] ? ' checked' : '') + '>' +
+      '<span class="nr">' + nr + '</span><div>' +
+      '<h3><a href="?id=' + e.id + '" data-id="' + e.id + '">' + markiere(e.t, bs) + '</a></h3>' +
+      (a ? '<p class="autor">' + esc(a) + '</p>' : '') +
+      '<p class="zit">' + zitierzeile(e) + ' Im Digest vom ' + datum(e.d) + '.</p>' +
+      '<div class="marken">' + marken(e) + '</div>' +
+      '<p class="schnipsel">' + markiere(kurz(e.z, 280), bs) + '</p>' +
+      '<p class="zeilenlinks"><a href="' + esc(e.l) + '" target="_blank" rel="noopener">Original ↗</a>' +
+      '<button type="button" class="linkknopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? '★ gemerkt' : '☆ merken') + '</button>' +
+      '<a href="?id=' + e.id + '#aehnliche" data-id="' + e.id + '" data-ziel="aehnliche">Ähnliche Artikel</a></p>' +
+      '</div></li>';
+  }
+  function sortiere(liste, schl) {
+    var s = schl;
+    var nachPub = function (a, b) { return b._pub - a._pub; };
+    var f = {
+      rel: function (a, b) { return (b._score - a._score) || nachPub(a, b); },
+      pub: nachPub,
+      pubalt: function (a, b) { return a._pub - b._pub; },
+      digest: function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : nachPub(a, b); },
+      nutz: function (a, b) { return (b.n - a.n) || (b.rel - a.rel) || nachPub(a, b); },
+      titel: function (a, b) { return a.t.localeCompare(b.t, 'de'); },
+      autor: function (a, b) { var x = a.au && a.au[0] ? teileName(a.au[0]).nach : '\uffff', y = b.au && b.au[0] ? teileName(b.au[0]).nach : '\uffff'; return x.localeCompare(y, 'de') || nachPub(a, b); }
+    }[s] || nachPub;
+    return liste.sort(f);
   }
   function zeichneListe() {
-    var liste = gefiltert(false);
-    if (zustand.sort === 'nutz') liste.sort(function (a, b) { return (b.n - a.n) || (b.d < a.d ? -1 : 1); });
-    else liste.sort(function (a, b) { return a.d < b.d ? 1 : a.d > b.d ? -1 : (b.n - a.n); });
-    var woerter = zustand.q.split(/\s+/).filter(Boolean);
-    $('anzahl').textContent = liste.length === 1 ? '1 Beitrag' : liste.length + ' Beiträge';
-    $('reset').hidden = !(zustand.q || zustand.thema || zustand.typ || zustand.region || zustand.zeit);
-    if (!liste.length) { $('liste').innerHTML = '<li class="leer">Keine Beiträge gefunden. Versuch einen anderen Suchbegriff oder setz die Filter zurück.</li>'; $('mehr').hidden = true; return; }
-    $('liste').innerHTML = liste.slice(0, zustand.n).map(function (e) {
-      return '<li class="karte"><h3>' + (e.n >= 4 ? '<span class="stern" title="Lesetipp">★</span> ' : '') +
-        '<a href="' + esc(e.l) + '" rel="noopener" target="_blank">' + markiere(e.t, woerter) + '</a></h3>' +
-        '<p class="meta"><strong>Veröffentlicht: ' + (datum(e.v) || 'unbekannt') + '</strong> · ' + esc(e.q) + ' · ' + esc(e.ty) + ' · ' + esc(REGIONEN[e.r] || e.r || '') +
-        ' · im Digest vom ' + (e.seite ? '<a href="' + esc(e.seite) + '">' + datum(e.d) + '</a>' : datum(e.d)) + (e.a ? ' · aus dem Archiv' : '') + '</p>' +
-        '<p class="z">' + markiere(e.z, woerter) + '</p>' +
-        '<div class="tags">' + e.k.map(function (t) { return '<button class="tag thema" data-thema="' + esc(t) + '">' + esc(t) + '</button>'; }).join('') +
-        e.s.filter(function (w) { return !OHNE.test(w); }).map(function (w) { return '<button class="tag" data-q="' + esc(w) + '">' + esc(w) + '</button>'; }).join('') + '</div></li>';
-    }).join('');
-    $('mehr').hidden = liste.length <= zustand.n;
+    var baum = null, bs = [];
+    if (zustand.term) { baum = parse(zerlege(zustand.term)); bs = begriffe(baum); }
+    var basis = zustand.merkliste ? merkliste().map(function (id) { return nachId[id]; }).filter(Boolean) : alle;
+    var gefunden = [];
+    basis.forEach(function (e) { var s = pruefe(baum, e); if (s > 0) { e._score = s; gefunden.push(e); } });
+    zeichneFilter(gefunden);
+    var liste = gefunden.filter(function (e) { return passt(e); });
+    var sort = zustand.sort || (zustand.term ? 'rel' : 'pub');
+    if (!zustand.merkliste || zustand.sort) sortiere(liste, sort);
+    letzteTreffer = liste;
+    var seiten = Math.max(1, Math.ceil(liste.length / zustand.anzahl));
+    if (zustand.seite > seiten) zustand.seite = seiten;
+    var ab = (zustand.seite - 1) * zustand.anzahl, sichtbar = liste.slice(ab, ab + zustand.anzahl);
+    var anzahlAusgewaehlt = Object.keys(auswahl).length;
+    var h = '';
+    if (zustand.merkliste) h += '<p class="zurueck"><a href="./" data-nav="start">← Zur Suche</a></p><h2 style="margin:.3rem 0 .6rem">Merkliste</h2>';
+    h += '<div class="werkzeug"><div class="trefferzahl"><strong>' + liste.length.toLocaleString('de-AT') + '</strong> ' + (liste.length === 1 ? 'Treffer' : 'Treffer') +
+      (zustand.term || aktiveFilter().length ? ' <span class="hinweis">von ' + basis.length + '</span>' : '') + '</div><div class="rechts">' +
+      '<label class="sr" for="sort">Sortierung</label><select id="sort">' + SORT.map(function (x) { return '<option value="' + x[0] + '"' + (x[0] === sort ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>' +
+      '<label class="sr" for="anzahl">Treffer pro Seite</label><select id="anzahl">' + [10, 20, 50, 100].map(function (n) { return '<option value="' + n + '"' + (n === zustand.anzahl ? ' selected' : '') + '>' + n + ' pro Seite</option>'; }).join('') + '</select>' +
+      '<div class="menue"><button type="button" class="knopf klein" data-menue="export" aria-expanded="false">Exportieren ▾</button><div id="m-export" hidden>' +
+      '<p>Was exportieren?</p><div class="wahl"><label><input type="radio" name="umfang" value="auswahl"' + (anzahlAusgewaehlt ? ' checked' : ' disabled') + '> Auswahl (' + anzahlAusgewaehlt + ')</label>' +
+      '<label><input type="radio" name="umfang" value="seite"' + (anzahlAusgewaehlt ? '' : ' checked') + '> Diese Seite (' + sichtbar.length + ')</label>' +
+      '<label><input type="radio" name="umfang" value="alle"> Alle Treffer (' + liste.length + ')</label></div>' +
+      '<p>Format</p><div class="knoepfe"><button type="button" class="knopf klein" data-export="ris">RIS (Zotero)</button><button type="button" class="knopf klein" data-export="bib">BibTeX</button><button type="button" class="knopf klein" data-export="csv">CSV (Excel)</button></div></div></div>' +
+      '<button type="button" class="knopf klein" data-aktion="merken">' + (zustand.merkliste ? 'Aus Merkliste entfernen' : '☆ Merken') + '</button>' +
+      '<button type="button" class="knopf klein" data-aktion="link">Link zur Suche</button>' +
+      (zustand.merkliste ? '<button type="button" class="knopf klein" data-aktion="leeren">Merkliste leeren</button>' : '') +
+      '</div></div>';
+    var chips = aktiveFilter().map(function (c) { return '<button type="button" class="chip" data-weg="' + c[0] + '" data-wert="' + esc(c[1]) + '">' + esc(c[2]) + '</button>'; }).join('');
+    h += '<div class="aktiv">' + chips + '</div>';
+    if (baum) h += '<details class="suchdetails"><summary>Suchdetails</summary><p>Gesucht wurde: <code>' + esc(alsText(baum, true)) + '</code></p></details>';
+    h += '<div class="auswahlzeile"><label><input type="checkbox" id="alle-waehlen"' + (sichtbar.length && sichtbar.every(function (e) { return auswahl[e.id]; }) ? ' checked' : '') + '> alle auf dieser Seite auswählen</label>' +
+      (anzahlAusgewaehlt ? '<span>' + anzahlAusgewaehlt + ' ausgewählt</span><button type="button" class="linkknopf" data-aktion="auswahl-weg">Auswahl aufheben</button>' : '') + '</div>';
+    if (!liste.length) {
+      h += '<p class="leer">' + (zustand.merkliste && !basis.length ? 'Die Merkliste ist leer. Mit „☆ merken“ bei einem Treffer kommt er hierher.' :
+        'Keine Treffer. Andere Schreibweise, ODER statt UND oder weniger Filter versuchen. ' + (aktiveFilter().length ? '<button type="button" class="linkknopf" id="filter-weg2">Filter zurücksetzen</button>' : '')) + '</p>';
+    } else {
+      h += '<ol class="treffer">' + sichtbar.map(function (e, i) { return eintragHtml(e, ab + i + 1, bs); }).join('') + '</ol>';
+      if (seiten > 1) h += '<nav class="blaettern" aria-label="Seiten">' +
+        '<button type="button" class="knopf klein" data-seite="1"' + (zustand.seite === 1 ? ' disabled' : '') + '>« Erste</button>' +
+        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite - 1) + '"' + (zustand.seite === 1 ? ' disabled' : '') + '>‹ Zurück</button>' +
+        '<span>Seite <input type="number" id="seitennr" min="1" max="' + seiten + '" value="' + zustand.seite + '" aria-label="Seite"> von ' + seiten + '</span>' +
+        '<button type="button" class="knopf klein" data-seite="' + (zustand.seite + 1) + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>Weiter ›</button>' +
+        '<button type="button" class="knopf klein" data-seite="' + seiten + '"' + (zustand.seite === seiten ? ' disabled' : '') + '>Letzte »</button></nav>';
+    }
+    $('ergebnis').innerHTML = h;
+    return liste.length;
   }
-  function alles() { zeichneThemen(); zeichneListe(); inUrl(); }
-  function setze(k, v) { zustand[k] = v; zustand.n = SEITE; if (k === 'q') $('q').value = v; if ($(k) && k !== 'q') $(k).value = v; alles(); }
+
+  // ---------- Darstellung: Detailansicht ----------
+  function woerter(text) { return norm(text).split(/[^a-z0-9]+/).filter(function (w) { return w.length > 2 && !STOP[w]; }); }
+  function baueAehnlich() {
+    var df = {}, vek = {};
+    alle.forEach(function (e) {
+      var v = {};
+      var add = function (w, g) { v[w] = (v[w] || 0) + g; };
+      woerter(e.t).forEach(function (w) { add(w, 2); });
+      e.s.forEach(function (s) { woerter(s).forEach(function (w) { add(w, 2); }); add('kw:' + norm(s), 2); });
+      woerter(e.z).forEach(function (w) { add(w, 1); });
+      e.k.forEach(function (t) { if (t !== 'Weitere Themen') add('th:' + t, 1.5); });
+      e.b.forEach(function (t) { add('pb:' + t, 1.5); });
+      vek[e.id] = v; Object.keys(v).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
+    });
+    var N = alle.length;
+    Object.keys(vek).forEach(function (id) {
+      var v = vek[id], l = 0;
+      Object.keys(v).forEach(function (w) { v[w] = (1 + Math.log(v[w])) * Math.log(1 + N / df[w]); l += v[w] * v[w]; });
+      l = Math.sqrt(l) || 1; Object.keys(v).forEach(function (w) { v[w] /= l; });
+    });
+    aehnlichVek = vek;
+  }
+  function aehnliche(e, n) {
+    if (!aehnlichVek) baueAehnlich();
+    var a = aehnlichVek[e.id];
+    return alle.filter(function (x) { return x.id !== e.id; }).map(function (x) {
+      var b = aehnlichVek[x.id], s = 0; for (var w in a) if (b[w]) s += a[w] * b[w]; return [s, x];
+    }).filter(function (p) { return p[0] > 0.08; }).sort(function (p, q) { return q[0] - p[0]; }).slice(0, n).map(function (p) { return p[1]; });
+  }
+  function zeichneDetail(e) {
+    if (!e) { $('ergebnis').innerHTML = '<p class="zurueck"><a href="./" data-nav="start">← Zur Suche</a></p><p class="leer">Diesen Eintrag gibt es nicht (mehr). Vielleicht hat sich der Link geändert.</p>'; return; }
+    document.title = e.t + ' · Pflege-KI-Digest';
+    var auList = e.au && e.au.length ? e.au.map(function (a) { return esc(a); }).join(', ') + (e.al ? ' et al.' : '') : '';
+    var kenn = '';
+    if (e.doi) kenn += '<dt>DOI</dt><dd><a href="https://doi.org/' + esc(e.doi) + '" target="_blank" rel="noopener">' + esc(e.doi) + '</a></dd>';
+    if (e.pmid) kenn += '<dt>PMID</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/' + esc(e.pmid) + '/" target="_blank" rel="noopener">' + esc(e.pmid) + '</a></dd>';
+    kenn += '<dt>Original</dt><dd><a href="' + esc(e.l) + '" target="_blank" rel="noopener">' + esc(e.l) + '</a></dd>';
+    if (e.ou && e.ou !== e.l) kenn += '<dt>Freier Volltext</dt><dd><a href="' + esc(e.ou) + '" target="_blank" rel="noopener">' + esc(e.ou) + '</a> <span class="hinweis">(laut OpenAlex)</span></dd>';
+    kenn += '<dt>Zeitschrift/Quelle</dt><dd>' + esc(zeitschrift(e) || e.q) + (zeitschrift(e) && e.q && e.q !== zeitschrift(e) ? '<br><span class="hinweis">gefunden über: ' + esc(e.q) + '</span>' : '') + '</dd>';
+    kenn += '<dt>Kennung</dt><dd>' + esc(e.id) + '</dd>';
+    var ae = aehnliche(e, 6);
+    var h = '<article class="detail">' +
+      '<p class="zurueck"><a href="' + esc(url(Object.assign({}, zustand, { id: '' }))) + '" data-nav="zurueck">← Zurück zu den Treffern</a></p>' +
+      '<div class="marken">' + marken(e) + '</div>' +
+      '<h2>' + esc(e.t) + '</h2>' +
+      (auList ? '<p class="autor">' + auList + '</p>' : '') +
+      '<p class="zit">' + zitierzeile(e) + '</p>' +
+      '<div class="datumbox"><div>Veröffentlicht<strong>' + (datum(pubIso(e)) || (e._heft ? 'Heft ' + datum(e._heft) : 'unbekannt')) + '</strong>' + (pubIso(e) ? esc(vorWann(pubIso(e))) + (e._heft ? ', Heft ' + datum(e._heft) : '') : (e._heft ? 'online bereits erschienen' : '')) + '</div>' +
+      '<div>Im Digest<strong>' + (e.seite ? '<a href="' + esc(e.seite) + '">' + datum(e.d) + '</a>' : datum(e.d)) + '</strong>' + (e.a ? 'aus dem Archiv nachgereicht' : 'als neuer Beitrag') + '</div>' +
+      '<div>Nutzwert<strong>' + (e.n || '–') + ' von 5</strong>' + (e.n >= 4 ? 'Lesetipp' : '&nbsp;') + '</div></div>' +
+      '<div class="knopfreihe"><a class="knopf voll" href="' + esc(e.l) + '" target="_blank" rel="noopener">Original öffnen ↗</a>' +
+      '<button type="button" class="knopf" data-merk="' + e.id + '">' + (gemerkt(e.id) ? '★ gemerkt' : '☆ merken') + '</button>' +
+      '<button type="button" class="knopf" data-zitieren="' + e.id + '">Zitieren</button>' +
+      '<button type="button" class="knopf" data-einzel="ris" data-eid="' + e.id + '">RIS</button>' +
+      '<button type="button" class="knopf" data-einzel="bib" data-eid="' + e.id + '">BibTeX</button>' +
+      '<button type="button" class="knopf" data-link="' + e.id + '">Link kopieren</button></div>' +
+      '<div class="zitat" id="zitat" hidden></div>' +
+      '<section><h3>Kurzfassung</h3><p>' + esc(e.z) + '</p><p class="hinweis">Automatisch erstellte Zusammenfassung, kein Abstract. Sie kann Fehler enthalten; maßgeblich ist das Original.</p></section>' +
+      '<section><h3>Schlagworte, Themen, Pflegebereiche</h3><div class="tagliste">' +
+      e.s.map(function (s) { return '<button type="button" data-suche="' + esc('"' + s + '"[kw]') + '">' + esc(s) + '</button>'; }).join('') +
+      e.k.map(function (t) { return '<button type="button" data-filter="thema" data-wert="' + esc(t) + '">Thema: ' + esc(t) + '</button>'; }).join('') +
+      e.b.map(function (t) { return '<button type="button" data-filter="bereich" data-wert="' + esc(t) + '">Bereich: ' + esc(t) + '</button>'; }).join('') +
+      '</div></section>' +
+      '<section><h3>Angaben</h3><dl class="kennungen">' + kenn + '</dl></section>' +
+      '<section id="aehnliche"><h3>Ähnliche Artikel</h3>' + (ae.length ? '<ol class="aehnlich">' + ae.map(function (x) {
+        var au = autorenZeile(x, 3);
+        return '<li><a href="?id=' + x.id + '" data-id="' + x.id + '">' + esc(x.t) + '</a><div class="zit">' + (au ? esc(au) + ' ' : '') + zitierzeile(x) + '</div></li>';
+      }).join('') + '</ol><p class="hinweis">Berechnet aus gemeinsamen Wörtern in Titel, Schlagworten, Kurzfassung, Themen und Pflegebereichen.</p>' : '<p class="hinweis">Keine ähnlichen Beiträge gefunden.</p>') + '</section>' +
+      '</article>';
+    $('ergebnis').innerHTML = h;
+  }
+
+  // ---------- Export ----------
+  function jahr(e) { var d = dt(pubIso(e) || e._heft); return d ? String(d.getUTCFullYear()) : ''; }
+  function apa(e) {
+    var d = dt(pubIso(e) || e._heft), j = jahr(e);
+    var au = e.au && e.au.length ? e.au.slice(0, 20).map(nameApa) : [];
+    var autoren = !au.length ? '' : au.length === 1 ? au[0] : au.slice(0, -1).join(', ') + (e.al ? ', … ' : ', & ') + au[au.length - 1];
+    var link = e.doi ? 'https://doi.org/' + e.doi : e.l;
+    var t = e.t.replace(/\.$/, '');
+    if (/Studie|Preprint/.test(e.ty) && zeitschrift(e)) return (autoren ? autoren + ' (' + j + '). ' : t + '. (' + j + '). ') + (autoren ? t + '. ' : '') + '<i>' + esc(zeitschrift(e)) + '</i>.' + (e.ty === 'Preprint' ? ' [Preprint].' : '') + ' ' + link;
+    var tag = d ? d.getUTCDate() + '. ' + MONATE[d.getUTCMonth()] : '';
+    return (autoren || esc(quelleKurz(e))) + ' (' + j + (tag ? ', ' + tag : '') + '). <i>' + esc(t) + '</i>.' + (autoren ? ' ' + esc(quelleKurz(e)) + '.' : '') + ' ' + link;
+  }
+  function apaText(e) { var d = document.createElement('div'); d.innerHTML = apa(e); return d.textContent; }
+  function risTyp(e) { return e.ty === 'Studie' && zeitschrift(e) ? 'JOUR' : e.ty === 'Preprint' ? 'JOUR' : /Bericht|Firmen-News|Politik/.test(e.ty) ? 'NEWS' : 'ELEC'; }
+  function ris(liste) {
+    return liste.map(function (e) {
+      var d = dt(pubIso(e) || e._heft), z = [];
+      var f = function (k, v) { if (v) z.push(k + '  - ' + String(v).replace(/\s+/g, ' ').trim()); };
+      f('TY', risTyp(e)); f('TI', e.t.replace(/\.$/, ''));
+      (e.au || []).forEach(function (a) { var t = teileName(a); f('AU', t.nach + (t.vor ? ', ' + t.vor : '')); });
+      if (zeitschrift(e)) { f('T2', zeitschrift(e)); f('JO', zeitschrift(e)); } else f('T2', e.q);
+      if (d) { f('PY', d.getUTCFullYear()); f('DA', d.getUTCFullYear() + '/' + ('0' + (d.getUTCMonth() + 1)).slice(-2) + '/' + ('0' + d.getUTCDate()).slice(-2)); }
+      f('DO', e.doi); f('UR', e.doi ? 'https://doi.org/' + e.doi : e.l);
+      if (e.pmid) f('AN', 'PMID: ' + e.pmid);
+      e.s.forEach(function (s) { f('KW', s); });
+      f('N1', 'Kurzfassung (Pflege-KI-Digest, automatisch erstellt, kein Abstract): ' + e.z);
+      f('N1', 'Art: ' + e.ty + (e.ty === 'Preprint' ? ' (nicht begutachtet)' : '') + '; Region: ' + (REGIONEN[e.r] || e.r) + '; Im Digest vom ' + datum(e.d) + '; Original: ' + e.l);
+      f('LA', ''); f('DB', 'Pflege-KI-Digest'); f('ER', ' ');
+      return z.join('\r\n').replace(/ER  - $/, 'ER  - ');
+    }).join('\r\n\r\n') + '\r\n';
+  }
+  function bib(liste) {
+    var keys = {};
+    var tex = function (s) { return String(s || '').replace(/\\/g, '\\textbackslash{}').replace(/([{}%&$#_])/g, '\\$1').replace(/~/g, '\\textasciitilde{}').replace(/\^/g, '\\textasciicircum{}'); };
+    return liste.map(function (e) {
+      var d = dt(pubIso(e) || e._heft), erst = e.au && e.au[0] ? teileName(e.au[0]).nach : quelleKurz(e).split(/\s+/)[0] || 'pkd';
+      var wort = (woerter(e.t)[0] || 'beitrag');
+      var key = (norm(erst).replace(/[^a-z]/g, '') || 'pkd') + jahr(e) + wort.replace(/[^a-z0-9]/g, '');
+      if (keys[key]) { keys[key]++; key += String.fromCharCode(96 + keys[key]); } else keys[key] = 1;
+      var art = /Studie|Preprint/.test(e.ty) && zeitschrift(e) ? 'article' : 'online';
+      var z = ['@' + art + '{' + key];
+      var f = function (k, v) { if (v) z.push('  ' + k + ' = {' + v + '}'); };
+      f('title', '{' + tex(e.t.replace(/\.$/, '')) + '}');
+      if (e.au && e.au.length) f('author', e.au.map(function (a) { var t = teileName(a); return tex(t.nach) + (t.vor ? ', ' + tex(t.vor) : ''); }).join(' and ') + (e.al ? ' and others' : ''));
+      if (art === 'article') f('journal', tex(zeitschrift(e))); else f('organization', tex(quelleKurz(e)));
+      if (d) { f('year', d.getUTCFullYear()); f('date', d.toISOString().slice(0, 10)); }
+      f('doi', tex(e.doi)); f('url', e.doi ? 'https://doi.org/' + e.doi : e.l);
+      if (e.pmid) f('pmid', e.pmid);
+      if (e.ty === 'Preprint') f('pubstate', 'preprint');
+      f('keywords', tex(e.s.join(', ')));
+      f('note', tex('Pflege-KI-Digest: ' + e.ty + ', im Digest vom ' + datum(e.d)));
+      return z.join(',\n') + '\n}';
+    }).join('\n\n') + '\n';
+  }
+  function csv(liste) {
+    var kopf = ['Kennung', 'Titel', 'Autor:innen', 'Zeitschrift/Quelle', 'Gefunden über', 'Veröffentlicht', 'Im Digest', 'Art', 'Region', 'Nutzwert', 'Lesetipp', 'Themen', 'Pflegebereiche', 'Schlagworte', 'DOI', 'PMID', 'Frei zugänglich', 'Link', 'Digest-Seite', 'Archiv-Link', 'Kurzfassung'];
+    var q = function (v) { v = String(v == null ? '' : v); if (/^[=+\-@]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+    var zeilen = liste.map(function (e) {
+      return [e.id, e.t, (e.au || []).join('; ') + (e.al ? '; et al.' : ''), zeitschrift(e), e.q, (pubIso(e) || e._heft || '').slice(0, 10), e.d, e.ty, REGIONEN[e.r] || e.r, e.n, e.n >= 4 ? 'ja' : 'nein',
+        e.k.join('; '), e.b.join('; '), e.s.join('; '), e.doi, e.pmid, e.fz ? 'ja' : '', e.l, e.seite, vollUrl({ id: e.id }), e.z].map(q).join(';');
+    });
+    return '\ufeff' + [kopf.map(q).join(';')].concat(zeilen).join('\r\n') + '\r\n';
+  }
+  function speichern(inhalt, endung, typ) {
+    var b = new Blob([inhalt], { type: typ + ';charset=utf-8' });
+    var a = document.createElement('a'); a.href = URL.createObjectURL(b);
+    a.download = 'pflege-ki-digest-' + new Date().toISOString().slice(0, 10) + '.' + endung;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function exportiere(format, liste) {
+    if (!liste.length) { meldung('Nichts zum Exportieren.'); return; }
+    if (format === 'ris') speichern(ris(liste), 'ris', 'application/x-research-info-systems');
+    else if (format === 'bib') speichern(bib(liste), 'bib', 'application/x-bibtex');
+    else speichern(csv(liste), 'csv', 'text/csv');
+    meldung(liste.length + (liste.length === 1 ? ' Eintrag' : ' Einträge') + ' exportiert.');
+  }
+
+  // ---------- Erweiterte Suche ----------
+  var BS_FELDER = ['alle', 'ti', 'tiab', 'au', 'ta', 'kw', 'th', 'pb', 'pt', 'region', 'dp', 'doi', 'pmid'];
+  function bausteinZeile(i) {
+    return '<div class="baustein">' + (i ? '<select aria-label="Verknüpfung" data-bs="op"><option>AND</option><option>OR</option><option>NOT</option></select>' : '') +
+      '<select aria-label="Feld" data-bs="feld">' + BS_FELDER.map(function (f) { return '<option value="' + f + '">' + FELDER[f] + '</option>'; }).join('') + '</select>' +
+      '<input type="text" data-bs="wert" aria-label="Begriff" placeholder="Begriff, z. B. Dekubitus oder 2026/11:2026/12 bei Veröffentlicht"></div>';
+  }
+  function bausteinText() {
+    var t = '';
+    [].forEach.call(document.querySelectorAll('#bausteine .baustein'), function (z, i) {
+      var w = z.querySelector('[data-bs=wert]').value.trim(); if (!w) return;
+      var f = z.querySelector('[data-bs=feld]').value, op = z.querySelector('[data-bs=op]');
+      if (/\s/.test(w) && !/^".*"$/.test(w) && f !== 'alle') w = '"' + w + '"';
+      var teil = w + (f === 'alle' ? '' : '[' + f + ']');
+      if (f === 'alle' && /\s/.test(w)) teil = '(' + w + ')';
+      t = t ? (op && op.value === 'OR' ? '(' + t + ' OR ' + teil + ')' : t + ' ' + (op ? op.value : 'AND') + ' ' + teil) : teil;
+    });
+    return t;
+  }
+  function bsVorschau() { $('bs-vorschau').textContent = bausteinText() || 'Hier erscheint die Suche.'; }
+
+  // ---------- Gesamtdarstellung ----------
+  function zeichne() {
+    $('term').value = zustand.term;
+    $('ml-zahl').textContent = merkliste().length;
+    var raster = document.querySelector('.raster');
+    raster.classList.toggle('einzel', !!zustand.id);
+    if (zustand.id) {
+      zeichneDetail(nachId[zustand.id]);
+    } else {
+      document.title = (zustand.merkliste ? 'Merkliste' : zustand.term ? zustand.term + ' · Suche' : 'Datenbank') + ' · Pflege-KI-Digest';
+      var n = zeichneListe();
+      if (zustand.term && zeichne.letzte !== zustand.term) { verlaufMerken(zustand.term, n); }
+      zeichne.letzte = zustand.term;
+    }
+  }
+
+  // ---------- Ereignisse ----------
+  $('suchform').addEventListener('submit', function (ev) { ev.preventDefault(); gehe({ term: $('term').value.trim(), seite: 1, id: '', merkliste: false, sort: '' }); window.scrollTo({ top: 0 }); });
+  $('erw-auf').addEventListener('click', function () { var e = $('erweitert'); e.hidden = !e.hidden; this.setAttribute('aria-expanded', String(!e.hidden)); if (!e.hidden && !$('bausteine').children.length) { $('bausteine').innerHTML = bausteinZeile(0) + bausteinZeile(1); bsVorschau(); } });
+  $('filter-auf').addEventListener('click', function () { var a = $('filter'); a.classList.toggle('offen'); this.setAttribute('aria-expanded', String(a.classList.contains('offen'))); });
+  $('bs-plus').addEventListener('click', function () { $('bausteine').insertAdjacentHTML('beforeend', bausteinZeile($('bausteine').children.length)); });
+  $('bs-leeren').addEventListener('click', function () { $('bausteine').innerHTML = bausteinZeile(0) + bausteinZeile(1); bsVorschau(); });
+  $('bs-suchen').addEventListener('click', function () { var t = bausteinText(); if (!t) return; gehe({ term: t, seite: 1, id: '', merkliste: false, sort: '' }); });
+  $('erweitert').addEventListener('input', bsVorschau); $('erweitert').addEventListener('change', bsVorschau);
+  $('verlauf-loeschen').addEventListener('click', function () { schreib('pkd-verlauf', []); zeichneVerlauf(); });
+  $('filter').addEventListener('change', function (ev) {
+    var t = ev.target;
+    if (t.name === 'zeit') { gehe({ zeit: t.value, seite: 1 }); return; }
+    if (t.id === 'von' || t.id === 'bis') { var a = {}; a[t.id] = t.value; a.seite = 1; gehe(a, true); return; }
+    var g = t.getAttribute('data-gruppe'); if (!g) return;
+    var l = zustand[g].slice(), i = l.indexOf(t.value);
+    if (t.checked && i < 0) l.push(t.value); if (!t.checked && i >= 0) l.splice(i, 1);
+    var a2 = { seite: 1 }; a2[g] = l; gehe(a2);
+  });
+  function filterWeg() { gehe({ typ: [], region: [], thema: [], bereich: [], extra: [], zeit: '', von: '', bis: '', seite: 1 }); }
+  $('filter-weg').addEventListener('click', filterWeg);
 
   document.addEventListener('click', function (ev) {
-    var b = ev.target.closest('button'); if (!b) return;
-    if (b.hasAttribute('data-thema')) { setze('thema', zustand.thema === b.getAttribute('data-thema') && b.classList.contains('tag') ? '' : b.getAttribute('data-thema')); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-    else if (b.hasAttribute('data-q')) { setze('q', b.getAttribute('data-q')); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-    else if (b.id === 'mehr') { zustand.n += SEITE; zeichneListe(); }
-    else if (b.id === 'reset') { zustand = { q: '', thema: '', typ: '', region: '', zeit: '', sort: zustand.sort, n: SEITE }; $('q').value = ''; ['typ', 'region', 'zeit'].forEach(function (k) { $(k).value = ''; }); alles(); }
+    var t = ev.target;
+    var m = t.closest('[data-menue]');
+    document.querySelectorAll('.menue > div').forEach(function (d) { if (!m || d.id !== 'm-' + m.getAttribute('data-menue')) { if (!d.contains(t)) { d.hidden = true; } } });
+    if (m) { var d = $('m-' + m.getAttribute('data-menue')); d.hidden = !d.hidden; m.setAttribute('aria-expanded', String(!d.hidden)); return; }
+    var a = t.closest('a[data-id]');
+    if (a && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey) { ev.preventDefault(); gehe({ id: a.getAttribute('data-id') }); if (a.getAttribute('data-ziel')) { var z = $(a.getAttribute('data-ziel')); if (z) z.scrollIntoView(); } else window.scrollTo({ top: 0 }); return; }
+    var nav = t.closest('a[data-nav]');
+    if (nav && !ev.ctrlKey && !ev.metaKey) {
+      ev.preventDefault();
+      if (nav.getAttribute('data-nav') === 'zurueck' && history.state && history.state.zurueck) history.back();
+      else if (nav.getAttribute('data-nav') === 'zurueck') gehe({ id: '' });
+      else gehe(neuerZustand());
+      return;
+    }
+    var v = t.closest('a[data-term]'); if (v && !ev.ctrlKey) { ev.preventDefault(); gehe({ term: v.getAttribute('data-term'), seite: 1, id: '', merkliste: false, sort: '' }); return; }
+    if (t.id === 'ml-link' || t.closest('#ml-link')) { ev.preventDefault(); gehe({ merkliste: true, id: '', seite: 1, term: '', typ: [], region: [], thema: [], bereich: [], extra: [], zeit: '' }); return; }
+    var b = t.closest('button'); if (!b) return;
+    if (b.hasAttribute('data-seite')) { gehe({ seite: parseInt(b.getAttribute('data-seite'), 10) }); window.scrollTo({ top: 0 }); }
+    else if (b.hasAttribute('data-weg')) {
+      var g = b.getAttribute('data-weg'), w = b.getAttribute('data-wert');
+      if (g === 'zeit') gehe({ zeit: '', von: '', bis: '', seite: 1 });
+      else { var l = zustand[g].filter(function (x) { return x !== w; }), x = { seite: 1 }; x[g] = l; gehe(x); }
+    }
+    else if (b.id === 'filter-weg2') filterWeg();
+    else if (b.hasAttribute('data-merk')) { var id = b.getAttribute('data-merk'), an = !gemerkt(id); merken([id], an); b.textContent = an ? '★ gemerkt' : '☆ merken'; meldung(an ? 'In die Merkliste übernommen.' : 'Aus der Merkliste entfernt.'); if (zustand.merkliste && !an) zeichne(); }
+    else if (b.hasAttribute('data-export')) {
+      var umf = (document.querySelector('input[name=umfang]:checked') || {}).value || 'seite';
+      var liste = umf === 'auswahl' ? letzteTreffer.filter(function (e) { return auswahl[e.id]; }).concat(Object.keys(auswahl).filter(function (i) { return !letzteTreffer.some(function (e) { return e.id === i; }); }).map(function (i) { return nachId[i]; }).filter(Boolean))
+        : umf === 'alle' ? letzteTreffer : letzteTreffer.slice((zustand.seite - 1) * zustand.anzahl, zustand.seite * zustand.anzahl);
+      exportiere(b.getAttribute('data-export'), liste); b.closest('.menue > div').hidden = true;
+    }
+    else if (b.hasAttribute('data-einzel')) exportiere(b.getAttribute('data-einzel'), [nachId[b.getAttribute('data-eid')]]);
+    else if (b.hasAttribute('data-zitieren')) { var e = nachId[b.getAttribute('data-zitieren')], z2 = $('zitat'); z2.hidden = !z2.hidden; z2.innerHTML = '<p style="margin:0 0 .5rem">' + apa(e) + '</p><button type="button" class="knopf klein" data-apa="' + e.id + '">Kopieren</button> <span class="hinweis">APA 7 (vereinfacht). Angaben vor Verwendung am Original prüfen.</span>'; }
+    else if (b.hasAttribute('data-apa')) kopieren(apaText(nachId[b.getAttribute('data-apa')]), 'Zitat kopiert.');
+    else if (b.hasAttribute('data-link')) kopieren(vollUrl({ id: b.getAttribute('data-link') }), 'Link kopiert.');
+    else if (b.hasAttribute('data-suche')) { gehe({ term: b.getAttribute('data-suche'), id: '', seite: 1, merkliste: false, sort: '' }); window.scrollTo({ top: 0 }); }
+    else if (b.hasAttribute('data-filter')) { var nz = neuerZustand(); nz[b.getAttribute('data-filter')] = [b.getAttribute('data-wert')]; gehe(nz); window.scrollTo({ top: 0 }); }
+    else if (b.hasAttribute('data-kopier')) kopieren(b.getAttribute('data-kopier'), 'Feed-Adresse kopiert. Jetzt im Feedreader einfügen.');
+    else if (b.hasAttribute('data-verlauf-und') || b.hasAttribute('data-verlauf-oder')) {
+      var vl = lies('pkd-verlauf', [])[+(b.getAttribute('data-verlauf-und') || b.getAttribute('data-verlauf-oder'))]; if (!vl) return;
+      var cur = $('term').value.trim(), op = b.hasAttribute('data-verlauf-und') ? ' AND ' : ' OR ';
+      $('term').value = cur ? '(' + cur + ')' + op + '(' + vl.term + ')' : vl.term; $('term').focus();
+    }
+    else if (b.getAttribute('data-aktion') === 'merken') {
+      var ids = Object.keys(auswahl); if (!ids.length) ids = letzteTreffer.slice((zustand.seite - 1) * zustand.anzahl, zustand.seite * zustand.anzahl).map(function (e) { return e.id; });
+      merken(ids, !zustand.merkliste); meldung(zustand.merkliste ? ids.length + ' entfernt.' : ids.length + ' in die Merkliste übernommen.'); auswahl = {}; zeichne();
+    }
+    else if (b.getAttribute('data-aktion') === 'leeren') { schreib('pkd-merkliste', []); auswahl = {}; zeichne(); }
+    else if (b.getAttribute('data-aktion') === 'link') kopieren(vollUrl(Object.assign({}, zustand, { seite: 1 })), 'Link zu dieser Suche kopiert.');
+    else if (b.getAttribute('data-aktion') === 'auswahl-weg') { auswahl = {}; zeichne(); }
   });
-  var timer; $('q').addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { zustand.q = $('q').value.trim(); zustand.n = SEITE; alles(); }, 150); });
-  ['typ', 'region', 'zeit', 'sort'].forEach(function (k) { $(k).addEventListener('change', function () { zustand[k] = $(k).value; zustand.n = SEITE; alles(); }); });
-
-  var feedUrl = location.protocol.indexOf('http') === 0 ? new URL('feed.xml', location.href.split(/[?#]/)[0]).href : $('feedurl').value;
-  $('feedurl').value = feedUrl;
-  $('feedurl').addEventListener('focus', function () { this.select(); });
-  $('kopieren').addEventListener('click', function () {
-    function ok() { $('kopiert').textContent = 'Kopiert. Jetzt in Feedly oder Outlook einfügen.'; }
-    function manuell() { $('feedurl').focus(); $('feedurl').select(); try { if (document.execCommand('copy')) return ok(); } catch (e) {} $('kopiert').textContent = 'Bitte die markierte Adresse mit Strg+C kopieren.'; }
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(feedUrl).then(ok, manuell); else manuell();
+  $('ergebnis').addEventListener('change', function (ev) {
+    var t = ev.target;
+    if (t.id === 'sort') gehe({ sort: t.value, seite: 1 }, true);
+    else if (t.id === 'anzahl') gehe({ anzahl: parseInt(t.value, 10), seite: 1 }, true);
+    else if (t.id === 'seitennr') gehe({ seite: Math.max(1, parseInt(t.value, 10) || 1) });
+    else if (t.hasAttribute('data-wahl')) { if (t.checked) auswahl[t.getAttribute('data-wahl')] = 1; else delete auswahl[t.getAttribute('data-wahl')]; zeichne(); }
+    else if (t.id === 'alle-waehlen') { document.querySelectorAll('[data-wahl]').forEach(function (c) { if (t.checked) auswahl[c.getAttribute('data-wahl')] = 1; else delete auswahl[c.getAttribute('data-wahl')]; }); zeichne(); }
   });
+  window.addEventListener('popstate', function () { ausUrl(); zeichne(); });
 
-  fetch('archiv.json?' + Date.now()).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (daten) {
-    alle = (daten.eintraege || []).map(function (e) { e.s = e.s || []; e.k = e.k || []; e._such = norm([e.t, e.z, e.q, e.s.join(' '), e.k.join(' ')].join(' ')); return e; });
+  // ---------- Laden ----------
+  function laden(datei) { return fetch(datei + '?' + Date.now()).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  laden('artikel.json').catch(function () { return laden('archiv.json'); }).then(function (daten) {
+    info = daten;
+    alle = (daten.eintraege || []).map(vorbereiten);
+    alle.forEach(function (e) { nachId[e.id] = e; });
     themen = daten.themen || [];
-    var typen = {}, regionen = {}; alle.forEach(function (e) { if (e.ty) typen[e.ty] = 1; if (e.r) regionen[e.r] = 1; });
-    Object.keys(typen).sort().forEach(function (t) { $('typ').insertAdjacentHTML('beforeend', '<option>' + esc(t) + '</option>'); });
-    ['AT', 'DE', 'CH', 'DACH', 'international'].filter(function (r) { return regionen[r]; }).forEach(function (r) { $('region').insertAdjacentHTML('beforeend', '<option value="' + r + '">' + REGIONEN[r] + '</option>'); });
-    $('stand').textContent = daten.anzahl + ' Beiträge aus ' + daten.tage + ' Digests · Stand ' + datum(daten.stand);
+    bereiche = daten.bereiche || [];
+    var ty = {}; alle.forEach(function (e) { if (e.ty) ty[e.ty] = (ty[e.ty] || 0) + 1; });
+    typen = Object.keys(ty).sort(function (a, b) { return ty[b] - ty[a]; });
+    feeds = daten.feeds || [{ titel: 'Alle Beiträge', datei: 'feed.xml' }];
+    var mitAu = alle.filter(function (e) { return e.au && e.au.length; }).length;
+    $('stand').textContent = alle.length.toLocaleString('de-AT') + ' Beiträge aus ' + daten.tage + ' Digests · Stand ' + datum(daten.stand) +
+      (daten.bereiche ? ' · ' + mitAu + ' mit Autor:innen und Zeitschrift (OpenAlex)' : '');
     $('fuss').textContent = daten.fussnote || ''; $('impressum').textContent = daten.impressum || '';
-    ausUrl(); $('q').value = zustand.q; ['typ', 'region', 'zeit', 'sort'].forEach(function (k) { $(k).value = zustand[k]; });
-    zeichneWolke(); alles();
-  }).catch(function () { $('stand').textContent = 'Das Archiv konnte nicht geladen werden. Bitte später noch einmal versuchen.'; });
+    var basis = location.href.split(/[?#]/)[0].replace(/index\.html$/, '');
+    $('feedliste').innerHTML = feeds.map(function (f) {
+      var u = basis + f.datei;
+      return '<li><a href="' + esc(f.datei) + '">' + esc(f.titel) + '</a><button type="button" class="knopf klein" data-kopier="' + esc(u) + '">Adresse kopieren</button></li>';
+    }).join('');
+    ausUrl(); zeichneVerlauf(); zeichne.letzte = zustand.term; zeichne();
+    if (location.hash) { var z = document.querySelector(location.hash); if (z) z.scrollIntoView(); }
+  }).catch(function () { $('stand').textContent = 'Die Datenbank konnte nicht geladen werden. Bitte später noch einmal versuchen.'; $('ergebnis').innerHTML = ''; });
 })();
 </script>
 </body>
