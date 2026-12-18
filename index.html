@@ -298,6 +298,17 @@ footer p{margin:.4rem 0;white-space:pre-line}
     try { if (p) localStorage.setItem('pkd-sprache', p === 'en' ? 'en' : 'de'); return (p || localStorage.getItem('pkd-sprache')) === 'en'; } catch (e) { return p === 'en'; }
   })();
   function L(de, en) { return EN ? en : de; }
+  // Impressum: E-Mail-Adresse erst im Browser zum Link machen (steht so nicht im Seitenquelltext)
+  function zeigeImpressum(t) {
+    var z = document.getElementById('impressum'); z.textContent = '';
+    if (!t) return;
+    if (EN) z.appendChild(document.createTextNode('Legal notice (Austrian Media Act, in German): '));
+    var teile = t.split(/([\w.+-]+@[\w-]+\.[\w.]+[a-z])/i);
+    teile.forEach(function (x, i) {
+      if (i % 2) { var a = document.createElement('a'); a.href = 'mailto:' + x + '?subject=' + encodeURIComponent('Pflege-KI-Digest'); a.textContent = x; z.appendChild(a); }
+      else z.appendChild(document.createTextNode(x));
+    });
+  }
   var T_EN = {
  "kicker": "Database",
  "unterzeile": "All published entries on AI in nursing: search like in PubMed, filter, cite and export to Zotero. Every entry with source, publication date and a link to the original. Collected from around 80 sources (specialist portals, journals, blogs, news) and literature searches in PubMed, Europe PMC, OpenAlex and CINAHL (EBSCO). The digest itself is written in German; summaries and keywords are machine-translated.",
@@ -1162,7 +1173,7 @@ footer p{margin:.4rem 0;white-space:pre-line}
     var mitEn = alle.filter(hatEn).length;
     $('stand').textContent = EN ? alle.length.toLocaleString(LOC) + ' entries from ' + daten.tage + ' digests · updated ' + datum(daten.stand) + ' · ' + mitEn + ' translated into English'
       : alle.length.toLocaleString(LOC) + ' Beiträge aus ' + daten.tage + ' Digests · Stand ' + datum(daten.stand) + (daten.bereiche ? ' · ' + mitAu + ' mit Autor:innen und Zeitschrift (OpenAlex)' : '');
-    $('fuss').textContent = EN ? '' : (daten.fussnote || ''); $('impressum').textContent = daten.impressum || '';
+    $('fuss').textContent = EN ? '' : (daten.fussnote || ''); zeigeImpressum(daten.impressum || '');
     var basis = location.href.split(/[?#]/)[0].replace(/index\.html$/, '');
     $('feedliste').innerHTML = feeds.map(function (f) {
       var d = EN && f.datei_en ? f.datei_en : f.datei, u = basis + d;
