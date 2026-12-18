@@ -1,88 +1,109 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="feed.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>Pflege-KI-Digest</title><link>https://ki-pflege.github.io/pflege-ki-digest/</link>
 <atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Fri, 11 Dec 2026 15:00:11 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Fri, 11 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
 <item><title>STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers</title><link>https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Die Ausgabe des STAT+-Newsletters befasst sich damit, wie Behörden mit sich überschneidenden KI-Regulierungen ringen, und enthält ein Gespräch mit dem neuen Technologieverantwortlichen der FDA. Außerdem geht es um Warnschreiben der FDA an Telehealth-Anbieter wegen ihrer Werbung für GLP-1-Präparate.
 
 STAT – Health Tech · Politik/Förderung · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1b5eiet03r
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm</title><link>https://www.nature.com/articles/s41746-026-03490-9</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03490-9</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>Der Beitrag beschreibt laut Titel RL-HFRx, einen Algorithmus für Offline-Reinforcement-Learning, der auf Daten aus elektronischen Gesundheitsakten und eingebettetem Fachwissen beruht und patientenspezifische Empfehlungen zur Medikation bei Herzinsuffizienz geben soll.
 
 npj Digital Medicine · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=11nx5ur1km
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>How San Juan Regional Uses Oracle Health AI to Open Hospital Beds Faster</title><link>https://www.healthcareittoday.com/2026/12/10/how-san-juan-regional-uses-oracle-health-ai-to-open-hospital-beds-faster/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/10/how-san-juan-regional-uses-oracle-health-ai-to-open-hospital-beds-faster/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Das San Juan Regional Medical Center setzt KI-Werkzeuge von Oracle Health ein, um Patient:innen schneller durch die Versorgung zu bringen. Weniger administrativer Ballast soll Krankenhausbetten rascher frei machen. Außerdem plädiert der Bericht dafür, dass IT-Verantwortliche ländlicher Häuser echte Partnerschaften mit Anbietern statt rein transaktionaler Verträge einfordern.
 
 Healthcare IT Today · Bericht · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0hteo3z10a
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Diagnostic accuracy of computer-aided detection-assisted reading versus clinician reading for polyp detection in colon capsule endoscopy (CESCAIL): a multicentre, paired, non-inferiority diagnostic accuracy study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43167147/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43167147/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>In 14 britischen Zentren wurde geprüft, ob eine KI-gestützte Auswertung (AiSPEED) von Videos der Kolonkapselendoskopie Polypen ebenso zuverlässig erkennt wie die Standardbefundung durch Ärzt:innen. Ausgewertet wurden 673 von 720 eingeschlossenen Patient:innen aus dem dringlichen Krebspfad oder der Nachsorge nach Polypenentfernung. Ergebnisse zur Nicht-Unterlegenheit und Lesezeit sind im vorliegenden Auszug nicht enthalten.
 
-PubMed – KI + Pflege / The Lancet. Digital health · Studie · veröffentlicht 10.12.2026
+The Lancet Digital Health · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1wcoakk0eb
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Attitudes toward artificial intelligence among nursing students: Associations with psychological distress and perceptions of the educational environment.</title><link>https://pubmed.ncbi.nlm.nih.gov/43166443/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43166443/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Bei 253 Pflegestudierenden an einer öffentlichen Universität in Saudi-Arabien zeigte eine Querschnittsstudie insgesamt positive Einstellungen gegenüber KI. Am stärksten hing eine günstige Haltung mit einer positiv wahrgenommenen Lernumgebung zusammen, gefolgt von höherer psychischer Belastung und regelmäßiger Techniknutzung; Demografie und Studienleistung spielten keine Rolle. Das Modell erklärte 39 % der Varianz.
 
-PubMed – KI + Pflege / Acta psychologica · Studie · veröffentlicht 10.12.2026
+Acta Psychologica · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1xipnqi1lo
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>From Chaos to Clarity: A Methodological Framework for Variable Creation and Data Preservation After Bot Intrusion.</title><link>https://pubmed.ncbi.nlm.nih.gov/43164529/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43164529/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Online-Befragungen sind anfällig für Bots und betrügerische Antworten. Vorgestellt wird eine Screening-Methode mit einer Illegitimitätsvariable von 0 bis 21 Punkten: Ab 1 gelten Daten als verdächtig, ab 3 als nicht legitim. Die Autor:innen empfehlen, Kompetenzen zum Umgang mit Bot-Eingriffen in die Pflegeausbildung aufzunehmen, um valide Daten zu sichern.
 
-PubMed – CIN: Computers, Informatics, Nursing / Computers, informatics, nursing : CIN · Studie · veröffentlicht 09.12.2026
+PubMed · Studie · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1jhuljp103
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Artificial intelligence across the emergency-disaster continuum: a scoping review and implications for nursing practice.</title><link>https://pubmed.ncbi.nlm.nih.gov/43161839/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43161839/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 18 Studien ordnet KI-Anwendungen entlang eines Kontinuums von Notfallversorgung bis Katastropheneinsatz: Ressourcensteuerung, schnelle Triage und Risikoerkennung sowie Training und Kommunikation. KI unterstützt bisher vor allem bestehende Abläufe, direkte Evidenz zu Pflegepersonen, Pflegeabläufen und pflegesensitiven Outcomes ist jedoch begrenzt. Die Autor:innen fordern Implementierungsforschung, Co-Design mit Pflegepersonen und Validierung unter realen Bedingungen.
 
-PubMed – KI + Pflege / BMC nursing · Studie · veröffentlicht 21.09.2026
+BMC Nursing · Studie · veröffentlicht 21.09.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0y1wdj40d2
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>การประยุกต์ใช้เทคโนโลยีดิจิทัลของพยาบาลเด็ก เพื่อส่งเสริมพฤติกรรมสุขภาพ ในเด็กและวัยรุ่นที่มีภาวะน้ำหนักเกินและโรคอ้วน</title><link>https://openalex.org/works/W7250184611</link><guid isPermaLink="true">https://openalex.org/works/W7250184611</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Ein thailändischer Übersichtsbeitrag zeigt, wie Kinderpflegepersonen digitale Technologien gegen Übergewicht und Adipositas bei Kindern und Jugendlichen nutzen können, etwa Gesundheits-Apps, Telehealth-Beratung, Wearables, Gamification und personalisierte KI-Anwendungen. Die Pflege übernimmt dabei Rollen in Schulung, Einschätzung, Beratung, Planung, Motivation und Nachbetreuung. Datenschutz, gesundheitliche Chancengleichheit und ungleicher Technikzugang sollen vor dem Einsatz bedacht werden.
 
-OpenAlex – KI + Pflege / NU Journal of Nursing and Health Sciences · Studie · veröffentlicht 08.12.2026
+NU Journal of Nursing and Health Sciences · Studie · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=11k01w41az
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Faith Community Nurses and AI: The Art and Science of Nursing in the Digital Age</title><link>https://openalex.org/works/W7250144312</link><guid isPermaLink="true">https://openalex.org/works/W7250144312</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Preprint (nicht begutachtet): Pflegepersonen, die in Glaubensgemeinschaften tätig sind (Faith Community Nurses), können sich laut dem Beitrag für einen ethischen KI-Einsatz starkmachen, der Spiritualität und ganzheitliche Pflege berücksichtigt. Als Orientierung dienen Nightingales Pflegeverständnis und Carpers Wissensmuster. Den Vorteilen wie besserer Entscheidungsfindung stehen Risiken für den Datenschutz, algorithmische Verzerrungen und mangelnde KI-Kompetenz gegenüber. Als zentrale Kompetenzen nennt der Beitrag KI-Kompetenz, ethisches Entscheiden, Patient:innenedukation und Datenschutz.
 
-OpenAlex – KI + Pflege / TopSCHOLAR (Western Kentucky University) · Preprint · veröffentlicht 08.12.2026
+TopSCHOLAR (Western Kentucky University) · Preprint · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0ofo5u60hh
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Vanessa Riley Presents Nursing Global Workforce Readiness, and AI Accountability at Stanford’s AI+HEALTH 2026 Conference - Shelby Star</title><link>https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWpfMkdIZjhiR1BBdXdXc3NWTXpRTkpiOG9YSVNlMnRZay1ISGVPWUlwTk9BTHBoNUI5SC04NXNKR290aDVvRDhVd1pXUzM0ZEFHdHJ2Zm1sbVl6RVpPRzRfTFhGQzFPZFVCWGpiaF9NYldSUmk3OWE2LVN5R3V4amhiNk1xaVJjcm5faGpiekliSGV0SkxheUlieVZWYndscnJ2M28yaFJzMlI0S3JwTDZ2Z1EyTzJaVGFvQXQtc1F4U0FYZmw5eEdZMUxpZklsR1lPNS1rSHB3NE9DbmdkTWJrbkRaanlGc204TzlJaU9TVEJCTXBCM3hKX25oY18xMkE?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWpfMkdIZjhiR1BBdXdXc3NWTXpRTkpiOG9YSVNlMnRZay1ISGVPWUlwTk9BTHBoNUI5SC04NXNKR290aDVvRDhVd1pXUzM0ZEFHdHJ2Zm1sbVl6RVpPRzRfTFhGQzFPZFVCWGpiaF9NYldSUmk3OWE2LVN5R3V4amhiNk1xaVJjcm5faGpiekliSGV0SkxheUlieVZWYndscnJ2M28yaFJzMlI0S3JwTDZ2Z1EyTzJaVGFvQXQtc1F4U0FYZmw5eEdZMUxpZklsR1lPNS1rSHB3NE9DbmdkTWJrbkRaanlGc204TzlJaU9TVEJCTXBCM3hKX25oY18xMkE?oc=5</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Der Bericht kündigt einen Vortrag von Vanessa Riley auf der Konferenz AI+HEALTH 2026 in Stanford an. Themen sind laut Titel die globale Bereitschaft der Pflegekräfte und die Verantwortlichkeit beim Einsatz von KI.
 
 Google News EN – nursing artificial intelligence · Bericht · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1jrofje1bz
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Advancing Real-World Hospital Data Integration to Move Towards Real-Time and Transparent Health Care Decision-Making: Case Study in Six European Cancer Centers</title><link>https://medinform.jmir.org/2026/1/e95551</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e95551</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>In einer Fallstudie mit sechs europäischen Krebszentren untersuchten Forschende über Dokumentenanalyse und Interviews mit 15 Expert:innen, wie Krankenhäuser Real-World-Daten erheben, aufbereiten und verwalten. Da eine einheitliche Taxonomie fehlt, erstellten sie ein Glossar mit harmonisierten Begriffen zu Systemen, Prozessen und Fachbegriffen. Hintergrund sind kommende Regelungen wie der Europäische Gesundheitsdatenraum.
 
 JMIR Medical Informatics · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1bz5wyd1or
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Knowledge-Data-Driven Multimodal Fusion Framework for Pathogen-Category Classification in Pediatric Community–Acquired Pneumonia: Development and Validation Study</title><link>https://medinform.jmir.org/2026/1/e90625</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e90625</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Zur Einordnung der Erregerkategorie bei ambulant erworbener Lungenentzündung im Kindesalter kombinierten Forschende einen evidenzbasierten Wissensgraphen mit Text-, Bild- und Messdaten und dem Sprachmodell Llama 2 13B. Entwickelt wurde mit 6920 Patient:innen eines Kinderspitals in Shanghai, extern validiert mit Daten aus 2023 und einem zweiten Kinderspital. Intern erreichte das Modell eine Genauigkeit von 0,903 und lag damit über der Variante ohne Wissensgraph.
 
 JMIR Medical Informatics · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1rbkj3m1cy
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Intradialytic Hypotension Prediction in Patients With End-Stage Renal Disease: Multimodal Data Integration Approach Study With Clustering and Augmentation</title><link>https://medinform.jmir.org/2026/1/e84876</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e84876</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Für die Vorhersage symptomatischer Blutdruckabfälle während der Hämodialyse entwickelte ein chinesisches Team ein multimodales Modell, das Patient:innen clustert und seltene Ereignisse durch Datenaugmentation ausgleicht. Grundlage waren retrospektive Daten von 412 Patient:innen mit 56.207 Dialysen an einem Zentrum, nur 3,48 % davon mit Ereignis. Das Gesamtmodell erreichte eine AUROC von 0,724; ohne Clustering oder Augmentation sank die Leistung.
 
 JMIR Medical Informatics · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=14ose0f0sy
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Sustaining Clinical Oversight Under Advancing AI: Framework for Decorrelation Dynamics in Medical Imaging</title><link>https://medinform.jmir.org/2026/1/e101576</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e101576</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Wenn KI in der medizinischen Bildgebung ähnlich genau wird wie Menschen, entscheidet laut diesem Rahmenkonzept vor allem, wie unterschiedlich menschliche und KI-Fehler sind, über den Sicherheitswert menschlicher Kontrolle. Anhand publizierter Übereinstimmungsdaten werden Muster illustriert und Strategien wie das Halten von Kliniker:innen im Diagnoseprozess vorgeschlagen. Das Konzept versteht sich als hypothesengenerierend und formuliert überprüfbare Vorhersagen.
 
 JMIR Medical Informatics · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0amzxg81nu
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>KI in deutschen Krankenhäusern: Hohe Erwartungen, wenig Routine</title><link>https://management-krankenhaus.de/de/news/ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine</link><guid isPermaLink="true">https://management-krankenhaus.de/de/news/ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Krankenhäuser in Deutschland setzen große Erwartungen in Künstliche Intelligenz. In vielen Häusern bleibt es laut Bericht bisher jedoch bei Pilotprojekten, der Routineeinsatz fehlt noch.
 
 Management &amp; Krankenhaus – News · Bericht · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=16dp61h0n8
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Artificial Intelligence and Its Application in the Healthcare System: Knowledge and Attitude Among Nursing Staff-A Review Article</title><link>https://jchr.org/index.php/JCHR/article/view/17260</link><guid isPermaLink="true">https://jchr.org/index.php/JCHR/article/view/17260</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Laut Titel handelt es sich um einen Übersichtsartikel zu Wissen und Einstellungen von Pflegepersonal gegenüber Künstlicher Intelligenz und ihrer Anwendung im Gesundheitswesen.
 
 Journal of chemical health risks · Studie · veröffentlicht 28.09.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0c7ihnq1w6
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Morning Headlines 12/11/26</title><link>https://histalk2.com/2026/12/10/morning-headlines-12-11-26/</link><guid isPermaLink="true">https://histalk2.com/2026/12/10/morning-headlines-12-11-26/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Ascertain hat 24 Millionen US-Dollar eingeworben, um seine Plattform für agentenbasierte KI auszubauen. Sie automatisiert Verwaltungsaufgaben wie Vorabgenehmigungen, die Prüfung der Anspruchsberechtigung, Überweisungen und das Schließen von Versorgungslücken.
 
 HIStalk · Firmen-News · veröffentlicht 11.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0qcr6g40a6
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>The Context Machine: Why Truth Heals - One War, One Lie - Beyond PTSD</title><link>https://doi.org/10.6084/m9.figshare.35264479</link><guid isPermaLink="true">https://doi.org/10.6084/m9.figshare.35264479</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Preprint (nicht begutachtet): Statt Diagnose und Therapie schlägt der Beitrag ein KI-System vor, das das vollständige Geschehen rund um ein traumatisches Ereignis rekonstruiert und ohne therapeutische Rahmung darstellt. Fünf Fallbeispiele sollen veranschaulichen, wie offene Fragen ein Trauma aufrechterhalten und wie sachlicher Kontext sie klären kann: ein Bordschütze im Vietnamkrieg, eine Kriegsbraut im Los Angeles der 1940er-Jahre, Pflegepersonen im Vietnamkrieg, ein niederländischer Blauhelmsoldat in Srebrenica und ein Elternteil auf einer Neugeborenen-Intensivstation.
 
-OpenAlex – KI + Pflege / Figshare · Preprint · veröffentlicht 09.12.2026
+Figshare · Preprint · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1ve1342116
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>Machine Learning-Based Fatigue Detection from EEG Signals: A Methodological Pilot Framework with Potential for Nursing Applications</title><link>https://doi.org/10.14744/cpr.2026.17486</link><guid isPermaLink="true">https://doi.org/10.14744/cpr.2026.17486</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Der Beitrag stellt laut Titel ein methodisches Pilot-Rahmenwerk vor, das Müdigkeit mittels maschinellen Lernens aus EEG-Signalen erkennen soll, und sieht mögliche Anwendungen in der Pflege.
 
 Journal of Clinical Practice and Research · Studie · veröffentlicht 08.10.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0m6nozm170
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>The American Medical Association brings our AI training to healthcare professionals.</title><link>https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</link><guid isPermaLink="true">https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Die American Medical Association bietet das „Google AI for Healthcare Professionals Certificate“ nun kostenlos an. Klinisch Tätige können damit Fortbildungspunkte (CME) sammeln.
 
 Google Health Blog · Firmen-News · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0sriztx0bo
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
@@ -90,31 +111,38 @@ https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
 https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
 </guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Getestet wurden vier kleine offene Sprachmodelle, die als Prüfinstanz die Antworten anderer KI-Modelle auf 73 biomedizinische Fragen mit Expert:innen-Lösungen bewerteten. Ihre Urteile stimmten nur in 54,7 Prozent mit der Lösung überein, und 39,2 Prozent der Urteile kehrten sich um, sobald die Reihenfolge der Antworten getauscht wurde. Die Forschenden raten deshalb, solche Prüfmodelle vor dem Einsatz als Sicherheitsebene im jeweiligen Fachgebiet gegen Expert:innen-Lösungen zu validieren.
 
-medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 10.12.2026
+medRxiv · Preprint · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0xqvbea0zi
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: Cross-Sectional Survey.</title><link>https://pubmed.ncbi.nlm.nih.gov/43165806/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43165806/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>An der Mayo Clinic wurden Ärzt:innen, Nurse Practitioners und Physician Assistants der Inneren Medizin zur Nutzung großer Sprachmodelle befragt; 254 von 2186 Eingeladenen antworteten. 92,3 % der Befragten mit LLM-Kenntnis nutzten sie bereits klinisch, am häufigsten OpenEvidence. Nur 53 % vertrauten auf die Sicherheit eingegebener Daten, und 55,3 % überprüften die Ergebnisse immer oder oft.
 
-PubMed – KI + Pflege / JMIR formative research · Studie · veröffentlicht 10.12.2026
+JMIR Formative Research · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1aobndy1ch
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Technology-Supported Nursing Surveillance for Early Sepsis Recognition and Response in Critically Ill Adults: A Systematic Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43164129/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43164129/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein systematischer Review mit sechs Studien untersuchte technologiegestützte Sepsis-Überwachung mit erkennbarer Pflegebeteiligung bei kritisch kranken Erwachsenen, etwa elektronische Alarme und Machine-Learning-Vorhersagen. Am konsistentesten verbesserten sich Erkennungs- und Reaktionsprozesse wie Laktatbestimmung und Eskalation, weniger eindeutig Mortalität oder Verweildauer. Gute Vorhersageleistung ist nicht mit klinischem Nutzen gleichzusetzen; digitale Überwachung soll pflegerische Beobachtung unterstützen, nicht ersetzen.
 
-PubMed – KI + Pflege / Nursing in critical care · Studie · veröffentlicht 01.01.2027
+Nursing in Critical Care · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1vnvoep1em
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Predictive Models for Early Detection of Adverse Health Outcomes in Primary Care Nursing: Scoping Review</title><link>https://nursing.jmir.org/2026/1/e93337</link><guid isPermaLink="true">https://nursing.jmir.org/2026/1/e93337</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review erfasste Vorhersagemodelle für ungünstige Gesundheitsereignisse bei älteren, zu Hause lebenden Menschen, die für die Pflege in der Primärversorgung nutzbar sind. Eingeschlossen wurden acht Studien aus sechs Ländern, darunter pflegerische Screening-Instrumente, elektronische Gebrechlichkeitsindizes, Telemonitoring-Modelle und Deep-Learning-Ansätze. Die Vorhersagegüte schwankte je nach Modell und Ergebnis deutlich.
 
 JMIR Nursing · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0at7hme09k
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Enterprise-Integrated Ambient AI Scribe in Outpatient Psychiatry Considering People, Process, and Technology: Implementation Report</title><link>https://medinform.jmir.org/2026/1/e110714</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e110714</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>Ein psychiatrisches Universitätskrankenhaus in Toronto führte nach 14 Monaten Vorbereitung einen in die elektronische Patientenakte integrierten KI-Ambient-Scribe in der ambulanten Psychiatrie ein. Von 69 ausgewerteten Ärzt:innen nutzten 45 (65 %) ihn mindestens einmal. Bei Tests zeigten sich psychiatriespezifische Probleme, etwa fehlende strukturierte Befunde, unpassende Pronomen, unvollständige Medikationsangaben und vorschnell formulierte Diagnosen.
 
 JMIR Medical Informatics · Bericht · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0hkuuno1qi
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Association Between Clinician Well-Being and Burnout and Adoption of an AI-Decision Support Tool: Cross-Sectional Study</title><link>https://humanfactors.jmir.org/2026/1/e107719</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e107719</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>In einem großen integrierten Gesundheitssystem wurden Umfragedaten von 2.696 Klinker:innen mit der Nutzung des KI-Entscheidungsunterstützungstools MedPearl verknüpft. Die Nutzung hing mit wahrgenommener Kontrolle über die Arbeit und organisatorischer Fairness zusammen, allerdings mit Unterschieden nach Geschlecht und Fachrichtung. Ein ursächlicher Effekt auf Burnout lässt sich aus der Querschnittsstudie nicht ableiten.
 
 JMIR Human Factors · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=04kdr2z11y
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Scenario-based framework for clinician-led AI integration: the ‘Machine-Brain-Heart’ model</title><link>https://doi.org/10.1136/bmjinnov-2026-001670</link><guid isPermaLink="true">https://doi.org/10.1136/bmjinnov-2026-001670</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Das Machine-Brain-Heart-Modell ordnet klinische Aufgaben der Automatisierung, dem klinischen Urteil oder der menschlichen Zuwendung zu und soll so die Aufgabenteilung zwischen Mensch und KI sichtbar machen. Erprobt wurde es in Workshops bei HIMSS26 und mit 111 Pflegepersonen am Massachusetts General Hospital, ohne formale Ergebnismessung. Wiederkehrende Themen waren übermäßiges Vertrauen in KI und der Aufwand, ihre Ergebnisse zu überprüfen.
 
-OpenAlex – KI + Pflege / BMJ Innovations · Studie · veröffentlicht 09.12.2026
+BMJ Innovations · Studie · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1paq6dt19v
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Simple linear models match automated machine learning and a tabular foundation model for detecting cognitive impairment from routine clinical data</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1?rss=1
@@ -122,94 +150,117 @@ https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1?rss=1
 https://www.medrxiv.org/content/10.64898/2026.12.09.26370043v1?rss=1
 </guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Preprint (nicht begutachtet): Anhand von Daten von 3.014 Erwachsenen ab 60 Jahren aus dem US-Survey NHANES (2011–2014) verglichen Forschende einfache lineare Modelle mit automatisiertem maschinellem Lernen und dem tabellarischen Basismodell TabPFN zur Erkennung kognitiver Beeinträchtigung. Die balancierte Genauigkeit lag praktisch gleichauf (0,759 bis 0,763), das AutoML-System wählte in 94 % der Durchläufe selbst ein lineares Modell. Wichtigste Prädiktoren waren soziodemografische Merkmale wie Bildung und Alter, was Fragen zu fairem Screening aufwirft.
 
-medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 10.12.2026
+medRxiv · Preprint · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0d0z6p90c9
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Adult patients' experiences of trust, uncertainty, and relational care in intensive care units using machine learning-based decision support: A qualitative study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43166334/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43166334/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><description>Zwölf Erwachsene aus vier Intensivstationen im Norden Saudi-Arabiens schilderten in Interviews, wie sie Vertrauen, Unsicherheit und Beziehung auf Stationen mit Machine-Learning-gestützter Entscheidungsunterstützung erlebten. Die KI-Ausgaben konnten sie nicht von herkömmlichem Monitoring unterscheiden; Vertrauen entstand vor allem durch Erklärungen, Präsenz und Aufmerksamkeit der Pflegepersonen. Bei der Einführung solcher Systeme sollten daher Kommunikation mit Patient:innen und Beziehungspflege mitgedacht werden.
 
-PubMed – KI + Pflege / Australian critical care : official journal of the Confederation of Australian Critical Care Nurses · Studie · veröffentlicht 10.12.2026
+Australian Critical Care · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0bngzr71mq
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ When AI falls silent: A descriptive phenomenological study of postgraduate nursing students' experiences of sudden generative artificial intelligence unavailability.</title><link>https://pubmed.ncbi.nlm.nih.gov/43166001/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43166001/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Politik, Finanzierung &amp; Organisation</category><description>Was passiert, wenn generative KI plötzlich ausfällt? Interviews mit 16 Pflegestudierenden im Masterstudium an einer Universität im Osten Chinas zeigen akute Belastung, eine bis dahin unbemerkte, oft an eine Plattform gebundene Abhängigkeit und improvisierte Bewältigungsstrategien. Die Autor:innen empfehlen, KI-Kompetenz um selbstregulative Fähigkeiten zu erweitern, etwa durch bewusstes Üben ohne KI und eingeübte Notfallroutinen ähnlich klinischen Ausfallprozeduren.
 
-PubMed – KI + Pflege / Nurse education today · Studie · veröffentlicht 08.12.2026
+Nurse Education Today · Studie · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1rqyv840ob
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Inteligencia artificial, experiencias y perspectiva para estudiantes de Enfermería</title><link>https://openalex.org/works/W7250182213</link><guid isPermaLink="true">https://openalex.org/works/W7250182213</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>An der Medizinischen Universität Granma in Kuba wurde ein Lehrbehelf für das Fach Kubanische Geschichte im Pflegestudium entwickelt, der den Umgang mit KI einbezieht. Grundlage waren eine Literaturrecherche und eine Analyse des Lehrplans: KI kann personalisiertes Lernen und kritisches Denken fördern, birgt aber Risiken wie Abhängigkeit und Gefährdung akademischer Integrität. Der Lehrbehelf setzt auf Übungen zum Quellenvergleich und zur Quellenprüfung.
 
-OpenAlex – KI + Pflege / Multimed · Studie · veröffentlicht 08.12.2026
+Multimed · Studie · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1k5qi8c1g2
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Perceived Workload During Review of a Series of Written Nursing Notes and a Corresponding Clinical Trajectory Visual Display Among Critical Care Nurses: Exploratory Fixed-Order Within-Participant Pilot Study</title><link>https://nursing.jmir.org/2026/1/e102954</link><guid isPermaLink="true">https://nursing.jmir.org/2026/1/e102954</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>In einer Pilotstudie an einem US-Krankenhaus lasen 41 Intensivpflegepersonen zuerst herkömmliche SOAP-Pflegeberichte und danach dieselben Inhalte als mit einem Sprachmodell erstellte, nach Körpersystemen geordnete Verlaufsvisualisierung. Die wahrgenommene Arbeitsbelastung (NASA-TLX) sank von 54,95 auf 30,68 Punkte. Wegen der fixen Reihenfolge und mehrerer gleichzeitig veränderter Faktoren lässt sich der Unterschied keiner einzelnen Komponente zuschreiben; Verständnis oder Entscheidungsqualität wurden nicht untersucht.
 
 JMIR Nursing · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0vfjt4y0kd
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ &quot;THE ROLE OF ARTIFICIAL INTELLIGENCE IN MENTAL HEALTH NURSING: OPPORTUNITIES AND CHALLENGES&quot;</title><link>https://doi.org/10.5281/zenodo.24991914</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.24991914</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>Preprint (nicht begutachtet): Eine narrative Übersicht zu KI in der psychiatrischen Pflege beschreibt Chancen wie Screening, Fernmonitoring, Gesprächsagenten zur Psychoedukation und weniger Dokumentationsaufwand. Gesprächsagenten zeigen in Studien bescheidenen bis mäßigen kurzfristigen Nutzen bei depressiven Symptomen, Risikovorhersagetools sind dagegen durch geringen positiven Vorhersagewert begrenzt. Als Risiken gelten etwa Gefährdung der therapeutischen Beziehung und unsichere Antworten in Krisen; KI soll ergänzen, nicht ersetzen.
 
-OpenAlex – KI + Pflege / Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 09.12.2026
+Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1til8zf1ld
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Prospective Silent Trial Evaluation of Epic’s Inpatient Insights Generative AI Chart Summarization Tool at a Pediatric Academic Hospital (Preprint)</title><link>https://doi.org/10.2196/preprints.118890</link><guid isPermaLink="true">https://doi.org/10.2196/preprints.118890</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Am Hospital for Sick Children bewerteten 30 Behandelnde und 30 Pflegepersonen in einem Silent Trial KI-generierte Patientenzusammenfassungen des Epic-Tools Inpatient Insights. Die Qualität lag im Mittel bei 36,5 von 40 Punkten, bei 18 % der Zusammenfassungen wurden Sicherheitsbedenken genannt. 78 % hielten sie für klinisch ausreichend, darunter 97 % der Behandelnden, aber nur 60 % der Pflegepersonen; die vorab festgelegte Schwelle lag bei 90 %.
 
 OpenAlex – KI + Pflege · Preprint · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=058i47x178
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ What Patients Want in a Visit Summary Generated by Ambient Scribes: Structured Co-Design Method</title><link>https://ai.jmir.org/2026/1/e108161</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108161</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><description>Gemeinsam mit 14 Patient:innen und 2 Behandelnden des Open Notes Labs Insight Panel wurde erarbeitet, was KI-generierte Besuchszusammenfassungen von Ambient Scribes leisten sollen. Gewünscht waren klare Aufgaben und Zeitpläne, einfache und einfühlsame Sprache sowie barrierefreie Formate; zudem fielen sachliche Fehler und Auslassungen auf. Einhellig erwartet wurden ein Hinweis auf KI-Erstellung und die Möglichkeit, sich dagegen zu entscheiden.
 
 JMIR AI · Studie · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=04a4s201im
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Trends in Generative AI-Based Conversational Interventions for Nursing Students: A Scoping Review</title><link>https://doi.org/10.21184/jkeia.2026.11.20.7.313</link><guid isPermaLink="true">https://doi.org/10.21184/jkeia.2026.11.20.7.313</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review hat acht Studien aus 2025 und 2026 zu generativen KI-Gesprächsinterventionen für Pflegestudierende ausgewertet, etwa Chatbots, digitale Tutoren, virtuelle Menschen und KI-gestützte Bewerbungssimulationen. Eingesetzt wurden sie zur Lernunterstützung, zum Kommunikationstraining und zur Berufsvorbereitung, berichtet wurden unter anderem Verbesserungen bei Prüfungsleistungen, Empathie und kritischem Denken. Für belastbare Aussagen braucht es laut Autor:innen kontrollierte Studien mit Nachbeobachtung.
 
-OpenAlex – KI + Pflege / Journal of the Korea Entertainment Industry Association · Studie · veröffentlicht 09.12.2026
+Journal of the Korea Entertainment Industry Association · Studie · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0bi03ix14m
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>★ Assessment of VIGIL Care, a Rule-Based Computerized System to Support the Nursing Process: A Randomized Controlled Trial</title><link>https://arxiv.org/abs/2612.15019v1</link><guid isPermaLink="true">https://arxiv.org/abs/2612.15019v1</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Preprint (nicht begutachtet): In einer randomisierten Crossover-Studie beurteilten 32 Pflegepersonen eines Universitätsklinikums in Beirut zwölf reale Intensivfälle mit und ohne das regelbasierte Entscheidungsunterstützungssystem VIGIL Care. Mit Unterstützung stieg der Anteil korrekter Pflegediagnosen von 73 % auf 87 %. Gab das System jedoch falsche Empfehlungen, folgten die Pflegepersonen diesen häufiger, was auf ein Risiko für Automation Bias hinweist.
 
-arXiv – nursing + artificial intelligence · Preprint · veröffentlicht 09.12.2026
+arXiv · Preprint · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=13vs0041rz
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
 <item><title>STAT+: White House, FDA, and state officials wrestle with ‘puzzle’ of health AI oversight</title><link>https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/09/white-house-fda-state-officials-wrestle-over-health-ai-oversight/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Die US-Regierung, das FDA und staatliche Behörden diskutieren über die Regulierung autonomer KI-Werkzeuge im Gesundheitswesen. Es werden keine sofortigen Lösungen angeboten.
 
 STAT – Health Tech · Politik/Förderung · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1jd7jm81r5
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>STAT+: Oura joins ARPA-H’s heart failure AI moonshot</title><link>https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Oura, ein Hersteller von Smart-Ringen, ist Teil eines neuen Bundesprojekts zur Entwicklung von KI-Tools für Patient:innen mit Herzinsuffizienz. Das Projekt zielt darauf ab, innovative AI-Lösungen für die Behandlung von Herzinsuffizienz zu entwickeln und einzuführen.
 
 STAT – Health Tech · Firmen-News · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1mmta861r8
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’</title><link>https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Die FDA hat einen neuen Deputy Commissioner of Technology eingesetzt, um die Regulierung von Technologien wie KI zu überwachen. Die neue Position soll sicherstellen, dass diese Tools die Expertise der Gesundheitsfachleute unterstützen.
 
 STAT – Health Tech · Politik/Förderung · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0c54oyg0fu
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research</title><link>https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Große KI-Labore wie Anthropic, Google, Microsoft und OpenAI fördern die Forschung im Bereich der Verhaltenswissenschaften. Die Insel Hawaii entwickelt sich zu einem Zentrum für Telehealth-Anwendungen.
 
 STAT – Health Tech · Firmen-News · veröffentlicht 08.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1l55r940qv
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>Clinical effectiveness and cost analysis of BPEasy app for artificial intelligence-driven stool evaluation before colonoscopy</title><link>https://www.nature.com/articles/s41746-026-03552-y</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03552-y</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Die Studie untersucht die klinische Wirksamkeit und den Kostenvergleich der BPEasy-App, die eine künstliche-intelligenzgestützte Stuhluntersuchung vor der Kolonoskopie durchführt. Das wichtigste Ergebnis ist die Analyse der Effektivität und Kosten der App im Vergleich zu herkömmlichen Methoden.
 
 npj Digital Medicine · Studie · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=09kqcy60dl
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>Deep Dive Digital: Wer bekommt den Termin um halb elf?</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-agenten-in-der-klinik-erst-workflows-klaeren-56659</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-agenten-in-der-klinik-erst-workflows-klaeren-56659</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Wird ein Termin frei, stellt sich die Frage, wen die Software als Erstes kontaktiert. In ihrer Kolumne plädiert Miriam Mirza dafür, dass Kliniken diese Priorisierung selbst festlegen, statt sie einem KI-Agenten zu überlassen.
 
 kma Online – Aktuelle Nachrichten · Meinung · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1eglnpo1mv
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>R1’s Phare OS Gives Health Systems More Control Over AI-Powered Revenue Cycle Management</title><link>https://www.healthcareittoday.com/2026/12/09/r1s-phare-os-gives-health-systems-more-control-over-ai-powered-revenue-cycle-management/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/09/r1s-phare-os-gives-health-systems-more-control-over-ai-powered-revenue-cycle-management/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>R1’s R37, das AI-Labor von R1, entwickelt ein neues Betriebssystem namens Phare OS, das Krankenhäuser bei der Verwaltung des Einnahmestroms unterstützt. Das System soll eine bessere Kontrolle über AI-gestützte Prozesse in der Einnahmestrom-Verwaltung ermöglichen und die Fragmentierung bestehender Technologielösungen verringern.
 
 Healthcare IT Today · Firmen-News · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0nat2k21db
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>It’s Time to Delegate to AI for a More Human Healthcare System</title><link>https://www.healthcareittoday.com/2026/12/09/its-time-to-delegate-to-ai-for-a-more-human-healthcare-system/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/09/its-time-to-delegate-to-ai-for-a-more-human-healthcare-system/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Ariel Capone, CEO von Health &amp; Life Sciences AI Studio bei Globant, diskutiert die Auswirkungen der Pandemie auf Pflegekräfte und die Notwendigkeit, KI einzusetzen, um den Arbeitsdruck zu reduzieren und die menschliche Dimension im Gesundheitswesen zu erhalten.
 
 Healthcare IT Today · Meinung · veröffentlicht 09.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=19e4yqr01z
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>Should We Slow Down the Adoption of AI to Better Assess and Govern Its Risk?</title><link>https://www.healthcareittoday.com/2026/12/07/should-we-slow-down-the-adoption-of-ai-to-better-assess-and-govern-its-risk/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/07/should-we-slow-down-the-adoption-of-ai-to-better-assess-and-govern-its-risk/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Carter Groome, CEO von First Health Advisory, diskutiert im Interview die rasante Verbreitung von KI im Gesundheitswesen und die damit verbundenen Governancefragen. Er betont die Notwendigkeit, die Risiken besser zu bewerten und zu regeln, bevor die Technologie weiter verbreitet wird.
 
 Healthcare IT Today · Meinung · veröffentlicht 07.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1q80bro1u2
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>A Roadmap to Innovation and Data Science for Researchers, Faculty, and Students.</title><link>https://pubmed.ncbi.nlm.nih.gov/43158345/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43158345/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Der Beitrag in CIN: Computers, Informatics, Nursing skizziert laut Titel eine Roadmap zu Innovation und Data Science für Forschende, Lehrende und Studierende. Ein Abstract ist nicht verfügbar.
 
-PubMed – CIN: Computers, Informatics, Nursing / Computers, informatics, nursing : CIN · Studie · veröffentlicht 01.12.2026
+CIN Computers Informatics Nursing · Studie · veröffentlicht 01.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1mcytc21wm
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>Nurse Educators' Use and Perceptions of Artificial Intelligence: A National Mixed-Methods Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43152866/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43152866/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>In einer Mixed-Methods-Befragung von 90 Pflegelehrenden in den USA zeigte sich, dass KI eher für berufliche Tätigkeiten wie die Zusammenarbeit mit Kolleg:innen genutzt wird als direkt im Unterricht: 70,0 % vergeben nie oder selten Aufgaben, die KI erfordern. Die Autor:innen sehen Bedarf an praxisnaher Fortbildung, Zusammenarbeit und klaren, anpassbaren Vorgaben der Einrichtungen.
 
-PubMed – KI + Pflege / Nurse educator · Studie · veröffentlicht 07.12.2026
+Nurse Educator · Studie · veröffentlicht 07.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1f7hlte02g
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>As AI reshapes healthcare, nurses are learning when to trust it - MSU Denver RED</title><link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmFnaWl3cjFkZEU3RkVzUmNvdTZOQTlfbnBOM2FIOEo2MEVTNWRBcFZtN3ZRYkZrWjk0RzVUWWxsRzZQSkxqaGxQa25JUnZzd0RpeXl5X0ktbzlFSHhnV1dFWUN0LTAwSnVFM01aZHgxOGZ0UzFnSlpkemNRVVpuZlR5MDd4ZlMzRmY0R190VkdRMElpTlI5OG1yTnEzZENlN0gzZGR3SmhmSml6QnZhMmt3TGkwMmFnVFVF?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmFnaWl3cjFkZEU3RkVzUmNvdTZOQTlfbnBOM2FIOEo2MEVTNWRBcFZtN3ZRYkZrWjk0RzVUWWxsRzZQSkxqaGxQa25JUnZzd0RpeXl5X0ktbzlFSHhnV1dFWUN0LTAwSnVFM01aZHgxOGZ0UzFnSlpkemNRVVpuZlR5MDd4ZlMzRmY0R190VkdRMElpTlI5OG1yTnEzZENlN0gzZGR3SmhmSml6QnZhMmt3TGkwMmFnVFVF?oc=5</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>MSU Denver RED berichtet darüber, wie Pflegepersonen lernen, einzuschätzen, wann sie KI im Gesundheitswesen vertrauen können. Weitere Inhalte liegen nur als Titel vor.
 
 Google News EN – nursing artificial intelligence · Bericht · veröffentlicht 10.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1hrwntr1pt
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>Integrating Pathology Images and Reports Into the OMOP Common Data Model Using DICOM Metadata: Development and Validation Study</title><link>https://medinform.jmir.org/2026/1/e98933</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e98933</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Forschung &amp; Methoden</category><description>Die Studie untersucht die Entwicklung eines Rahmens zur Integration von Pathologie-Bildern und -Berichten in das OMOP Common Data Model. Das Framework ermöglicht die Verknüpfung von Bildern, Berichten und strukturierten Daten auf der Ebene der Proben.
 
 JMIR Medical Informatics · Studie · veröffentlicht 07.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0zgoq2o1ho
 Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 </channel></rss>
