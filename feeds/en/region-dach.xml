@@ -1,158 +1,158 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../../feed-en.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest (English) · DACH (Austria, Germany, Switzerland)</title><link>https://ki-pflege.github.io/pflege-ki-digest/?lang=en</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/en/region-dach.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest (English) · DACH (Austria, Germany, Switzerland)</title><link>https://nursing-ai.org/?lang=en</link>
+<atom:link href="https://nursing-ai.org/feeds/en/region-dach.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: DACH (Austria, Germany, Switzerland). Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
 <language>en</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
 <item><title>E-health provider Nexus acquires Voicepoint</title><link>https://www.netzwoche.ch/news/2026-12-17/e-health-anbieter-nexus-uebernimmt-voicepoint</link><guid isPermaLink="true">https://www.netzwoche.ch/news/2026-12-17/e-health-anbieter-nexus-uebernimmt-voicepoint</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>The e-health company Nexus Schweiz is acquiring the majority of the Zurich-based company Voicepoint. Together, the companies want to further develop AI-supported documentation solutions that are already used by 200 hospitals and 1500 medical practices.
 
 Netzwoche · Company news · Switzerland · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=02iuyh11nu
+In the archive: https://nursing-ai.org/en/article/02iuyh11nu.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Data strategy: How do clinic data become AI-ready, Prof. Thun?</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-spracherkennung-im-krankenhaus-vom-gespraech-ins-kis-56714</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-spracherkennung-im-krankenhaus-vom-gespraech-ins-kis-56714</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>Prof. Sylvia Thun discusses the prerequisites for using AI in clinics. She describes how data should be recorded in a structured way during treatment and made usable across system boundaries in order to ensure the effectiveness of AI.
 
 kma Online – Aktuelle Nachrichten · Report · Austria · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0feycua03e
+In the archive: https://nursing-ai.org/en/article/0feycua03e.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Supplying hospitals: conscience under pressure to save</title><link>https://www.gesundheitswirtschaft.at/publikation/67-jg-2026-6/versorgung-von-spitaelern-gewissen-unter-sparzwang/</link><guid isPermaLink="true">https://www.gesundheitswirtschaft.at/publikation/67-jg-2026-6/versorgung-von-spitaelern-gewissen-unter-sparzwang/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>The report addresses the changes in hospital procurement management brought about by AI and new procurement rules. Lofty ambitions meet tight budgets.
 
 gesundheitswirtschaft.at – Digital Health · Report · Austria · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0mza2ua0h0
+In the archive: https://nursing-ai.org/en/article/0mza2ua0h0.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Stephan Kostner: &quot;We need new European rules&quot;</title><link>https://www.gesundheitswirtschaft.at/publikation/67-jg-2026-6/stephan-kostner-wir-brauchen-neue-europaeische-regeln/</link><guid isPermaLink="true">https://www.gesundheitswirtschaft.at/publikation/67-jg-2026-6/stephan-kostner-wir-brauchen-neue-europaeische-regeln/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>Stephan Kostner, head of central purchasing at Tirol Kliniken, talks in an interview about the limits of European procurement law and vulnerable supply chains. He also explains what potential digitalization and AI offer for procurement in healthcare.
 
 gesundheitswirtschaft.at – Digital Health · Policy/funding · Austria · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0oguydr0xz
+In the archive: https://nursing-ai.org/en/article/0oguydr0xz.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>FPÖ-Fiedler: &quot;Today our parents and grandparents. Tomorrow perhaps ourselves!&quot; - OTS.at</title><link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX2V0LXFlTXZrczdpMGVlY0ZrTzEtbU9ncFFnZjQ0OVJFM0t6aDM2cnZ3V2J1MnNMcG9zWUNYWHFmQkx6M1gzc3lqa1NNQnhRdE5sY3kwaE9VMDZVMTBsclZR?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX2V0LXFlTXZrczdpMGVlY0ZrTzEtbU9ncFFnZjQ0OVJFM0t6aDM2cnZ3V2J1MnNMcG9zWUNYWHFmQkx6M1gzc3lqa1NNQnhRdE5sY3kwaE9VMDZVMTBsclZR?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>FPÖ politician Fiedler emphasizes the importance of AI for the care of older people. She stresses that the technology is relevant today for parents and grandparents and possibly also for future generations.
 
 Google News – APA-OTS KI Gesundheit (site) · Policy/funding · Austria · published 12 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1vsva2f0en
+In the archive: https://nursing-ai.org/en/article/1vsva2f0en.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>&quot;Mrs. Winkler leaves the house&quot;: Growing old better with AI? - SRF</title><link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkdDaWRqcnY5dU84Z09YV2V1OXNHM0FvLUhMUkNVS25OUkoydVV4X0V1R2FKS0daZ2F1RzhqQ2JKQUdxZ0NlVWN5dm52S2ZUUWRUMDhrWGhaYndDSTZmQUFfeHdsWGJWQlQ4R0QxQlFCbnJHWnFyUTREVllBalc5cnc2dnlwSGN1b0xrOFhCTEZUWGFaclJhNFpfNndocWZadFpBV2ZRWU93UQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkdDaWRqcnY5dU84Z09YV2V1OXNHM0FvLUhMUkNVS25OUkoydVV4X0V1R2FKS0daZ2F1RzhqQ2JKQUdxZ0NlVWN5dm52S2ZUUWRUMDhrWGhaYndDSTZmQUFfeHdsWGJWQlQ4R0QxQlFCbnJHWnFyUTREVllBalc5cnc2dnlwSGN1b0xrOFhCTEZUWGFaclJhNFpfNndocWZadFpBV2ZRWU93UQ?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>The report addresses the use of AI in the context of care for older people. It discusses how AI can improve the quality of life of older people when they leave the house.
 
 Google News AT – KI Pflege · Report · Austria · published 13 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0skvmaq0j1
+In the archive: https://nursing-ai.org/en/article/0skvmaq0j1.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Real-World Use, Clinical Integration, and User Priorities for a Freely Accessible Migraine App: Cross-Sectional Survey</title><link>https://humanfactors.jmir.org/2026/1/e112885</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e112885</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>The study examines the use of a mobile migraine app and its contribution to self-management and communication with physicians. It shows that the app is frequently used to document headaches and analyze migraine trends, and that in practice it is often used during doctor visits.
 
 JMIR Human Factors · Study · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=064dy890vw
+In the archive: https://nursing-ai.org/en/article/064dy890vw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI pilot: Discharge letter from keywords – UKSH tests AI assistant with Gemini</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/uksh-und-google-cloud-ki-assistent-fuer-aerzte-im-test-56727</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/uksh-und-google-cloud-ki-assistent-fuer-aerzte-im-test-56727</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>At the University Hospital Schleswig-Holstein, a pilot is running with an AI assistant based on Gemini that is meant, among other things, to condense previous findings, look up dosages and create discharge letters from keywords. It works with real patient data but is not connected to the hospital information system. How much time it saves physicians is to be shown only by the final evaluation.
 
 kma Online – Aktuelle Nachrichten · Report · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0gsbxnd1gt
+In the archive: https://nursing-ai.org/en/article/0gsbxnd1gt.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI in nursing in the Kleve district: Karl-Leisner-Pflegehilfe now documents care via voice app - RP Online</title><link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG9HRTdzUnhMamVsbFNUM3JwekZzZmNmSlBabTJRWndaZFdhWXYxbEw4TTg0QW11SEJhYjdMUGpzSFZBVTdJQURINkRtWWFYSlYwN29jVjBxSzlsRmtRRFJEWFd2X1N6clp1cE5sYmRIWHhtS1d5aVdFdnpNVnoydV9zRDZEZWV3Tm5zVnctcUJZY3MwR0piLTZNYmhNVEoxU0lhbHdYQ2doZjVUV1h0Nm1aMWxUU01NSUE?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG9HRTdzUnhMamVsbFNUM3JwekZzZmNmSlBabTJRWndaZFdhWXYxbEw4TTg0QW11SEJhYjdMUGpzSFZBVTdJQURINkRtWWFYSlYwN29jVjBxSzlsRmtRRFJEWFd2X1N6clp1cE5sYmRIWHhtS1d5aVdFdnpNVnoydV9zRDZEZWV3Tm5zVnctcUJZY3MwR0piLTZNYmhNVEoxU0lhbHdYQ2doZjVUV1h0Nm1aMWxUU01NSUE?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>According to RP Online, the Karl-Leisner-Pflegehilfe in the Kleve district now documents care services with an AI-supported voice app. No further details are available in the text provided.
 
 Google News AT – KI Pflege · Company news · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1kdip4k1oi
+In the archive: https://nursing-ai.org/en/article/1kdip4k1oi.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI in nursing: Spitex Schwyz wants to implement new concepts - www.bote.ch</title><link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXd1T0VjNGtsM04xZ19MVkdueGFPVzhSUGhlcXBZdGxjd2pCMUN5Sm4yRjBzeGg3RzlTNmhjMWpQLWQxc19TcWxqYTBrR2tSU1o1Y0VReEppRzFHVHFjQVFFWlRLNUo2WnpPU0lKQ3NubUpiSlFRaFdjR0Zxdld4aVlLYmtzNldnTTctdFNCWDR4NG5NaVlETlpiMVd4UlRQZ2o2Zm8xR2k0VWZyVlE?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMirgFBVV95cUxNLXd1T0VjNGtsM04xZ19MVkdueGFPVzhSUGhlcXBZdGxjd2pCMUN5Sm4yRjBzeGg3RzlTNmhjMWpQLWQxc19TcWxqYTBrR2tSU1o1Y0VReEppRzFHVHFjQVFFWlRLNUo2WnpPU0lKQ3NubUpiSlFRaFdjR0Zxdld4aVlLYmtzNldnTTctdFNCWDR4NG5NaVlETlpiMVd4UlRQZ2o2Zm8xR2k0VWZyVlE?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>According to Bote der Urschweiz, Spitex Schwyz wants to implement new concepts around AI in nursing. No further details are contained in the text provided.
 
 Google News AT – KI Pflege · Report · Austria · published 18 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0pxrx101k7
+In the archive: https://nursing-ai.org/en/article/0pxrx101k7.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Cliniserve: An alternative to the patient call bell - Deutsches Ärzteblatt</title><link>https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2xwVnRTWl9fWnlaVVZPbzJUNHZmOXFwR3Q1d08xVzU0Y0Ntb2pEY3pkM0NfYzdMTHkzOGdWcnRaaUFXbUZtXzdnMGJlWEQ4T3JYSkZfM3ZyVzU1ZFZaamtBN3pxQ3BKWFR0Zi1JeVVGcThBemdlYXhGZndYVkU3eWZCRHFWd3FDSEdEaU5Ba3BzZkVQQXdwS1JDeE5LNTVlTm9BbWd6dkdDanNsQTdnOU54Xy1ZMnRwMTEzQWNFbXBaUXp1NExXaVJvSlVoVENiSWFz?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2xwVnRTWl9fWnlaVVZPbzJUNHZmOXFwR3Q1d08xVzU0Y0Ntb2pEY3pkM0NfYzdMTHkzOGdWcnRaaUFXbUZtXzdnMGJlWEQ4T3JYSkZfM3ZyVzU1ZFZaamtBN3pxQ3BKWFR0Zi1JeVVGcThBemdlYXhGZndYVkU3eWZCRHFWd3FDSEdEaU5Ba3BzZkVQQXdwS1JDeE5LNTVlTm9BbWd6dkdDanNsQTdnOU54Xy1ZMnRwMTEzQWNFbXBaUXp1NExXaVJvSlVoVENiSWFz?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>The Deutsches Ärzteblatt reports on Cliniserve, a solution intended as an alternative to the conventional patient call bell. The text provided contains no details on how it works.
 
 Google News DE/CH – Anbieter (voize, Lindera, Cliniserve, Recare, Domo Health) · Company news · DACH · published 12 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=08msur51cs
+In the archive: https://nursing-ai.org/en/article/08msur51cs.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Six more hours for patients: AI relieves the emergency department - SWR</title><link>https://news.google.com/rss/articles/CBMixwFBVV95cUxNbG9MRHMwUGRHbUY5cy1NY2JWTjUwTk1IMDMzajdXa2RWWXlscWFqNlRZWkduQjVuSURRMVBPWEgtTmRYUlR5eFVPMjRRQTIxZF8tVEpfTFZMT0tKLTZiTVhfT1hEajZYUVJid1NQZXRJd3hyNTB6SDctX1dyM0Y3RFNzRXl5TFpaNHh6OUZiamRTSzliSjJ6ZGFKanV4WGNLZ29mX1NySDRWazh2SzRHcVlHQlBOaFRkZ0JqM1ZaTENlbVF1eWxZ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMixwFBVV95cUxNbG9MRHMwUGRHbUY5cy1NY2JWTjUwTk1IMDMzajdXa2RWWXlscWFqNlRZWkduQjVuSURRMVBPWEgtTmRYUlR5eFVPMjRRQTIxZF8tVEpfTFZMT0tKLTZiTVhfT1hEajZYUVJid1NQZXRJd3hyNTB6SDctX1dyM0Y3RFNzRXl5TFpaNHh6OUZiamRTSzliSjJ6ZGFKanV4WGNLZ29mX1NySDRWazh2SzRHcVlHQlBOaFRkZ0JqM1ZaTENlbVF1eWxZ?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>SWR reports on the use of AI in an emergency department. According to the title, the relief is meant to give patients six more hours of time; no further details are available.
 
 Google News AT – Künstliche Intelligenz Krankenhaus · Report · Austria · published 15 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0lodhdq020
+In the archive: https://nursing-ai.org/en/article/0lodhdq020.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Leading hybrid teams</title><link>https://link.springer.com/article/10.1007/s41906-026-3198-6</link><guid isPermaLink="true">https://link.springer.com/article/10.1007/s41906-026-3198-6</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>An article in a nursing journal addresses how managers can support staff in the use of AI. The focus is on strengthening self-efficacy and on basic psychological needs such as belonging, autonomy, sense of competence and meaning. Besides clear communication, empathy and value orientation remain decisive for human-AI collaboration to succeed.
 
 Pflegezeitschrift · Report · Austria · published 14 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1wlvtzq0gr
+In the archive: https://nursing-ai.org/en/article/1wlvtzq0gr.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Care as a family task: AI chatbot helps with the first steps - idw - Informationsdienst Wissenschaft</title><link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmsxa2RfTnpDRW9SNUJ2U1p6ekdFeXBfazVzeDR1QV9DSE5LejFoY3JNdXZLRExYNFV6SlY2Rlp3NjZ1bFZ2ZF92ZEx1Y1RmcHU1OFFjSVNVQ2lCTkNhTWpZeTY3enVHeXJTUlhlWDdpNXdrTEhkMlBSM1FOSHR1TnVzWnRBaTMzdnZocWVGczhMX054aG9lTEx4MXdrd05sX1ZzYXhuVlN6YWt0cjRnT0xnMA?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiswFBVV95cUxPQmsxa2RfTnpDRW9SNUJ2U1p6ekdFeXBfazVzeDR1QV9DSE5LejFoY3JNdXZLRExYNFV6SlY2Rlp3NjZ1bFZ2ZF92ZEx1Y1RmcHU1OFFjSVNVQ2lCTkNhTWpZeTY3enVHeXJTUlhlWDdpNXdrTEhkMlBSM1FOSHR1TnVzWnRBaTMzdnZocWVGczhMX054aG9lTEx4MXdrd05sX1ZzYXhuVlN6YWt0cjRnT0xnMA?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>A report from the Informationsdienst Wissenschaft (idw) describes an AI chatbot intended to support families with the first steps when care becomes a family task. The available text contains no further details.
 
 Google News AT – KI Pflege · Report · Austria · published 15 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=12zk2ig10i
+In the archive: https://nursing-ai.org/en/article/12zk2ig10i.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Kaiser nurses announce two-day strike over AI - Pasquale Pillitteri</title><link>https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUFzSDNaZmNCQk9odG5HM2pQS0JXQUNQbThfRllELWpDbzN6SmNYNjlZS2lVUGxhZE51VVZIZS04TXk1WWVvZ1lZdXpVMThxWXdGaVdZYmdNcXVYODUxYjNBVWh6ZmFDaXFjaVd0bDdOckNOWTRtcmFLLUNYdHRYbHg2TDk0SXN5LUlVMUk4cklvVVQxc3U0Vw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMimAFBVV95cUxPZUFzSDNaZmNCQk9odG5HM2pQS0JXQUNQbThfRllELWpDbzN6SmNYNjlZS2lVUGxhZE51VVZIZS04TXk1WWVvZ1lZdXpVMThxWXdGaVdZYmdNcXVYODUxYjNBVWh6ZmFDaXFjaVd0bDdOckNOWTRtcmFLLUNYdHRYbHg2TDk0SXN5LUlVMUk4cklvVVQxc3U0Vw?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>According to the report, nurses at Kaiser have announced a two-day strike over AI. No further details can be found in the available text.
 
 Google News AT – KI Pflege · Policy/funding · Austria · published 13 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0tayfzw114
+In the archive: https://nursing-ai.org/en/article/0tayfzw114.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI as a learning partner</title><link>http://dx.doi.org/10.1055/a-2980-2344</link><guid isPermaLink="true">http://dx.doi.org/10.1055/a-2980-2344</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>From exam preparation to continuing education, AI is increasingly arriving in nursing education. Schools and institutions must weigh opportunities and risks. The article stresses the need for clear rules, new examination concepts and digital competencies, because AI cannot replace professional judgment.
 
 CNE Pflegemanagement · Report · Austria · published 14 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0gjz1l20wt
+In the archive: https://nursing-ai.org/en/article/0gjz1l20wt.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI in German hospitals: high expectations, little routine</title><link>https://management-krankenhaus.de/de/news/ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine</link><guid isPermaLink="true">https://management-krankenhaus.de/de/news/ki-in-deutschen-krankenhaeusern-hohe-erwartungen-wenig-routine</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>Hospitals in Germany have high expectations of artificial intelligence. According to the report, however, in many hospitals it has so far remained at the pilot project stage, and routine use is still lacking.
 
 Management &amp; Krankenhaus – News · Report · DACH · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=16dp61h0n8
+In the archive: https://nursing-ai.org/en/article/16dp61h0n8.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Deep Dive Digital: Who gets the half past ten appointment?</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-agenten-in-der-klinik-erst-workflows-klaeren-56659</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-agenten-in-der-klinik-erst-workflows-klaeren-56659</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>When an appointment slot becomes free, the question is whom the software contacts first. In her column, Miriam Mirza argues that hospitals should set this prioritization themselves rather than leave it to an AI agent.
 
 kma Online – Aktuelle Nachrichten · Opinion · Austria · published 9 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1eglnpo1mv
+In the archive: https://nursing-ai.org/en/article/1eglnpo1mv.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI to relieve nurses - Kommune21</title><link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNldXVG90SWJzQWVYc3ByalFLQnkwU0tGbk1pdkJsaWR4ZXFkYm1vNUl3NHNkQ0wwRlptbWVvZkdTdUtDOVp0SkJxeUx5SG84R1dfRTRlQWlrbnR6dV9LZE9qMzdIeG9BY2Fhendpc0NpQkRSZXJ0RVEwTQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNldXVG90SWJzQWVYc3ByalFLQnkwU0tGbk1pdkJsaWR4ZXFkYm1vNUl3NHNkQ0wwRlptbWVvZkdTdUtDOVp0SkJxeUx5SG84R1dfRTRlQWlrbnR6dV9LZE9qMzdIeG9BY2Fhendpc0NpQkRSZXJ0RVEwTQ?oc=5</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>Kommune21 reports that artificial intelligence is meant to relieve nurses. No further details are available in the source text.
 
 Google News AT – KI Pflege · Policy/funding · Austria · published 9 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=18gsq3b09t
+In the archive: https://nursing-ai.org/en/article/18gsq3b09t.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI glasses in nursing: Meta and UnternehmerTUM launch Care Tech Co-Lab - BibliomedPflege</title><link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzNtUUdvRkVBT2M3eTlZSFk3Mkxvb1p0NHBGcDhycEJXdXg1SnZsOUVHc05CUWJWd1Z5Q0ZjMDFVRFc2MHhHTmxtRzVETHJXRVdXRnhHSHVDZUo5Y2ZOQ3NaS2VtLTk5VFlSLU5HYXo2dDBqbnlXWHBVVzB3U05VM241dHREYm84M0laZXdFRS05MWs?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMikwFBVV95cUxPSzNtUUdvRkVBT2M3eTlZSFk3Mkxvb1p0NHBGcDhycEJXdXg1SnZsOUVHc05CUWJWd1Z5Q0ZjMDFVRFc2MHhHTmxtRzVETHJXRVdXRnhHSHVDZUo5Y2ZOQ3NaS2VtLTk5VFlSLU5HYXo2dDBqbnlXWHBVVzB3U05VM241dHREYm84M0laZXdFRS05MWs?oc=5</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>According to BibliomedPflege, Meta and UnternehmerTUM are launching a Care Tech Co-Lab focused on AI glasses in nursing. No further details are given in the report.
 
 Google News AT – KI Pflege · Company news · DACH · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0lr4ijz1on
+In the archive: https://nursing-ai.org/en/article/0lr4ijz1on.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>BezirksRundSchau Christkind: AI-assisted fall detection is meant to give Christine more security - MeinBezirk.at</title><link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklLV3FNenZXUm5iSHpkdU1uRjB3TVdQbk9ZNDc0RmZiR1lPbnlBWmwtMTFUTU1ETFdJYmhiUjBOSC14VnF0Tm9CWGRRb2ppYk9pT3JhYjhKNGhpMG56dTZLcGJadUwwUlE3TnRwYWtKakdGQ1pNZ3ZhWmNNdzI1UU10V09wY1JEei1lOV9wMl9PQ04xNUdUQWwxa1UwZ3Y1aWY4NC1ZaGxTLUYxeXN3LUNDSXo5SHVDVzZj?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklLV3FNenZXUm5iSHpkdU1uRjB3TVdQbk9ZNDc0RmZiR1lPbnlBWmwtMTFUTU1ETFdJYmhiUjBOSC14VnF0Tm9CWGRRb2ppYk9pT3JhYjhKNGhpMG56dTZLcGJadUwwUlE3TnRwYWtKakdGQ1pNZ3ZhWmNNdzI1UU10V09wY1JEei1lOV9wMl9PQ04xNUdUQWwxa1UwZ3Y1aWY4NC1ZaGxTLUYxeXN3LUNDSXo5SHVDVzZj?oc=5</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>As part of the campaign BezirksRundSchau Christkind, MeinBezirk.at reports on an AI-assisted fall detection system that is meant to give a woman named Christine more security.
 
 Google News AT – Assistive Technik / Robotik Pflege · Report · Austria · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=111u2mo0mc
+In the archive: https://nursing-ai.org/en/article/111u2mo0mc.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Cabinet decides: AI to detect fraud in health and long-term care insurance funds - www.haeusliche-pflege.net</title><link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFRVMGVCcXhlYl9XM2JoRFRpd1ZOTkhrSTd2akRtSTdMd1ljSHdOX2ZWZlducS1BT2UtVk95aTVBYms4S0VWMjRjZmVjLUlCOHQteU5VenpfVER3cjhrT3dWRENPOHBHeThwanhubGhpTzIyc2I0UWFRWnhmM1VpekJyaWpUME55VnlqTkVvaHpwRjBLRnVWWFlWZExWSFA1UHpod2xwdkVERGk4?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMirAFBVV95cUxPeFRVMGVCcXhlYl9XM2JoRFRpd1ZOTkhrSTd2akRtSTdMd1ljSHdOX2ZWZlducS1BT2UtVk95aTVBYms4S0VWMjRjZmVjLUlCOHQteU5VenpfVER3cjhrT3dWRENPOHBHeThwanhubGhpTzIyc2I0UWFRWnhmM1VpekJyaWpUME55VnlqTkVvaHpwRjBLRnVWWFlWZExWSFA1UHpod2xwdkVERGk4?oc=5</guid><pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><description>According to the report, a cabinet decision provides that AI should in future help to detect fraud at health and long-term care insurance funds. How this is to be implemented is not stated in the available text.
 
 Google News AT – KI Pflege · Policy/funding · Austria · published 3 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0sxovdm1y5
+In the archive: https://nursing-ai.org/en/article/0sxovdm1y5.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Cabinet decides: AI to uncover fraud in health and long-term care insurance funds</title><link>https://www.altenheim.net/kabinett-beschliesst-ki-soll-betrug-in-kranken-und-pflegekassen-aufdecken/</link><guid isPermaLink="true">https://www.altenheim.net/kabinett-beschliesst-ki-soll-betrug-in-kranken-und-pflegekassen-aufdecken/</guid><pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Ethics, law &amp; trust</category><description>On 2.12.2026, the German Federal Cabinet approved the draft of the Act on the Modernization of Medical Aids Provision and the Reduction of Bureaucracy (HiB). Among other things, it provides for AI-supported analyses that are meant to help health and long-term care insurance funds detect billing fraud more quickly. The GKV-Spitzenverband (National Association of Statutory Health Insurance Funds) welcomes this but criticizes that data exchange with the tax authorities was removed.
 
 Altenheim (Vincentz) · Policy/funding · Austria · published 3 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0z6cahc1ym
+In the archive: https://nursing-ai.org/en/article/0z6cahc1ym.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Inference of Visual Acuity and Postoperative Outcomes From Routine Biometry Images Using Pretrained Embedding Architectures and Machine Learning Techniques: Feasibility Study</title><link>https://ai.jmir.org/2026/1/e93240</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e93240</guid><pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>At the University Eye Hospital Freiburg, a retrospective study examined whether deep learning can estimate visual acuity and the success of cataract surgery from routine biometry images (IOLMaster 700). Current visual acuity was estimated with an AUC of about 0.80 to 0.81. Predicting the visual gain after surgery was clearly less successful, especially for moderate improvements.
 
 JMIR AI · Study · Austria · published 2 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0slo9ej0zn
+In the archive: https://nursing-ai.org/en/article/0slo9ej0zn.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Less ringing, more care: How AI telephony makes life easier for home care services - Jack News</title><link>https://news.google.com/rss/articles/CBMipwFBVV95cUxQRllzTXZFUVlxX2lYeFJJckhPREhuOUM3UUkzOTBXWlpQUkdjeXNENkNjS2tBdmxlWklTNkFPN1NMM0ZkSGRnZlRNZHNkOUVvNTlVbDY5dG1XcDFjVWN6SXg2V1FaUENncnktekxma2NuRm9BNndxbUJoOTZzRG50TWpHakp5WWt1aTFMOWRlUGI4eVo0NGtPcG5pdjVoeEZ0SkJlYm96Zw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMipwFBVV95cUxQRllzTXZFUVlxX2lYeFJJckhPREhuOUM3UUkzOTBXWlpQUkdjeXNENkNjS2tBdmxlWklTNkFPN1NMM0ZkSGRnZlRNZHNkOUVvNTlVbDY5dG1XcDFjVWN6SXg2V1FaUENncnktekxma2NuRm9BNndxbUJoOTZzRG50TWpHakp5WWt1aTFMOWRlUGI4eVo0NGtPcG5pdjVoeEZ0SkJlYm96Zw?oc=5</guid><pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>The report looks at how AI-supported telephony can relieve home care services in their daily work. The available text provides no further details.
 
 Google News AT – KI Pflege · Report · Austria · published 2 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0uwhegk109
+In the archive: https://nursing-ai.org/en/article/0uwhegk109.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI4HomeCare – AI in home care: Invitation to the online evaluation of the course</title><link>https://www.digitalhealthandcare.at/aktuelles/news/ai4homecare-ki-in-der-haeuslichen-pflege-einladung-zur-online-evaluation-des-kurses/</link><guid isPermaLink="true">https://www.digitalhealthandcare.at/aktuelles/news/ai4homecare-ki-in-der-haeuslichen-pflege-einladung-zur-online-evaluation-des-kurses/</guid><pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>In the EU project AI4HomeCare, in which Martin Morandell (Smart in Life) participates together with AAATE, an online course on the use of AI and digital technologies in home care has been developed. Interested people are invited to take part in the online evaluation of the course.
 
 Digital Health and Care Austria (ehem. AAL Austria) · Report · Austria · published 2 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=07zw1qs1yf
+In the archive: https://nursing-ai.org/en/article/07zw1qs1yf.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ WAYDEAR AG launches Vitalakte: AI-supported nursing documentation for outpatient and inpatient facilities - MarketScreener Germany</title><link>https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTHZrYnJNVFl2LXRIdXg5aWtDM0JVU0wya1JFRDNTcVdHWDN3eFZNaUZEc1NMS1hXckhEeG1lQWJ4dmhjZmNoRnU2SU5TX0FEVFhYM3lCaVhKT3Zjc3NPdHZ2OUsxdlMyVTBtYUEzazFFZEVHcmJTdHJCOWE4Nl90VTZkV05yTmd6S1ZiYV8zZWczZGxkc1RKM1RMMDdnbm1pSm1YVlpTbi1MeFZKemVYRFpKczZwUUEyRGR1Tk5SVjR0SUs1bXl4eW1EZXhGeS1yVk1lc0o1Zmd2YUNGalJicGRSc2phdm5SMkNQZHZNYmJ5WmpBOVg1dmJmcw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTHZrYnJNVFl2LXRIdXg5aWtDM0JVU0wya1JFRDNTcVdHWDN3eFZNaUZEc1NMS1hXckhEeG1lQWJ4dmhjZmNoRnU2SU5TX0FEVFhYM3lCaVhKT3Zjc3NPdHZ2OUsxdlMyVTBtYUEzazFFZEVHcmJTdHJCOWE4Nl90VTZkV05yTmd6S1ZiYV8zZWczZGxkc1RKM1RMMDdnbm1pSm1YVlpTbi1MeFZKemVYRFpKczZwUUEyRGR1Tk5SVjR0SUs1bXl4eW1EZXhGeS1yVk1lc0o1Zmd2YUNGalJicGRSc2phdm5SMkNQZHZNYmJ5WmpBOVg1dmJmcw?oc=5</guid><pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>According to MarketScreener, WAYDEAR AG is launching Vitalakte, an AI-supported nursing documentation system. It is aimed at outpatient and inpatient facilities; the report gives no further details.
 
 Google News DACH – Pflegedokumentation KI / Sprachdokumentation · Company news · Germany · published 11 Nov 2026 · from the archive
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1hzct75193
+In the archive: https://nursing-ai.org/en/article/1hzct75193.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Lung cancer screening called for in Austria</title><link>https://www.derstandard.at/story/3000000351079/lungenkrebsscreening-fuer-oesterreich-gefordert?ref=rss</link><guid isPermaLink="true">https://www.derstandard.at/story/3000000351079/lungenkrebsscreening-fuer-oesterreich-gefordert?ref=rss</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Robotics &amp; assistive technology</category><description>The pulmonologist Arschang Valipour calls for a lung cancer screening programme in Austria: heavy smokers should be examined regularly from the age of 55. According to the report, Austria's first bronchoscopy robot supports diagnosis at the Klinik Floridsdorf in Vienna.
 
 derStandard.at – Gesundheit · Report · Austria · published 25 Nov 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0op9ayj08p
+In the archive: https://nursing-ai.org/en/article/0op9ayj08p.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>BUSINESSART 4/2026: Managing AI - OTS.at</title><link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFhockFpclFlakxZUFpsVXpaZ3lsRWV5bEM4ZHV4MVBWOF94YmJ0a0NqaE9VaVg4TzA4MnhnWUdxeVZNUzJNX1RwRFg2YkJrZlJGS2ZlekhWOEhpMFptSkhaY08wYTZmR1h6Ujk5Q3RoaHlTeFNCV0FEaEFqWktxZ0gxRy1nRHE3QkxfaXBB?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMijgFBVV95cUxPcFhockFpclFlakxZUFpsVXpaZ3lsRWV5bEM4ZHV4MVBWOF94YmJ0a0NqaE9VaVg4TzA4MnhnWUdxeVZNUzJNX1RwRFg2YkJrZlJGS2ZlekhWOEhpMFptSkhaY08wYTZmR1h6Ujk5Q3RoaHlTeFNCV0FEaEFqWktxZ0gxRy1nRHE3QkxfaXBB?oc=5</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Other topics</category><description>According to its title, issue 4/2026 of BUSINESSART deals with the topic &quot;Managing AI&quot;. No further content can be gathered from the announcement.
 
 Google News – APA-OTS KI Gesundheit (site) · Policy/funding · Austria · published 25 Nov 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0cqo7gn0x3
+In the archive: https://nursing-ai.org/en/article/0cqo7gn0x3.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI robots in nursing: TU Dresden proposes six-level safety model - ad-hoc-news.de</title><link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTG9zdjcwdjJjRnB5bUVzcUhXX1RiYUczMW5VbGgycUhpcjhleGphS1hWZDFOQmpyUUI4ZXlMTmtJYTltWkJpbkFxVURIeHZvY0VNamN1Qm9UdXNja1V5dTg2YnJWYU12NFVlSlhTMlRKRVlkQ2xLM1F6UG1uUlFtbjRUQjgyc1dNX1RBRUFYSTB1SVVXTUpMcjUtRFE1Mi1aVno4Tm96dnF4cFJ1aWZISWpwVEZuRXI1Wk8tMjVueldoRndWM2FkNQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTG9zdjcwdjJjRnB5bUVzcUhXX1RiYUczMW5VbGgycUhpcjhleGphS1hWZDFOQmpyUUI4ZXlMTmtJYTltWkJpbkFxVURIeHZvY0VNamN1Qm9UdXNja1V5dTg2YnJWYU12NFVlSlhTMlRKRVlkQ2xLM1F6UG1uUlFtbjRUQjgyc1dNX1RBRUFYSTB1SVVXTUpMcjUtRFE1Mi1aVno4Tm96dnF4cFJ1aWZISWpwVEZuRXI1Wk8tMjVueldoRndWM2FkNQ?oc=5</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Robotics &amp; assistive technology</category><description>According to the report, TU Dresden proposes a six-level safety model for AI-supported robots in nursing. Further details on the content are not given in the announcement.
 
 Google News AT – KI Pflege · Company news · Germany · published 26 Nov 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0rgvwe21lc
+In the archive: https://nursing-ai.org/en/article/0rgvwe21lc.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

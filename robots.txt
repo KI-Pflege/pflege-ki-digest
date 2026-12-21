@@ -1,0 +1,5 @@
+# Pflege-KI-Digest: alle Seiten dürfen erfasst werden
+User-agent: *
+Allow: /
+
+Sitemap: https://nursing-ai.org/sitemap.xml

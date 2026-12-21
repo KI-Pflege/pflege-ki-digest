@@ -1,158 +1,158 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../feed.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest · Studien und Preprints</title><link>https://ki-pflege.github.io/pflege-ki-digest/</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/studien.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest · Studien und Preprints</title><link>https://nursing-ai.org/</link>
+<atom:link href="https://nursing-ai.org/feeds/studien.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Studien und Preprints. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
 <language>de-AT</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
 <item><title>The network and effects of long-term care insurance policy innovation diffusion in health industry of China.</title><link>https://pubmed.ncbi.nlm.nih.gov/43200005/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43200005/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Diffusion von Langzeitarztkassenleistungs-Politiken in China. Sie verwendet Algorithmen zur Analyse der Effektivität dieser Politiken und identifiziert Faktoren, die für den Erfolg von Pilotprojekten verantwortlich sind.
 
 BMC Health Services Research · Studie · veröffentlicht 09.11.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=193z2tx1km
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/193z2tx1km.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Nursing care technologies to promote surgical patient safety: a scoping review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43197931/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43197931/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Die Studie untersucht Technologien zur Förderung der Patientensicherheit in der Pflege während chirurgischer Eingriffe. Mehr als die Hälfte der untersuchten Publikationen befasst sich mit Technologien im Bereich der Pflege.
 
 Revista da Escola de Enfermagem da USP · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0qv3o301yo
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0qv3o301yo.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Explainable machine learning for identifying dyspnea-related clinical profiles in patients with lung cancer: a retrospective study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43194936/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43194936/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Die Studie untersucht die Identifizierung von Patient:innen mit Atemnot im Zusammenhang mit Lungenkrebs durch maschinelles Lernen. Das künstliche neuronale Netzwerk zeigte die höchste Vorhersagegenauigkeit, erfordert jedoch weitere externe und prospektive Validierung.
 
 Frontiers in Physiology · Studie · veröffentlicht 01.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1kf8bja1gz
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1kf8bja1gz.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Advancing Nursing Informatics Through Collaboration, Education, and Leadership: The Role of the New England Nursing Informatics Consortium (NENIC).</title><link>https://pubmed.ncbi.nlm.nih.gov/43191652/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43191652/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Rolle des New England Nursing Informatics Consortium (NENIC) im Bereich der Pflegeinformatik. Ziel ist die Förderung der Zusammenarbeit, Bildung und Führung in diesem Bereich.
 
 CIN Computers Informatics Nursing · Studie · veröffentlicht 15.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0bviq8c1rq
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0bviq8c1rq.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>AI and the Metaverse as Potential Infrastructure for Global Health Workforce Training: an Oral Cancer Perspective.</title><link>https://pubmed.ncbi.nlm.nih.gov/43187955/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43187955/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Forscherinnen und Forscher untersuchen, wie KI und das Metaversum als Schulungsinfrastruktur für Gesundheitskräfte eingesetzt werden könnten. Sie präsentieren ein Konzept, das die Schulung von Pflegepersonen und Ärzt:innen für die Vorbeugung und Früherkennung von Mundkrebs unterstützt.
 
 Journal of Cancer Education · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0hu7a8z0eh
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0hu7a8z0eh.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Large Language Models in Qualitative Research: A Systematic Review</title><link>https://pubmed.ncbi.nlm.nih.gov/43185231/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43185231/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Die Studie untersucht die Nutzung von großen Sprachmodellen in der qualitativen Forschung. Sie zeigt, dass diese Modelle vor allem in iterativen Prozessen mit menschlicher Beteiligung eingesetzt werden und in der Hälfte der Fälle Effizienzvorteile aufweisen.
 
 JAMA Network Open · Studie · veröffentlicht 01.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0lqd19w11j
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0lqd19w11j.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Real-World Use, Clinical Integration, and User Priorities for a Freely Accessible Migraine App: Cross-Sectional Survey</title><link>https://humanfactors.jmir.org/2026/1/e112885</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e112885</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><description>Die Studie untersucht die Nutzung eines mobilen Migräne-Apps und dessen Beitrag zur Selbstverwaltung und der Kommunikation mit Ärzt:innen. Sie zeigt, dass die App häufig für die Dokumentation von Kopfschmerzen und die Analyse von Migräne-Trends genutzt wird und dass sie in der Praxis oft bei Arztbesuchen verwendet wird.
 
 JMIR Human Factors · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=064dy890vw
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/064dy890vw.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Beyond the promise: Unintended consequences of patient-facing conversational artificial intelligence in supportive cancer care and implications for oncology nursing</title><link>https://europepmc.org/article/PMC/PMC13863954</link><guid isPermaLink="true">https://europepmc.org/article/PMC/PMC13863954</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Forschende untersucht die Auswirkungen von patientengesprächsführenden KI-Systemen in der unterstützenden Onkologiepflege. Der Artikel beleuchtet unerwartete Folgen dieser Technologie für die Arbeit von Pflegepersonen.
 
 Asia-Pacific Journal of Oncology Nursing · Studie · veröffentlicht 10.11.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0dhb5e60w8
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0dhb5e60w8.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Forecasting Provincial Healthcare Infrastructure and Budget Allocation in Türkiye Using Machine Learning and TOPSIS</title><link>https://doi.org/10.35377/saucis...1971907</link><guid isPermaLink="true">https://doi.org/10.35377/saucis...1971907</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Forschende untersucht die Prognose von Gesundheitsinfrastrukturen und Budgetallokationen in türkischen Provinzen für den Zeitraum 2025–2030. Das Modell verwendet maschinelles Lernen und TOPSIS zur Erstellung von Ranglisten der Bedarfsbedürftigkeit der Provinzen.
 
 Sakarya University Journal of Computer and Information Sciences · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1400uvy0ih
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1400uvy0ih.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Psychological Contract Breach and Organizational Silence Among Nurses: Job Burnout as a Mediator and AI Literacy as a Moderator</title><link>https://doi.org/10.33844/ijol.2026.60576</link><guid isPermaLink="true">https://doi.org/10.33844/ijol.2026.60576</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Studie untersucht die Beziehung zwischen psychologischem Vertragsbruch und organisatorischem Schweigen bei Pflegepersonen und die Rolle von Jobburnout und KI-Literazität. Sie zeigt, dass Jobburnout einen kleinen aber signifikanten indirekten Einfluss auf organisatorisches Schweigen hat, während KI-Literazität keinen moderierenden Effekt auf den Vertragsbruch-und-Burnout-Bezug aufweist.
 
 International Journal of Organizational Leadership · Studie · veröffentlicht 15.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1jafhrb0sl
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1jafhrb0sl.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Human-AI-human interaction: the mediating role of generative AI in self-directed language learning</title><link>https://doi.org/10.21622/ilcc.2026.06.2.2049</link><guid isPermaLink="true">https://doi.org/10.21622/ilcc.2026.06.2.2049</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Rolle von Generativen KI-Modellen in der beruflichen Sprachbildung für Pflegepersonen. Sie zeigt, dass diese Tools die Motivation und die Selbststeuerung von Pflegepersonen fördern können, jedoch auch digitale Kompetenzen und institutionelle Einschränkungen als Hindernisse aufweisen.
 
 Insights into Language Culture and Communication · Studie · veröffentlicht 12.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=18cxg300qh
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/18cxg300qh.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Risk prediction models for nurses’ compassion fatigue: a systematic review and meta-analysis</title><link>https://doi.org/10.1186/s12912-026-05734-1</link><guid isPermaLink="true">https://doi.org/10.1186/s12912-026-05734-1</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Die Studie untersucht die Effektivität von Modellen zur Vorhersage von Compassion Fatigue bei Pflegepersonen. Sie analysiert die Eigenschaften und Grenzen bestehender Modelle, um eine wissenschaftliche Grundlage für die Auswahl und Entwicklung geeigneter Bewertungsinstrumente für die Praxis zu schaffen.
 
 BMC Nursing · Studie · veröffentlicht 15.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1p6gkbm0yq
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1p6gkbm0yq.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Occult Hemorrhage After Interventional Radiology Procedures: Recognition and Implications for Radiologic Nursing</title><link>https://doi.org/10.1016/j.jradnu.2026.101483</link><guid isPermaLink="true">https://doi.org/10.1016/j.jradnu.2026.101483</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Studie untersucht die Erkennung und Bedeutung verborgenen Blutverlustes nach interventionalen Radiologieverfahren für die Pflege. Sie betont die Bedeutung von serieller Bewertung und frühzeitiger Erkennung für die Pflegesurveillance und schlägt vor, künstliche Intelligenz für die frühere Erkennung von Komplikationen zu evaluieren.
 
 Journal of Radiology Nursing · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=11h1yx414m
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/11h1yx414m.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>An ExploratoryCross-Sectional Study of Perceived Artificial Intelligence Readiness and Self-Reported Clinical Decision-Making Among Hospital Nurses</title><link>https://doi.org/10.3390/nursrep16120462</link><guid isPermaLink="true">https://doi.org/10.3390/nursrep16120462</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>In einer Querschnittsbefragung von 134 Pflegepersonen an den Mansoura University Hospitals in Ägypten hingen selbst eingeschätzte KI-Bereitschaft und klinische Entscheidungsfähigkeit eng zusammen (r = 0,827). Die Autor:innen werten das als gleichgerichtete positive Selbstwahrnehmung, zumal sich die Fragebögen inhaltlich überschneiden und ihre Validität unsicher ist. Über klinische Kompetenz, sicheren KI-Einsatz oder Auswirkungen auf die Versorgung sagen die Ergebnisse ausdrücklich nichts aus.
 
 Nursing Reports · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0peweix14n
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0peweix14n.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43205001/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43205001/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein narratives Review fasst zusammen, wie zerebrale Mikroangiopathie mit Gangunsicherheit und Sturzrisiko bei älteren Menschen und neurologischen Patient:innen zusammenhängt. Eine höhere Krankheitslast geht mit langsamerem Gang, schlechterer Balance und erhöhtem Sturzrisiko einher, direkte Belege für hospitalisierte Patient:innen sind aber begrenzt. Für die Zukunft sehen die Autor:innen unter anderem tragbare Sensoren und KI-gestützte Risikovorhersage als Ansatzpunkte.
 
 Gait &amp; posture · Studie · veröffentlicht 16.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0x4a4em0gb
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0x4a4em0gb.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Artificial Intelligence-Based Assessment of Pain and Physiological Stress in Neonates: A Preterm-Focused Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43198100/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43198100/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 24 Studien gibt einen Überblick über KI-gestützte Verfahren zur Erfassung von Schmerz und physiologischem Stress bei Frühgeborenen. Genutzt wurden vor allem Mimik, Videos, Schreigeräusche, EEG und physiologische Signale; Stress wurde deutlich seltener untersucht als Schmerz. Die Modelle zeigten vielversprechende Ergebnisse, müssen aber noch klinisch validiert werden und sollen die pflegerische Einschätzung ergänzen, nicht ersetzen.
 
 Advances in Neonatal Care · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=16byr5d0sp
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/16byr5d0sp.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Explainable artificial intelligence in cancer care: A scoping review of interpretation, trust calibration, and implications for oncology nursing.</title><link>https://pubmed.ncbi.nlm.nih.gov/43195523/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43195523/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 18 Berichten untersucht erklärbare KI in der Onkologie und was sie für die Pflege bedeutet. Vertrauen, Sicherheit und diagnostische Leistung veränderten sich nicht unbedingt gemeinsam, und nur drei Modelle betrafen pflegerelevante Aufgaben wie Symptomtriage, ohne eigene Pflegeoutcomes zu erheben. Künftige Forschung soll prüfen, wie Erklärungen überprüft, angewendet und neu bewertet werden, ohne die professionelle Verantwortung aufzugeben.
 
 Asia-Pacific Journal of Oncology Nursing · Studie · veröffentlicht 06.11.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1i089wb1si
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1i089wb1si.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Low-burden identification of severe early deterioration among mid-acuity emergency department attendances initially triaged as category 3 using a retrieval-augmented large language model: a retrospective outcome-defined case-control study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43193914/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43193914/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>In einer Notaufnahme in Hongkong wurde retrospektiv geprüft, ob ein Sprachmodell mit Zugriff auf lokale Leitlinien und frühere Fälle (MECR-RAG) bei Kategorie-3-Triagefällen eine frühe schwere Verschlechterung besser erkennt als dasselbe Modell ohne diese Ergänzung. Bei 590 Fällen lag die Sensitivität bei 10 % Alarmlast bei 68,1 % gegenüber 27,8 %. Dem NEWS2 war das Modell nicht überlegen; klinischer Nutzen und Einsatzreife sind nicht belegt.
 
 BMC Emergency Medicine · Studie · veröffentlicht 24.09.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1j4xi2n0k3
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1j4xi2n0k3.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Nursing students' and faculty experiences with artificial intelligence in education: a qualitative study using the technology acceptance model.</title><link>https://pubmed.ncbi.nlm.nih.gov/43188202/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43188202/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Für eine qualitative Studie wurden 16 Pflegestudierende und 12 Lehrende an zwei Universitäten zu ihren Erfahrungen mit KI in der Ausbildung interviewt. Beide Gruppen empfanden KI als zugänglich und nützlich, Studierende teils auch als Unterstützung bei Stress. Bedenken betrafen weniger kritisches Denken, Fehlinformationen, Plagiate und ungleichen Zugang, weshalb die Autor:innen strukturierte Schulungen zur KI-Kompetenz und ethische Rahmen empfehlen.
 
 BMC Nursing · Studie · veröffentlicht 05.09.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1soibt5098
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1soibt5098.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ When GenAI becomes the default: a grounded theory study of GenAI-first problem solving among master's nursing students.</title><link>https://pubmed.ncbi.nlm.nih.gov/43188146/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43188146/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Anhand von Interviews mit 23 Masterstudierenden der Pflege aus mehreren chinesischen Provinzen beschreibt eine Grounded-Theory-Studie, wie generative KI zum ersten Anlaufpunkt beim Problemlösen wird. Treiber sind etwa Zeitdruck, fehlende Unterstützung und unklare Regeln; funktionaler und emotionaler Nutzen festigen das Muster, auch wenn Risiken bewusst sind. Hochschulen sollten früher ansetzen und KI-Kompetenz mit kritischer Überprüfung verbinden.
 
 BMC Medical Education · Studie · veröffentlicht 23.09.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=099we660bx
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/099we660bx.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ What are the knowledge, use, and perceived benefits and limitations of artificial intelligence chatbots among Italian nursing students? A cross-sectional multicentre study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43188143/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43188143/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>An drei italienischen Universitäten nahmen 812 Pflegestudierende an einer Online-Befragung zu KI-Chatbots teil. 86,2 % kannten solche Chatbots und hielten sie im Mittel für eher nützlich, 54,8 % fanden es für ein klares Urteil über ihren Einsatz in der Ausbildung noch zu früh. Die Autor:innen empfehlen, digitale Kompetenz und ethische Orientierung in die Pflegeausbildung aufzunehmen.
 
 BMC Medical Education · Studie · veröffentlicht 24.09.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=18rzjuz032
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/18rzjuz032.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Performance comparison of large language models, doctors and nurses in ENT outpatient procedure coding: an observational study</title><link>https://pubmed.ncbi.nlm.nih.gov/43182177/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43182177/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>In einer prospektiven Beobachtungsstudie kodierten zwei Pflegepersonen und die drei Sprachmodelle ChatGPT, Perplexity AI und Gemini die Prozeduren in 40 fiktiven Arztbriefen aus einer HNO-Ambulanz. Gemini erreichte den höchsten F1-Wert (0,928) und 85,0 % exakte Übereinstimmung, gefolgt von ChatGPT (0,895; 82,5 %), die Pflegepersonen schnitten schlechter ab. Die Autor:innen sehen Potenzial, den administrativen Aufwand zu verringern.
 
 The Journal of Laryngology &amp; Otology · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1414nyg00b
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1414nyg00b.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ The SMART-OR framework for implementing artificial intelligence visual decision support technologies in the operating room</title><link>https://pubmed.ncbi.nlm.nih.gov/43173300/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43173300/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>An einer nordamerikanischen Universitätsklinik befragten Forschende OP-Personal, darunter Chirurg:innen und Pflegepersonen, in 22 Interviews sowie Patient:innen in zwei Fokusgruppen zu KI-gestützter visueller Entscheidungsunterstützung im OP. Daraus entstand das SMART-OR-Rahmenmodell mit fünf Themen: intuitives Design, ausreichende Schulung, Anpassungsfähigkeit, laufende Unterstützung und Akzeptanz. Als Barrieren wurden unter anderem Automatisierungsbias, gestörte Arbeitsabläufe und rechtliche Unklarheiten genannt.
 
 Surgical Endoscopy · Studie · veröffentlicht 11.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=15zzozk0f1
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/15zzozk0f1.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ The Nurse of the Future: Technology, Artificial Intelligence, and Digital Ethics</title><link>https://openalex.org/works/W7252534443</link><guid isPermaLink="true">https://openalex.org/works/W7252534443</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einer theoretisch-reflexiven Arbeit mit narrativer Literaturübersicht und Dokumentenanalyse, gestützt unter anderem auf die brasilianische COFEN-Resolution Nr. 696/2022, werden künstliche Intelligenz, soziale Medien und Telepflege aus Sicht der digitalen Ethik betrachtet. KI kann demnach Dokumentation, Datenauswertung und Entscheidungen unterstützen, ersetzt aber weder klinisches Urteilsvermögen noch pflegerische Einschätzung und Verantwortung. Digitale Ethik gilt den Autor:innen als unverzichtbare Kernkompetenz der Pflege.
 
 CIPEEX · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=051fzcy1fi
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/051fzcy1fi.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Artificial Intelligence And Machine Learning For Automated Infection Detection In Chronic Wounds: A Scoping Review</title><link>https://openalex.org/works/W7252499714</link><guid isPermaLink="true">https://openalex.org/works/W7252499714</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review hat 18 Studien aus 13 Ländern (2014–2023) zu KI und maschinellem Lernen bei der Infektionserkennung in chronischen Wunden ausgewertet. Die Verfahren erreichten Genauigkeiten von 84 % bis 94,5 % und AUC-Werte bis 0,96, wurden aber nicht an mikrobiologischen Standards für Infektionen validiert. Als Hürden nennen die Forschenden unter anderem Bildqualität, Infrastrukturkosten, Einbindung in Arbeitsabläufe und Lücken in der digitalen Kompetenz von Pflegepersonen.
 
 Proceedings Unjaya International Conference of Health Sciences · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1km74v91yl
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1km74v91yl.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Optimizing Hospital Workflow: The Role of Artificial Intelligence in Emergency Room Triage</title><link>https://openalex.org/works/W7252497550</link><guid isPermaLink="true">https://openalex.org/works/W7252497550</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Eine integrative Literaturübersicht zu Publikationen von 2021 bis 2026 untersucht den Einsatz von maschinellem Lernen bei der Triage in Notaufnahmen. Laut den Autor:innen unterstützen die Werkzeuge Pflegeteams bei der Priorisierung kritischer Fälle, der Vorhersage von Verschlechterungen und der Ressourcenplanung. Schwierigkeiten bestehen weiterhin bei der Integration in bestehende elektronische Patient:innenakten und bei der Interoperabilität der Daten.
 
 CIPEEX · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1icwyex0hm
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1icwyex0hm.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Large Language Model Analysis of Baseline Speech to Predict 6-Month Clinical Outcomes in a Lifestyle Medicine Intervention: Prospective Cohort Study</title><link>https://medinform.jmir.org/2026/1/e110440</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e110440</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>Bei 694 Teilnehmenden eines sechsmonatigen Lebensstilprogramms im World Trade Center Health Program wurde geprüft, ob eine Analyse ihrer Sprache zu Beginn mit großen Sprachmodellen den Behandlungserfolg vorhersagt. Die so gewonnenen Merkmale stimmten großteils mit Selbstauskünften und Fitbit-Daten überein und erklärten 6 % zusätzliche Varianz bei den erreichten Zielen. Für die Gewichtsveränderung brachten sie keinen zusätzlichen Erklärungswert.
 
 JMIR Medical Informatics · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0yiioac0zp
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0yiioac0zp.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Perceived Usability and Workload of Medication Adherence Technologies: Usability Study Among Older Adults With Diverse Capabilities</title><link>https://humanfactors.jmir.org/2026/1/e88989</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e88989</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><description>96 selbstständig lebende ältere Menschen mit einem Durchschnittsalter von 75,1 Jahren testeten bis zu 7 von 13 handelsüblichen Hilfsmitteln zur Medikamententreue, etwa automatische Pillenspender und Pillendosen mit Alarm. Die bereinigten Usability-Werte (SUS) reichten je nach Gerät von 33,5 bis 69,4. Eine strukturiertere Tagesroutine ging mit besserer Bewertung einher, Frauen bewerteten die Geräte schlechter als Männer, und bessere Sehfähigkeit hing möglicherweise mit geringerer Belastung zusammen.
 
 JMIR Human Factors · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=00znde60rr
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/00znde60rr.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Artificial Intelligence-Enabled Clinical Decision Support in Nursing: Opportunities, Risks, and Implementation Considerations</title><link>https://doi.org/10.5281/zenodo.25290963</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25290963</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein narratives Review beleuchtet Chancen und Risiken KI-gestützter Entscheidungsunterstützung in der Pflege, etwa bei Frühwarnung, Priorisierung oder Dokumentation. Belege für bessere Patient:innenergebnisse sind kontextabhängig, die Modellleistung kann zwischen Settings nachlassen, und generative KI bringt Risiken wie erfundene Inhalte. KI soll das pflegerische Urteil ergänzen, nicht ersetzen, und Pflegepersonen sollen in Entwicklung, Testung und Governance eingebunden werden.
 
 Journal of Daoist studies · Studie · veröffentlicht 16.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=11wg3rk1t1
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/11wg3rk1t1.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>★ Nurses’ AI literacy and medical AI readiness: latent profiles and associated factors</title><link>https://doi.org/10.1186/s12912-026-05769-4</link><guid isPermaLink="true">https://doi.org/10.1186/s12912-026-05769-4</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Bei 653 Pflegepersonen aus 36 Spitälern in Chongqing, China, ermittelten Forschende fünf Profile aus KI-Kompetenz und Bereitschaft zum klinischen KI-Einsatz. Ein Profil (18,61 %) zeigte überdurchschnittliche Kompetenz, aber unterdurchschnittliche Bereitschaft. Häufigere KI-Nutzung, unterstützende Führung und mehr Aufmerksamkeit des Hauses für KI standen mit günstigeren Profilen in Zusammenhang, weshalb die Autor:innen empfehlen, beides getrennt zu erfassen.
 
 BMC Nursing · Studie · veröffentlicht 15.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=01y1o271o8
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/01y1o271o8.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 </channel></rss>

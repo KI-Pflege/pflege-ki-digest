@@ -1,79 +1,79 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../../feed-en.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest (English) · Documentation &amp; administration</title><link>https://ki-pflege.github.io/pflege-ki-digest/?lang=en</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/en/topic-documentation-administration.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest (English) · Documentation &amp; administration</title><link>https://nursing-ai.org/?lang=en</link>
+<atom:link href="https://nursing-ai.org/feeds/en/topic-documentation-administration.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Documentation &amp; administration. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
 <language>en</language><lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
 <item><title>E-health provider Nexus acquires Voicepoint</title><link>https://www.netzwoche.ch/news/2026-12-17/e-health-anbieter-nexus-uebernimmt-voicepoint</link><guid isPermaLink="true">https://www.netzwoche.ch/news/2026-12-17/e-health-anbieter-nexus-uebernimmt-voicepoint</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>The e-health company Nexus Schweiz is acquiring the majority of the Zurich-based company Voicepoint. Together, the companies want to further develop AI-supported documentation solutions that are already used by 200 hospitals and 1500 medical practices.
 
 Netzwoche · Company news · Switzerland · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=02iuyh11nu
+In the archive: https://nursing-ai.org/en/article/02iuyh11nu.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Real-World Use, Clinical Integration, and User Priorities for a Freely Accessible Migraine App: Cross-Sectional Survey</title><link>https://humanfactors.jmir.org/2026/1/e112885</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e112885</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>The study examines the use of a mobile migraine app and its contribution to self-management and communication with physicians. It shows that the app is frequently used to document headaches and analyze migraine trends, and that in practice it is often used during doctor visits.
 
 JMIR Human Factors · Study · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=064dy890vw
+In the archive: https://nursing-ai.org/en/article/064dy890vw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI pilot: Discharge letter from keywords – UKSH tests AI assistant with Gemini</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/uksh-und-google-cloud-ki-assistent-fuer-aerzte-im-test-56727</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/uksh-und-google-cloud-ki-assistent-fuer-aerzte-im-test-56727</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>At the University Hospital Schleswig-Holstein, a pilot is running with an AI assistant based on Gemini that is meant, among other things, to condense previous findings, look up dosages and create discharge letters from keywords. It works with real patient data but is not connected to the hospital information system. How much time it saves physicians is to be shown only by the final evaluation.
 
 kma Online – Aktuelle Nachrichten · Report · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0gsbxnd1gt
+In the archive: https://nursing-ai.org/en/article/0gsbxnd1gt.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI in nursing in the Kleve district: Karl-Leisner-Pflegehilfe now documents care via voice app - RP Online</title><link>https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG9HRTdzUnhMamVsbFNUM3JwekZzZmNmSlBabTJRWndaZFdhWXYxbEw4TTg0QW11SEJhYjdMUGpzSFZBVTdJQURINkRtWWFYSlYwN29jVjBxSzlsRmtRRFJEWFd2X1N6clp1cE5sYmRIWHhtS1d5aVdFdnpNVnoydV9zRDZEZWV3Tm5zVnctcUJZY3MwR0piLTZNYmhNVEoxU0lhbHdYQ2doZjVUV1h0Nm1aMWxUU01NSUE?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiugFBVV95cUxOeG9HRTdzUnhMamVsbFNUM3JwekZzZmNmSlBabTJRWndaZFdhWXYxbEw4TTg0QW11SEJhYjdMUGpzSFZBVTdJQURINkRtWWFYSlYwN29jVjBxSzlsRmtRRFJEWFd2X1N6clp1cE5sYmRIWHhtS1d5aVdFdnpNVnoydV9zRDZEZWV3Tm5zVnctcUJZY3MwR0piLTZNYmhNVEoxU0lhbHdYQ2doZjVUV1h0Nm1aMWxUU01NSUE?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>According to RP Online, the Karl-Leisner-Pflegehilfe in the Kleve district now documents care services with an AI-supported voice app. No further details are available in the text provided.
 
 Google News AT – KI Pflege · Company news · Germany · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1kdip4k1oi
+In the archive: https://nursing-ai.org/en/article/1kdip4k1oi.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Low-burden identification of severe early deterioration among mid-acuity emergency department attendances initially triaged as category 3 using a retrieval-augmented large language model: a retrospective outcome-defined case-control study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43193914/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43193914/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>In an emergency department in Hong Kong, researchers retrospectively tested whether a language model with access to local guidelines and previous cases (MECR-RAG) detects early severe deterioration better in category 3 triage cases than the same model without this addition. In 590 cases, sensitivity at a 10% alert burden was 68.1% versus 27.8%. The model was not superior to NEWS2; clinical benefit and readiness for deployment have not been demonstrated.
 
 BMC Emergency Medicine · Study · International · published 24 Sept 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1j4xi2n0k3
+In the archive: https://nursing-ai.org/en/article/1j4xi2n0k3.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Performance comparison of large language models, doctors and nurses in ENT outpatient procedure coding: an observational study</title><link>https://pubmed.ncbi.nlm.nih.gov/43182177/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43182177/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>In a prospective observational study, two nurses and the three language models ChatGPT, Perplexity AI and Gemini coded the procedures in 40 fictitious physician letters from an ENT outpatient clinic. Gemini achieved the highest F1 score (0.928) and 85.0% exact agreement, followed by ChatGPT (0.895; 82.5%), while the nurses performed worse. The authors see potential to reduce administrative workload.
 
 The Journal of Laryngology &amp; Otology · Study · International · published 14 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1414nyg00b
+In the archive: https://nursing-ai.org/en/article/1414nyg00b.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ The Nurse of the Future: Technology, Artificial Intelligence, and Digital Ethics</title><link>https://openalex.org/works/W7252534443</link><guid isPermaLink="true">https://openalex.org/works/W7252534443</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Ethics, law &amp; trust</category><description>In a theoretical-reflective paper with a narrative literature review and document analysis, drawing among other sources on Brazil's COFEN Resolution No. 696/2022, artificial intelligence, social media and telenursing are examined from the perspective of digital ethics. According to the paper, AI can support documentation, data analysis and decisions, but it replaces neither clinical judgment nor nursing assessment and responsibility. The authors regard digital ethics as an indispensable core competence of nursing.
 
 CIPEEX · Study · International · published 14 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=051fzcy1fi
+In the archive: https://nursing-ai.org/en/article/051fzcy1fi.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Large Language Model Analysis of Baseline Speech to Predict 6-Month Clinical Outcomes in a Lifestyle Medicine Intervention: Prospective Cohort Study</title><link>https://medinform.jmir.org/2026/1/e110440</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e110440</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>Among 694 participants in a six-month lifestyle program in the World Trade Center Health Program, researchers tested whether analyzing their speech at baseline with large language models predicts treatment success. The features obtained largely matched self-reports and Fitbit data and explained 6% additional variance in the goals achieved. For weight change, they added no explanatory value.
 
 JMIR Medical Informatics · Study · International · published 17 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0yiioac0zp
+In the archive: https://nursing-ai.org/en/article/0yiioac0zp.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence-Enabled Clinical Decision Support in Nursing: Opportunities, Risks, and Implementation Considerations</title><link>https://doi.org/10.5281/zenodo.25290963</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25290963</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A narrative review examines the opportunities and risks of AI-supported decision support in nursing, for example in early warning, prioritization or documentation. Evidence for better patient outcomes is context-dependent, model performance can decline between settings, and generative AI brings risks such as fabricated content. AI should complement nursing judgment, not replace it, and nurses should be involved in development, testing and governance.
 
 Journal of Daoist studies · Study · International · published 16 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=11wg3rk1t1
+In the archive: https://nursing-ai.org/en/article/11wg3rk1t1.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Conversational AI for Nursing Education and Selected Clinical Tasks: A Systematic Review of Applications, Outcomes, and Methodological Quality.</title><link>https://pubmed.ncbi.nlm.nih.gov/43195339/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43195339/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>This systematic review summarizes eleven studies on conversational AI in nursing education and selected clinical tasks, with mixed results: one chatbot improved knowledge and motivation, while in another study the textbook group performed better. Among 40 nurses, documentation time fell from 473.9 to 183.0 seconds. Consistent superiority or better patient outcomes are not demonstrated, and use should be guided.
 
 Journal of Multidisciplinary Healthcare · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1lipt1k04k
+In the archive: https://nursing-ai.org/en/article/1lipt1k04k.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ The Potential and Advances of Nursing Notes in Clinical Nursing: A Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43188988/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43188988/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>This scoping review of 37 publications from 2014 to 2024 shows how nursing notes are used beyond pure documentation. Four fields of application were identified: risk and symptom monitoring, predictions for nursing care management, quality checks of documentation, and automation of workflows, with methods ranging from rule-based approaches to large language models. According to the authors, more consistent terminology, better documentation quality and involvement of nursing leadership are needed.
 
 Journal of Nursing Management · Study · International · published 1 Jan 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1ryusb4000
+In the archive: https://nursing-ai.org/en/article/1ryusb4000.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Nursing Documentation: Cognitive Load Redistribution and the Limits of Efficiency Gains</title><link>https://doi.org/10.15174/au.2026.5047</link><guid isPermaLink="true">https://doi.org/10.15174/au.2026.5047</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>A narrative review examines AI-supported nursing documentation from the perspective of cognitive load theory. According to it, AI shortens documentation time and reduces the burden of transcription and operation. At the same time, new effort arises for verification, monitoring and dealing with automation bias. Because the evidence comes mainly from physicians or mixed groups, the authors call for nursing-specific studies and longitudinal designs.
 
 Acta Universitaria · Study · International · published 16 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xiwc9b1at
+In the archive: https://nursing-ai.org/en/article/0xiwc9b1at.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm</title><link>https://www.nature.com/articles/s41746-026-03490-9</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03490-9</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>According to its title, the article describes RL-HFRx, an offline reinforcement learning algorithm based on electronic health record data and embedded expert knowledge, intended to provide patient-specific medication recommendations for heart failure.
 
 npj Digital Medicine · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=11nx5ur1km
+In the archive: https://nursing-ai.org/en/article/11nx5ur1km.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>How San Juan Regional Uses Oracle Health AI to Open Hospital Beds Faster</title><link>https://www.healthcareittoday.com/2026/12/10/how-san-juan-regional-uses-oracle-health-ai-to-open-hospital-beds-faster/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/10/how-san-juan-regional-uses-oracle-health-ai-to-open-hospital-beds-faster/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Ethics, law &amp; trust</category><description>San Juan Regional Medical Center uses AI tools from Oracle Health to move patients through care more quickly. Less administrative burden is meant to free up hospital beds faster. The report also argues that IT leaders at rural hospitals should demand genuine partnerships with vendors rather than purely transactional contracts.
 
 Healthcare IT Today · Report · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0hteo3z10a
+In the archive: https://nursing-ai.org/en/article/0hteo3z10a.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>BioJudge-Stress: Gold-Anchored Stress Tests of Small LLM Verifiers for Biomedical Question Answering</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
@@ -82,81 +82,81 @@ https://www.medrxiv.org/content/10.64898/2026.12.08.26369979v1?rss=1
 </guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Four small open language models were tested as verifiers that assessed the answers of other AI models to 73 biomedical questions with expert solutions. Their judgments agreed with the solution only 54.7 percent of the time, and 39.2 percent of the judgments flipped when the order of the answers was swapped. The researchers therefore advise validating such verifier models against expert solutions in the relevant specialty before using them as a safety layer.
 
 medRxiv · Preprint · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xqvbea0zi
+In the archive: https://nursing-ai.org/en/article/0xqvbea0zi.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Use of Large Language Models by Clinicians in the Department of Medicine at a Large Academic Medical Center: Cross-Sectional Survey.</title><link>https://pubmed.ncbi.nlm.nih.gov/43165806/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43165806/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>At the Mayo Clinic, physicians, nurse practitioners and physician assistants in internal medicine were surveyed about their use of large language models; 254 of 2186 invitees responded. Of respondents familiar with LLMs, 92.3% already used them clinically, most often OpenEvidence. Only 53% trusted the security of the data entered, and 55.3% always or often verified the results.
 
 JMIR Formative Research · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1aobndy1ch
+In the archive: https://nursing-ai.org/en/article/1aobndy1ch.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Enterprise-Integrated Ambient AI Scribe in Outpatient Psychiatry Considering People, Process, and Technology: Implementation Report</title><link>https://medinform.jmir.org/2026/1/e110714</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e110714</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>After 14 months of preparation, a psychiatric university hospital in Toronto introduced an AI ambient scribe integrated into the electronic health record in outpatient psychiatry. Of 69 physicians evaluated, 45 (65%) used it at least once. Testing revealed psychiatry-specific problems, such as missing structured findings, unsuitable pronouns, incomplete medication information and prematurely formulated diagnoses.
 
 JMIR Medical Informatics · Report · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0hkuuno1qi
+In the archive: https://nursing-ai.org/en/article/0hkuuno1qi.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Perceived Workload During Review of a Series of Written Nursing Notes and a Corresponding Clinical Trajectory Visual Display Among Critical Care Nurses: Exploratory Fixed-Order Within-Participant Pilot Study</title><link>https://nursing.jmir.org/2026/1/e102954</link><guid isPermaLink="true">https://nursing.jmir.org/2026/1/e102954</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>In a pilot study at a US hospital, 41 critical care nurses first read conventional SOAP nursing notes and then the same content as a trajectory visualization, created with a language model and organized by body system. Perceived workload (NASA-TLX) fell from 54.95 to 30.68 points. Because of the fixed order and several factors changed at once, the difference cannot be attributed to any single component; comprehension and decision quality were not examined.
 
 JMIR Nursing · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0vfjt4y0kd
+In the archive: https://nursing-ai.org/en/article/0vfjt4y0kd.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ &quot;THE ROLE OF ARTIFICIAL INTELLIGENCE IN MENTAL HEALTH NURSING: OPPORTUNITIES AND CHALLENGES&quot;</title><link>https://doi.org/10.5281/zenodo.24991914</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.24991914</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): A narrative overview of AI in mental health nursing describes opportunities such as screening, remote monitoring, conversational agents for psychoeducation and less documentation effort. In studies, conversational agents show modest to moderate short-term benefit for depressive symptoms, whereas risk prediction tools are limited by low positive predictive value. Risks include threats to the therapeutic relationship and unsafe responses in crises; AI should complement, not replace.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 9 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1til8zf1ld
+In the archive: https://nursing-ai.org/en/article/1til8zf1ld.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Prospective Silent Trial Evaluation of Epic’s Inpatient Insights Generative AI Chart Summarization Tool at a Pediatric Academic Hospital (Preprint)</title><link>https://doi.org/10.2196/preprints.118890</link><guid isPermaLink="true">https://doi.org/10.2196/preprints.118890</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): At the Hospital for Sick Children, 30 clinicians and 30 nurses rated AI-generated patient summaries from Epic's Inpatient Insights tool in a silent trial. Quality averaged 36.5 out of 40 points, and safety concerns were raised for 18% of the summaries. 78% considered them clinically sufficient, including 97% of clinicians but only 60% of nurses; the predefined threshold was 90%.
 
 OpenAlex – KI + Pflege · Preprint · International · published 8 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=058i47x178
+In the archive: https://nursing-ai.org/en/article/058i47x178.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ What Patients Want in a Visit Summary Generated by Ambient Scribes: Structured Co-Design Method</title><link>https://ai.jmir.org/2026/1/e108161</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108161</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>Together with 14 patients and 2 clinicians from the Open Notes Lab Insight Panel, the group worked out what AI-generated visit summaries from ambient scribes should deliver. Patients wanted clear tasks and timelines, simple and empathetic language, and accessible formats; factual errors and omissions were also noticed. There was unanimous expectation of a notice that AI created the summary and the option to opt out.
 
 JMIR AI · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=04a4s201im
+In the archive: https://nursing-ai.org/en/article/04a4s201im.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Integrating Pathology Images and Reports Into the OMOP Common Data Model Using DICOM Metadata: Development and Validation Study</title><link>https://medinform.jmir.org/2026/1/e98933</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e98933</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Research &amp; methods</category><description>The study examines the development of a framework for integrating pathology images and reports into the OMOP Common Data Model. The framework enables images, reports and structured data to be linked at the specimen level.
 
 JMIR Medical Informatics · Study · International · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0zgoq2o1ho
+In the archive: https://nursing-ai.org/en/article/0zgoq2o1ho.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>LLM Performance in Neonatal Parenteral Nutrition Examinations and Prescribing</title><link>https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857732</link><guid isPermaLink="true">https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2857732</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>The study examines whether large language models can arrive at reliable nutrition plans for intravenous nutritional supplementation in neonatal care. It compares the performance of language models with expert practice and with a specialized, supervised model.
 
 JAMA Network – Topic Artificial Intelligence · Study · International · published 9 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0ivokyw10k
+In the archive: https://nursing-ai.org/en/article/0ivokyw10k.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Understanding medical AI by point of entry into care</title><link>https://www.nature.com/articles/s41746-026-03480-x</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03480-x</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Research &amp; methods</category><description>Medical AI is increasingly entering care through patient-facing, administrative and documentation pathways. A framework is proposed that classifies AI functions by who receives the outputs and how they act within the care workflow. From this, stakeholder involvement, evidence needs and oversight are to be derived, in order to support context-specific governance and evaluation before implementation.
 
 npj Digital Medicine · Study · International · published 10 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0d47zw10a1
+In the archive: https://nursing-ai.org/en/article/0d47zw10a1.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Structuring Paper-Based Japanese Emergency Medical Services Verification Records With Multimodal Large Language Models: Retrospective Evaluation Study</title><link>https://medinform.jmir.org/2026/1/e112371</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e112371</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>A Japanese team had 630 scanned paper emergency medical services records from 5 fire departments converted into structured data with 183 fields using Gemini 2.5 Pro, Claude Opus 4.6 and the locally operated Qwen2.5-VL 32B. Accuracy was 89.2%, 84.2% and 80.0% respectively, higher for numeric and time fields and clearly lower for free text and resuscitation details. The models therefore deliver drafts that must be checked by humans.
 
 JMIR Medical Informatics · Study · International · published 9 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1qqb4jz1ln
+In the archive: https://nursing-ai.org/en/article/1qqb4jz1ln.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Who Owns the Reasoning? Large Language Models and Professional Formation in Nursing Education</title><link>https://doi.org/10.24135/2rr3ee72</link><guid isPermaLink="true">https://doi.org/10.24135/2rr3ee72</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>An integrative review of 34 studies from 16 countries shows that language models in nursing education can increase efficiency, confidence and grades without clinical reasoning growing to the same extent. What mattered was who does the thinking: with process-oriented use, students checked the results themselves. Educators should therefore make the thinking process assessable and require a reasoned personal judgment.
 
 Rangahau Aranga AUT Graduate Review · Study · International · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0gv5p261ch
+In the archive: https://nursing-ai.org/en/article/0gv5p261ch.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Medication-Related Toxicity in Surgical Care: Integrating Nursing, Anesthesia, Laboratory Medicine, and Health Information Management for Surgical Site Infections.</title><link>https://doi.org/10.21608/ejchem.2026.528819.13962</link><guid isPermaLink="true">https://doi.org/10.21608/ejchem.2026.528819.13962</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A narrative review (2020 to 2025) treats surgical site infections as a shared task of nursing, anesthesia, laboratory medicine, medical secretarial staff and health information management. In a meta-analysis, care bundles reduced the infection rate by 45%, and machine learning models using structured and text data from the electronic record detected infections with an AUC of about 0.92. The best results appear where the disciplines work in a coordinated way.
 
 Egyptian Journal of Chemistry · Study · International · published 8 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1qccadm1fa
+In the archive: https://nursing-ai.org/en/article/1qccadm1fa.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Analysis of Deep Learning Models for Emergency Referral Decisions in Aging Residents Managed via Telemedicine: Clinical Validation Study</title><link>https://aging.jmir.org/2026/1/e94314</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e94314</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>The study examined whether deep learning models can support the decision on referral to the emergency department in acute events in nursing homes managed via telemedicine. Based on structured data from the electronic health record, graph-based models performed better than the tabular baseline model, the best being a Graph Convolutional Network with an average ROC-AUC of 0.949. Use in practice has therefore not yet been demonstrated.
 
 JMIR Aging · Study · International · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0izt5us0gp
+In the archive: https://nursing-ai.org/en/article/0izt5us0gp.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ From Guidelines to Bedside Practice: Can Artificial Intelligence Close the Infection Prevention Gap in Intensive Care Units?</title><link>https://pubmed.ncbi.nlm.nih.gov/43157108/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43157108/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Ethics, law &amp; trust</category><description>Infection prevention bundles in intensive care units are often implemented inconsistently at the bedside, for example because of high workload and staff shortages. The editorial notes that most AI applications in infection prevention do not progress beyond model development. They should be evaluated on guideline adherence and patient safety rather than only on predictive accuracy, with nurses involved and with a contingency plan for system failures.
 
 Cureus · Opinion · International · published 7 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1k5ixmw09g
+In the archive: https://nursing-ai.org/en/article/1k5ixmw09g.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Application of artificial intelligence to electronic health record data in long-term care facilities: a scoping review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43150066/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43150066/</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>For long-term care facilities, a scoping review found only ten studies applying AI to electronic health record data, mostly retrospective. The models predicted, for example, dementia symptoms, malnutrition, pressure injuries, delirium, falls, urinary tract infections, mortality and staffing needs. The evidence is still limited; models must be made generalizable, validated prospectively and integrated into everyday nursing practice.
 
 BMC Geriatrics · Study · International · published 15 Sept 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=19vpaxw0z0
+In the archive: https://nursing-ai.org/en/article/19vpaxw0z0.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>
