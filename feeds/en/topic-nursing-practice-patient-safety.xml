@@ -4,7 +4,31 @@
 <title>Pflege-KI-Digest (English) · Nursing practice &amp; patient safety</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-nursing-practice-patient-safety.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Nursing practice &amp; patient safety. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape</title><link>https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>According to a new report by Patsnap, patent filings for wearable health technology rose by 87 percent from 2024 to 2025. The article links this increase to the growing influence of AI on the healthtech market.
+
+MedCity News · Report · International · published 22 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0cv49p11x9.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>The Use of Conversational Agents for the Prevention of Postpartum Depression: Integrative Review</title><link>https://doi.org/10.20944/preprints202612.1996.v1</link><guid isPermaLink="true">https://doi.org/10.20944/preprints202612.1996.v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): An integrative review summarizes seven studies on AI-based conversational agents for the prevention of postpartum depression. The agents were used for health education, emotional support, mood monitoring and screening, with good acceptance and usability; some interventions reported fewer depressive symptoms. However, the evidence is heterogeneous, with small samples and short follow-up, which is why the authors call for robust clinical trials, professional support and data protection.
+
+Preprints.org · Preprint · International · published 18 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1j86fjc1ve.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>Evidence-Aware Grace Periods for Smartwatch-Based Out-of-Hospital Cardiac Arrest Detection</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370874v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370874v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): Smartwatches could detect out-of-hospital cardiac arrest, but false alarms to emergency services are an obstacle. A research team proposes a grace period based on sensor data and on the wearer's lack of response, rather than a fixed one. In data from 60 participants with simulated events, there were 43 to 81 percent fewer false alarms without significantly lower sensitivity; a prospective test with real alarms is still pending.
+
+medRxiv · Preprint · International · published 21 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0h2glw11vu.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ The Consequences of Intelligence: Tracing What an Intervention Changes</title><link>https://doi.org/10.5281/zenodo.25449717</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25449717</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): The starting point is the case of Montefiore Medical Center: about twelve nurse positions in utilization review were eliminated there; the union attributed this to AI software, while the hospital denied it. The article uses this to show that a temporal sequence alone does not prove what AI has caused. It proposes four guiding questions: compared with what, by whom, for whom and at what point in time it is assessed.
+
+Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 20 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0lgfig51us.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Effect of CARE Prompt Training on Enhancing Pediatric Nursing Students' Clinical Reasoning Regarding Continuous Glucose Monitoring Devices</title><link>https://doi.org/10.21203/rs.3.rs-11821669/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11821669/v1</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): At the Faculty of Nursing of Benha University in Egypt, 180 third-year nursing students with a pediatric focus were divided into three groups in a randomized study. The study examined how CARE prompt training for generative AI affects knowledge, prompt quality and clinical reasoning on continuous glucose monitoring in children with type 1 diabetes. According to the available abstract, all groups improved significantly from pretest to posttest.
 
 Research Square · Preprint · International · published 17 Dec 2026
@@ -138,25 +162,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Australian Critical Care · Study · International · published 10 Dec 2026
 In the archive: https://nursing-ai.org/en/article/0bngzr71mq.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ When AI falls silent: A descriptive phenomenological study of postgraduate nursing students' experiences of sudden generative artificial intelligence unavailability.</title><link>https://pubmed.ncbi.nlm.nih.gov/43166001/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43166001/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Policy, funding &amp; organisation</category><description>What happens when generative AI suddenly fails? Interviews with 16 master's nursing students at a university in eastern China show acute distress, a previously unnoticed dependence that was often tied to one platform, and improvised coping strategies. The authors recommend extending AI literacy to include self-regulation skills, for example through deliberate practice without AI and rehearsed emergency routines similar to clinical downtime procedures.
-
-Nurse Education Today · Study · International · published 8 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1rqyv840ob.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ &quot;THE ROLE OF ARTIFICIAL INTELLIGENCE IN MENTAL HEALTH NURSING: OPPORTUNITIES AND CHALLENGES&quot;</title><link>https://doi.org/10.5281/zenodo.24991914</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.24991914</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): A narrative overview of AI in mental health nursing describes opportunities such as screening, remote monitoring, conversational agents for psychoeducation and less documentation effort. In studies, conversational agents show modest to moderate short-term benefit for depressive symptoms, whereas risk prediction tools are limited by low positive predictive value. Risks include threats to the therapeutic relationship and unsafe responses in crises; AI should complement, not replace.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 9 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1til8zf1ld.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Diagnostics closer to the patient</title><link>https://management-krankenhaus.de/de/news/diagnostik-naeher-am-patienten</link><guid isPermaLink="true">https://management-krankenhaus.de/de/news/diagnostik-naeher-am-patienten</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Miniaturized sensors and locally running algorithms allow continuous data collection directly at the source. Guido Comai of Teoresi MedTech explains what this means for the development of medical devices.
-
-Management &amp; Krankenhaus – News · Company news · International · published 8 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0b3fw200sp.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Clinicians Vibe Coding Their Own Tools to Monitor Patients with Type 1 Diabetes</title><link>https://doi.org/10.64898/2026.12.06.26369507</link><guid isPermaLink="true">https://doi.org/10.64898/2026.12.06.26369507</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): The study examines whether physicians and nurses without programming skills can use AI tools to create software for patient monitoring. Participants built an average of nine new features per session, with most features relating to panel columns, individual patient components and new filter options.
-
-medRxiv · Preprint · International · published 8 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0gsksgj1ay.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

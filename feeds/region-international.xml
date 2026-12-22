@@ -4,163 +4,179 @@
 <title>Pflege-KI-Digest · International</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/region-international.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: International. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Mon, 21 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
-<item><title>Airports and AI disruption in healthcare</title><link>https://www.nature.com/articles/s41746-026-03741-9</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03741-9</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Der Beitrag in npj Digital Medicine befasst sich laut Titel mit Flughäfen und durch KI ausgelösten Umbrüchen im Gesundheitswesen. Weitere Inhalte sind dem Ausgangstext nicht zu entnehmen.
+<language>de-AT</language><lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail</title><link>https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Gesundheitsökonomin Hannah Neprash untersucht, ob klinische KI die Kosten im Gesundheitswesen treibt oder Versorgung leistbarer macht. Im Zentrum steht die Frage, wie viel Krankenversicherungen für den Einsatz klinischer KI zahlen sollen.
 
-npj Digital Medicine · Bericht · veröffentlicht 19.12.2026
-Im Archiv: https://nursing-ai.org/artikel/05m8jj418v.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>A two-week home feasibility study of fully automated artificial intelligence insulin delivery in type 1 diabetes</title><link>https://www.nature.com/articles/s41746-026-03574-6</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03574-6</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Laut Titel berichtet die Arbeit über eine zweiwöchige Machbarkeitsstudie im häuslichen Umfeld, in der eine vollautomatische, KI-gestützte Insulinabgabe bei Typ-1-Diabetes erprobt wurde. Ergebnisse sind im Ausgangstext nicht angeführt.
+STAT – Health Tech · Meinung · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0zi75871ye.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>A systematic scoping review and maturity framework for digital twins in the intensive care unit</title><link>https://www.nature.com/articles/s41746-026-03646-7</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03646-7</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Laut Titel bietet der Beitrag in npj Digital Medicine einen systematischen Scoping-Review zu digitalen Zwillingen auf der Intensivstation sowie ein Reifegradmodell dafür. Weitere Angaben liegen nicht vor.
 
-npj Digital Medicine · Studie · veröffentlicht 20.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1d2nkgf0ih.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>SHAPE-AI: expert-informed development and content validation of the survey of human performance evaluation for AI in healthcare</title><link>https://www.nature.com/articles/s41746-026-03537-x</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03537-x</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Laut Titel wurde mit SHAPE-AI unter Einbindung von Expert:innen ein Fragebogen entwickelt und inhaltlich validiert, der die menschliche Leistung im Zusammenspiel mit KI im Gesundheitswesen erfassen soll. Weitere Details liegen nicht vor.
+npj Digital Medicine · Studie · veröffentlicht 22.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1gv4w6s171.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Lenora Health Raises $7.5 Million Led by Edison Partners | Smirk Health Raises $12 Million</title><link>https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Lenora Health hat 7,5 Millionen Dollar unter Führung von Edison Partners eingesammelt, um mittelgroßen Unternehmen KI-gestützte, ärztlich geleitete Gesundheitsversorgung im eigenen Haus zu ermöglichen. Smirk Health erhielt 12 Millionen Dollar.
 
-npj Digital Medicine · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0hxp1g41lp.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training</title><link>https://www.nature.com/articles/s41746-026-03083-6</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03083-6</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Untersucht wurde laut Titel ein System aus mehreren zusammenarbeitenden großen Sprachmodellen, das Lernende beim Training klinischer Anamnesegespräche schrittweise unterstützen soll. Details zu Methode und Ergebnissen liegen nicht vor.
+Healthcare IT Today · Firmen-News · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0488q8n1mp.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Deep Learning-Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease.</title><link>https://pubmed.ncbi.nlm.nih.gov/43221958/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43221958/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Am Boston Children's Hospital wurde EchoFocus-Measure entwickelt, eine KI, die aus Herzultraschall-Untersuchungen bei Kindern und angeborenen Herzfehlern automatisch 18 Messwerte und 10 qualitative Einschätzungen ableitet. Bei der linksventrikulären Ejektionsfraktion lag der mediane Fehler je nach Kohorte bei 2,8 % bis 6,7 %, auch bei Säuglingen und komplexen Fehlbildungen. Qualitative Einschätzungen gelangen intern gut, bei externen Zuweisungsstudien mäßig.
 
-npj Digital Medicine · Studie · veröffentlicht 20.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1d7i2j218t.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Applying Natural Language Processing to Address Healthcare Bias: Using CARE-SD to Evaluate the Distribution of Stigmatizing Language in Clinical Notes.</title><link>https://pubmed.ncbi.nlm.nih.gov/43213840/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43213840/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Mit Lexikonabgleich und Machine-Learning-Klassifikatoren (CARE-SD) suchten Forschende in der anonymisierten Datenbank MIMIC-III nach stigmatisierenden Bezeichnungen und Zweifelsmarkern in klinischen Notizen. Häufiger betroffen waren unter anderem Schwarze Patient:innen (RR 1,16), Personen mit staatlicher Versicherung (RR 2,46) oder Selbstzahlende (RR 2,12). Auch Pflegepersonen (RR 1,40) und Sozialarbeiter:innen (RR 2,25) verwendeten vermehrt stigmatisierende Bezeichnungen.
+NEJM AI · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0jhhfpr12v.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape</title><link>https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><description>Laut einem neuen Bericht von Patsnap stiegen die Patentanmeldungen für tragbare Gesundheitstechnologie von 2024 auf 2025 um 87 Prozent. Der Beitrag stellt diesen Anstieg in den Zusammenhang mit dem wachsenden Einfluss von KI auf den Healthtech-Markt.
 
-Humanities and Social Sciences Communications · Studie · veröffentlicht 10.09.2026
-Im Archiv: https://nursing-ai.org/artikel/0wq46fw09k.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Diagnostic Accuracy and Intrinsic Validity of Self-report Screening Tools for Depression and Substance Use Disorders: A Prospective Triage Validation Study for Psychiatric Outpatients.</title><link>https://pubmed.ncbi.nlm.nih.gov/43208846/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43208846/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>An einer psychiatrischen Ambulanz in Navi Mumbai wurden vier Selbstauskunfts-Screenings für Depression und Substanzgebrauch bei 1110 Teilnehmenden validiert und mit Machine Learning zu einem Ampel-Triagemodell weiterentwickelt. Die optimalen Grenzwerte lagen unter internationalen Standards; der DAST-10 erreichte ab 1 Punkt 98,6 % Genauigkeit. Da abstrakte Fragen teils bis zu 50 % Nichtbeantwortung verursachten, empfehlen die Autor:innen eine Begleitung durch Pflegepersonen oder Ärzt:innen statt rein digitaler Anwendung.
+MedCity News · Bericht · veröffentlicht 22.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0cv49p11x9.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing</title><link>https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Forschung &amp; Methoden</category><description>KI-generierte Antwortentwürfe sollten das Postfach von Ärzt:innen und anderen Gesundheitsfachkräften entlasten, verlagern die Arbeit aber vom Schreiben zum Prüfen. Jeder Entwurf verlangt eine Entscheidung zwischen Senden, Bearbeiten oder Verwerfen, und dieses ständige Umschalten taucht in Zeiterfassungen kaum auf.
 
-Annals of African Medicine · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0x6rnbi1ny.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>ChatGPT-assisted evaluation of lactational mastitis videos on Douyin: quality and reliability as a health education resource.</title><link>https://pubmed.ncbi.nlm.nih.gov/43206868/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43206868/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Für 50 Douyin-Kurzvideos zur Stillmastitis kombinierten Forschende ChatGPT-4 mit dem Bewertungsinstrument DISCERN zum Framework AI-DISCERN. Die KI-Bewertung stimmte sehr gut mit jener zweier Pflegeexpert:innen überein (ICC 0,994) und war rund 2,69-mal so schnell. Die Videoqualität hing mit der Videolänge zusammen, nicht jedoch mit Interaktionskennzahlen wie Likes.
+MedCity News · Bericht · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1oon02g1qv.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Neonatal Metabolic Signatures of Small-for-Gestational-Age Birth and Preeclampsia</title><link>https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858308</link><guid isPermaLink="true">https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2858308</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Mit Methoden des maschinellen Lernens wurden Stoffwechselmuster bei Neugeborenen identifiziert und validiert, die mit zu geringem Geburtsgewicht für das Gestationsalter und Präeklampsie zusammenhängen.
 
-BMC Nursing · Studie · veröffentlicht 29.09.2026
-Im Archiv: https://nursing-ai.org/artikel/1oau8i01yx.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Global Nursing AI Alliance Advances Nursing Representation in United Nations AI Governance Discussions - Detroit Free Press</title><link>https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMWJZeENxak9PWGhVRnkzckdTZXB1ZUNjZW1FaFFEVzRXT2E1bnpXaVM4TFVyU2tUODdkUHpjTURXRV8yUEF5X2FxM1V2a3IyV1RiMUdUNVp6WnR6djFTOTNOWEVQN1RFZmx4YUpaRUY1akhCeThBR3ROal8zQlhWd3V0dVR1d1hiX2JDSDY4WFFoQVJacFR4MVgtTnJlMDZ4TEREd0thMEdpVk04dDRoM19keUdCdGlTVmtwYjV5dy0wbGdmOGpnT1B4WFVIOXNQRl9uN2czT0RiVE8wamNWM0hBTUpYZFU?oc=5</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Global Nursing AI Alliance setzt sich dafür ein, dass die Pflege in den Diskussionen der Vereinten Nationen zur Steuerung von KI vertreten ist. Darüber berichtet die Detroit Free Press; weitere Details sind dem Ausgangstext nicht zu entnehmen.
+JAMA Network Open · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/07tvu4q1br.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Readers Write: Patients Almost Never Refuse the AI Scribe. That Should Worry You</title><link>https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/</link><guid isPermaLink="true">https://histalk2.com/2026/12/21/readers-write-patients-almost-never-refuse-the-ai-scribe-that-should-worry-you/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>In einem Meinungsbeitrag argumentiert Nargiza Noimann-Zander, Gründerin von X-Technology, dass Patient:innen den Einsatz von KI-Dokumentationsassistenten fast nie ablehnen. Gerade das sieht sie als Grund zur Sorge.
 
-Google News EN – nursing artificial intelligence · Politik/Förderung · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/051ilm20z9.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling</title><link>https://medinform.jmir.org/2026/1/e104412</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e104412</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Mit MRT-Daten von 409 Teilnehmenden der ADNI-Studie entwickelten Forschende regionenspezifische Modelle des Hirnalters. Bei leichter kognitiver Beeinträchtigung zeigten 13 von 90 Grauen-Substanz-Regionen ein erhöhtes Hirnalter, bei wahrscheinlicher Alzheimer-Demenz 81 von 90. Besonders betroffen waren unter anderem Hippocampus und Amygdala, wobei die Abweichung schon zu Beginn bestand und sich die Veränderungsrate nicht signifikant unterschied.
+HIStalk · Meinung · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1ukveri03y.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Usability and Acceptability of MAMAI, an AI-Enabled Maternal Health Support Prototype Among Frontline Health Workers in Nigeria: A Formative Mixed-Methods Evaluation.</title><link>https://doi.org/10.64898/2026.12.17.26370751</link><guid isPermaLink="true">https://doi.org/10.64898/2026.12.17.26370751</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): In Kano und Abuja testeten 92 Gesundheitsfachkräfte, darunter 47 Hebammen bzw. Pflegepersonen, MAMAI, eine online und offline nutzbare KI-App zur Unterstützung der Mutter-Kind-Versorgung in Nigeria. 93 % bewerteten die Erfahrung als gut oder ausgezeichnet, beobachtet wurden aber Probleme bei Navigation, Patient:innenauswahl und Sprachsteuerung sowie eine geringe Faktentreue der Online-Antworten. Für den Routineeinsatz ist der Prototyp laut Autor:innen noch nicht geeignet.
 
-JMIR Medical Informatics · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1t7pkl419m.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease</title><link>https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Das Medizintechnikunternehmen Elucid hat in einer Series-D-Finanzierung 80 Millionen US-Dollar eingeworben, unter anderem von GE Healthcare und IAG Capital Partners. Das Geld soll in die Vermarktung von FFR-IQ fließen, einem KI-gestützten Bildgebungswerkzeug, das Ärzt:innen helfen soll, kardiovaskuläre Risiken früher zu erkennen.
+medRxiv · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0roouvq06q.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>The Use of Conversational Agents for the Prevention of Postpartum Depression: Integrative Review</title><link>https://doi.org/10.20944/preprints202612.1996.v1</link><guid isPermaLink="true">https://doi.org/10.20944/preprints202612.1996.v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Ein integratives Review fasst sieben Studien zu KI-basierten Gesprächsagenten in der Prävention postpartaler Depression zusammen. Die Agenten wurden für Gesundheitsbildung, emotionale Unterstützung, Stimmungsmonitoring und Screening eingesetzt, mit guter Akzeptanz und Nutzbarkeit; einzelne Interventionen berichteten weniger depressive Symptome. Die Evidenz ist allerdings heterogen, mit kleinen Stichproben und kurzer Nachbeobachtung, weshalb die Autor:innen robuste klinische Studien, fachliche Begleitung und Datenschutz einfordern.
 
-MedCity News · Firmen-News · veröffentlicht 20.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1b1mmys0r7.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Virtual Reality Versus Face-to-Face Initial Counseling: Multimethod Comparison of Acceptability and Engagement Using Subjective and Physiological Measures in Nonclinical Adults</title><link>https://humanfactors.jmir.org/2026/1/e93212</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e93212</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>30 Erwachsene ohne klinische Diagnose absolvierten je ein Erstgespräch bei Psycholog:innen persönlich und in Virtual Reality mit menschlich gesteuertem Avatar, ganz ohne KI. Persönliche Sitzungen wurden als passender bewertet, bei der Bereitschaft zur Fortsetzung oder Weiterempfehlung gab es aber keine signifikanten Unterschiede. 22 von 30 berichteten, sich in VR mehr geöffnet zu haben.
+Preprints.org · Preprint · veröffentlicht 18.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1j86fjc1ve.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Prompt Sensitivity and Reproducibility in Large Language Model–Based Clinical Response Evaluation: Experimental Study</title><link>https://ai.jmir.org/2026/1/e112349</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e112349</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Wie zuverlässig bewertet ein Sprachmodell klinische KI-Antworten? Claude Sonnet 4.6 beurteilte 160 Fallvignetten-Antwort-Paare aus der Gefäßmedizin unter vier gleichbedeutenden Prompt-Varianten mit je drei Durchläufen. Die Wiederholbarkeit war sehr hoch (ICC 0,9963 bis 0,9981), und kein Prompt-Effekt erreichte die vorab festgelegte Relevanzschwelle, einzelne Antworten schwankten jedoch stärker.
 
-JMIR Human Factors · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1xqzfsn07b.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Morning Headlines 12/21/26</title><link>https://histalk2.com/2026/12/20/morning-headlines-12-21-26/</link><guid isPermaLink="true">https://histalk2.com/2026/12/20/morning-headlines-12-21-26/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Die Morgenschlagzeilen von HIStalk melden, dass AdvancedMD seine Systeme wegen eines nicht näher genannten Sicherheitsproblems vom Netz genommen hat. Außerdem geht es um ein Planspiel von Chatham House, in dem eine außer Kontrolle geratene KI in einem simulierten nationalen Notfall britische Banken und Spitäler lahmlegt.
-
-HIStalk · Bericht · veröffentlicht 20.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1pzse5g09j.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>A Bibliometric and Thematic Analysis of Research Published in Scientific Journal, Volume 4, Issue 2 (July–December 2026)</title><link>https://doi.org/10.5281/zenodo.25405379</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25405379</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Eine bibliometrische Auswertung beschreibt alle 56 Beiträge einer Ausgabe des Scientific Journal (Band 4, Heft 2, Juli bis Dezember 2026) mit 145 Autor:innen. Die Ausgabe ist pflegezentriert, alle genannten Settings liegen in Indien, und alle 7 Arbeiten zu künstlicher Intelligenz sind Reviews. Weil die Einteilung nur auf Titeln und Metadaten beruht, sagt die Analyse nichts über die Qualität einzelner Studien aus.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 19.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1elpfv913l.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>The Generative Responsibility of Communication: Artificial Intelligence and the Development of the Receiving Intelligence</title><link>https://doi.org/10.5281/zenodo.25275754</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25275754</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Im Mittelpunkt steht die Frage, ob KI-Erklärungen das Urteilsvermögen der Empfänger:innen tatsächlich verbessern. Als Beispiel dient ein Experiment: Mit üblichen Sprachmodell-Erklärungen unterschieden Teilnehmende menschliche von KI-Texten etwa auf Zufallsniveau, mit einem an menschlichen Entscheidungen trainierten Modell stieg die Trefferquote auf rund 64 Prozent. Die Arbeit führt dazu die Begriffe kommunikative Generativität und kommunikative Verschlechterung ein.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 16.12.2026
-Im Archiv: https://nursing-ai.org/artikel/01h7oj70pw.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Discovering truth in the digital realm of nursing education: A perspective</title><link>https://doi.org/10.24198/jkp.v14i3.2776</link><guid isPermaLink="true">https://doi.org/10.24198/jkp.v14i3.2776</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Ein Perspektivenbeitrag beleuchtet, wie Studierende und Lehrende in der Pflegeausbildung angesichts der Informationsflut verlässliche Informationen finden können. Vorgeschlagen werden Strategien zur Stärkung von digitaler Kompetenz und kritischem Denken für Studierende, Lehrende und Institutionen, einschließlich eines angemessenen Umgangs mit künstlicher Intelligenz.
-
-Jurnal Keperawatan Padjadjaran · Meinung · veröffentlicht 16.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0l1m00x0nl.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Applications, Evaluation, and Reporting Completeness of Large Language Models in Cancer Symptom Management: A Scoping Review (Preprint)</title><link>https://doi.org/10.2196/preprints.119490</link><guid isPermaLink="true">https://doi.org/10.2196/preprints.119490</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Ein Scoping Review hat 22 Studien zum Einsatz großer Sprachmodelle im Symptommanagement bei Krebs ausgewertet. Die Hälfte betraf die Erstellung von Symptominformationen und die Unterstützung der Kommunikation, 9 Studien die Extraktion, Einschätzung und Risikoerkennung von Symptomen. Nur 3 Studien waren prospektiv im Versorgungsalltag angelegt, und bei der Einbindung von Patient:innen, Annotation, Rechenressourcen und Modellaktualisierungen wurde eher lückenhaft berichtet.
-
-OpenAlex – KI + Pflege · Preprint · veröffentlicht 15.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0nobu2g1ny.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Effect of CARE Prompt Training on Enhancing Pediatric Nursing Students' Clinical Reasoning Regarding Continuous Glucose Monitoring Devices</title><link>https://doi.org/10.21203/rs.3.rs-11821669/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11821669/v1</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>Preprint (nicht begutachtet): An der Pflegefakultät der Benha University in Ägypten wurden 180 Pflegestudierende im dritten Jahr mit pädiatrischem Schwerpunkt in einer randomisierten Studie auf drei Gruppen aufgeteilt. Geprüft wurde, wie sich ein CARE-Prompt-Training für generative KI auf Wissen, Prompt-Qualität und klinisches Denken zu kontinuierlicher Glukosemessung bei Kindern mit Typ-1-Diabetes auswirkt. Laut verfügbarem Abstract verbesserten sich alle Gruppen vom Vor- zum Nachtest signifikant.
-
-Research Square · Preprint · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/159v9f514v.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Non-technical skills practice in urology through simulation and large language models: evidence from trainee interactions and clinical events</title><link>https://doi.org/10.21203/rs.3.rs-11614348/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11614348/v1</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>Preprint (nicht begutachtet): Mit der Plattform Simuro übten 40 Urologie-Assistenzärzt:innen in 42 Durchgängen ein simuliertes Nierentrauma, bei dem sie unter anderem mit virtuellen Pflegepersonen kommunizierten und 256 Pflegeaufgaben angeordnet wurden. Die Gesprächsanalyse ergab fünf Themen nicht-technischer Fähigkeiten, darunter Koordination und Eskalation. Von 18 Antwortenden fanden 78 Prozent den Fall zumindest mäßig nützlich, 83 Prozent bewerteten die Interaktion mit Pflege und Team als mäßig oder sehr nützlich.
-
-Research Square · Preprint · veröffentlicht 16.12.2026
-Im Archiv: https://nursing-ai.org/artikel/07i2u6h1w9.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>When a co-scientist is an idiot</title><link>https://doi.org/10.13169/prometheus.41.4.0001</link><guid isPermaLink="true">https://doi.org/10.13169/prometheus.41.4.0001</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>In einem kritischen Kommentar beschreibt Stuart Macdonald seinen Test des KI-Werkzeugs Academia Co-scientist: Drei von vier ihm zugeordneten Publikationen stammten von einem Namensvetter, sein tatsächlicher Artikel wurde inhaltlich falsch eingeordnet. Er folgert, dass ausgefeilte Datenverarbeitung ohne Fachwissen wenig nützt, und lehnt die Bezeichnung des Systems als „Co-Wissenschaftler“ ab.
-
-Prometheus · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0wgezqv1bq.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Self-reported AI knowledge, exposure, and attitudes among nurses in UAE public healthcare settings: A cross-sectional survey</title><link>https://doi.org/10.1016/j.chbah.2026.100446</link><guid isPermaLink="true">https://doi.org/10.1016/j.chbah.2026.100446</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Befragt wurden 578 Pflegepersonen im öffentlichen Gesundheitswesen der Vereinigten Arabischen Emirate. 82,0 % hatten von KI im Gesundheitswesen gehört, aber nur 35,6 % eine Schulung erhalten; 84,4 % hielten KI für klinisch nützlich, 38,6 % würden sie immer für Entscheidungen nutzen. Empfohlen wird praxisnahe KI-Bildung mit Fokus auf kritischer Bewertung und professionellem Urteil; die Gelegenheitsstichprobe schränkt die Verallgemeinerbarkeit ein.
-
-Computers in Human Behavior: Artificial Humans · Studie · veröffentlicht 16.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1lkulhy1sq.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Groundworkers: a composable architecture for vocabulary reasoning in OMOP</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370732v1?rss=1
+JMIR AI · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0deud4p1uk.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Cross-Institutional Validation of Type 2 Diabetes Risk Models: Evaluating Local Feature Attribution Stability and Demographic Subgroup Calibration Across Two Clinical Cohorts</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1?rss=1
 </link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370732v1?rss=1
-</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Preprint (nicht begutachtet): Groundworkers ist eine Open-Source-Architektur, die Konzeptsuche, Mapping und Prüfung von Terminologien im OMOP-Ökosystem für Software und KI-Agenten bereitstellt. In der Überprüfung stimmten alle 6.835 Vergleiche über 977 Konzepte mit unabhängigen SQL-Abfragen überein, die Vektorsuche erreichte offline 98,85 Prozent Übereinstimmung bei den Top-10-Treffern. Zentrale Funktionen funktionieren auch ohne Sprach- oder Embedding-Modelle.
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370920v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Forschende prüften Risikomodelle für Typ-2-Diabetes in zwei Kohorten mit insgesamt 2.768 Erwachsenen, darunter eine Klinikkohorte aus Frankfurt zur externen Validierung. Die Modelle trennten dort gut (AUROC rund 0,85) und die Erklärungen blieben stabil, die Kalibrierung verschob sich jedoch deutlich. Ohne Anpassung waren die Wahrscheinlichkeiten bei Älteren ab 50 Jahren und Menschen mit Adipositas besonders verzerrt; das Verfahren CORAL verringerte den Kalibrierungsfehler ohne Zielwerte.
 
-medRxiv · Preprint · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0d9ulmt09k.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Design and evaluation of a Socratic GPT to support clinical reasoning in nursing simulation debriefing.</title><link>https://pubmed.ncbi.nlm.nih.gov/43217275/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43217275/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Ein Socratic GPT, das mit sokratischen Fragen und ISBAR-Struktur durch die Nachbesprechung von Simulationen führt, wurde mit 52 Pflegestudierenden im zweiten Jahr an einer Universität erprobt. Die Gruppe mit KI-Unterstützung erzielte bessere OSCE-Ergebnisse als die Gruppe mit Lehrenden, beim selbst eingeschätzten klinischen Denken gab es keinen Unterschied. Die Autor:innen sehen darin vorläufige Hinweise und fordern größere Studien.
-
-Digital Health · Studie · veröffentlicht 04.11.2026
-Im Archiv: https://nursing-ai.org/artikel/1qxt2e61eh.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Replacing a missing week can improve staffing averages and obscure weekend differences</title><link>https://doi.org/10.5281/zenodo.25344229</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25344229</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Preprint (nicht begutachtet): Anhand simulierter Lücken in Pflegedaten wird geprüft, ob das Ersetzen einer fehlenden Woche Quartalswerte und Wochenendvergleiche erhält. Laut Titel kann ein solcher Ersatz die Durchschnittswerte zur Personalbesetzung verbessern und Unterschiede am Wochenende verdecken.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0xpvxlx1e1.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ Abstract Supplement: Dementia Care and Psychosocial Factors.</title><link>https://pubmed.ncbi.nlm.nih.gov/43211053/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43211053/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Eine Evidenzsynthese aus 14 Quellen, darunter Leitlinien, Expert:innenkonsens und Metaanalysen, empfiehlt kognitives Training für Menschen mit leichter bis mittelschwerer Demenz. Als wirksam gelten individuell angepasste Programme mit mindestens 30 Minuten pro Einheit, mindestens dreimal pro Woche und insgesamt mindestens 20 Stunden. KI-gestütztes Training wird als vielversprechend für personalisierte Ansätze beschrieben, Pflegepersonen sind Teil der vorgeschlagenen multiprofessionellen Trainingszentren.
-
-Alzheimer's &amp; Dementia · Studie · veröffentlicht 01.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1irksnu192.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ Predictors of Therapy Intensity in Skilled Nursing Facilities After Medicare Payment Reform and During The COVID-19 Pandemic: A Machine Learning Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43209097/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43209097/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Mittels maschinellen Lernens wurden über 1,66 Millionen Aufenthalte in 14.817 US-amerikanischen Pflegeeinrichtungen nach der Medicare-Vergütungsreform PDPM und während der COVID-19-Pandemie analysiert. Neben dem Bedarf der Patient:innen sagten auch Merkmale der Einrichtungen, etwa der Anteil an Medicare- und Medicaid-Versicherten, sowie die Pandemie die Therapieintensität voraus. Auf Unterschiede zwischen Einrichtungen entfielen 22 % der Gesamtvarianz.
-
-Physical Therapy · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0v3x8wr085.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ KI-Bewegungsanalyse für Pflege, Medizin, Therapie | LINDERA</title><link>https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</link><guid isPermaLink="true">https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><description>Das Berliner Unternehmen LINDERA stellt seine Computer-Vision-KI vor, die aus einem 30 bis 40 Sekunden langen Smartphone-Video Gang- und Mobilitätsparameter misst, ohne Sensoren oder Marker. Laut Firmenangaben ist die Mobilitätsanalyse ein Medizinprodukt der Klasse I und wird in vier Ländern mit über 15.000 Analysen pro Monat in Pflege, Medizin und Therapie eingesetzt.
-
-Lindera – Blog · Firmen-News · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0lecakf1yn.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ Effect of an AI Scribe on Nursing Productivity in Telephone and Chat-Based Primary Care: A Randomized Crossover Study</title><link>https://doi.org/10.64898/2026.12.17.26370621</link><guid isPermaLink="true">https://doi.org/10.64898/2026.12.17.26370621</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><description>Preprint (nicht begutachtet): In einer randomisierten Crossover-Studie mit 29 Pflegepersonen in telefonischer und chatbasierter Primärversorgung wurde ein KI-Dokumentationsassistent getestet. Mit KI stieg die Zahl der Kontakte um 0,77 pro Arbeitstag, der Effekt zeigte sich aber nur bei Telefonberatungen (plus 1,60), nicht im Chat. Die Unterschiede zwischen einzelnen Pflegepersonen waren erheblich.
-
-medRxiv · Preprint · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1sh74p616x.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ The Integrity of Realization: Artificial Intelligence and the Preservation of Purpose Through Action</title><link>https://doi.org/10.5281/zenodo.25348950</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25348950</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Preprint (nicht begutachtet): Ein philosophischer Beitrag argumentiert, dass KI ein Ziel erreichen und dabei den eigentlichen Zweck einer Tätigkeit verfehlen kann, und unterscheidet sieben Dimensionen dieses Zwecks. Als Beispiel dient eine Berechnung, die in der Krankenhausapotheke automatisiert werden darf, für Pflegestudierende aber dem Kompetenzaufbau dient. Gleiche Ergebnisse bedeuten demnach nicht gleiche Leistungen.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/18rpeyg05z.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ Artificial Intelligence Applications for Psychosocial Support and Psychological Outcomes in Oncology: A Scoping Review</title><link>https://doi.org/10.31662/jmaj.2026-0378</link><guid isPermaLink="true">https://doi.org/10.31662/jmaj.2026-0378</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Sieben Studien zu KI in der psychosozialen Onkologie hat ein Scoping Review erfasst, von Unterstützungstools für Patient:innen bis zur Modellierung pflegerischer Interventionen. Eine randomisierte Studie fand nach ChatGPT-gestützter Beratung kurzfristig niedrigere Angst- und Depressionswerte. Insgesamt ist ein direkter Nutzen kaum belegt, KI-Tools gelten derzeit höchstens als Ergänzung in professionell begleiteter Versorgung.
-
-JMA Journal · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/00ujjxk1c8.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ Sleep staging from smartphone audio: the Sleep Cycle algorithm against at-home polysomnography in a community and clinical sample</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1?rss=1
+medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1jbhfmz1hs.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Evidence-Aware Grace Periods for Smartwatch-Based Out-of-Hospital Cardiac Arrest Detection</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370874v1?rss=1
 </link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1?rss=1
-</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><description>Preprint (nicht begutachtet): Der Sleep-Cycle-Algorithmus, der Schlafphasen allein aus Smartphone-Audio bestimmt, wurde bei 247 Erwachsenen mit einer Polysomnographie zu Hause verglichen. Die Übereinstimmung über vier Schlafstadien war beträchtlich (Kappa 0,656) und unterschied sich nicht nach Schweregrad der Schlafapnoe. Die Ergebnisse gelten für allein schlafende Personen ohne laute Umgebungsgeräusche.
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370874v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><description>Preprint (nicht begutachtet): Smartwatches könnten einen Herzstillstand außerhalb des Spitals erkennen, Fehlalarme an den Rettungsdienst sind aber ein Hindernis. Ein Forschungsteam schlägt eine Karenzzeit vor, die sich an Sensordaten und am Ausbleiben einer Reaktion der Träger:innen orientiert, statt fix zu sein. In Daten von 60 Teilnehmenden mit simulierten Ereignissen gab es 43 bis 81 Prozent weniger Fehlalarme ohne signifikant geringere Sensitivität; eine prospektive Prüfung mit echten Alarmen steht noch aus.
 
-medRxiv · Preprint · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1oasqvz0ps.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
+medRxiv · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0h2glw11vu.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Large language model priors guide patient selection and phase III trial decisions</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): PRIMER nutzt große Sprachmodelle, um Studienprotokolle zu lesen und Hypothesen zur Patient:innenauswahl für Phase-III-Studien zu prüfen; ein bayesianisches Design empfiehlt dann Abbruch, Anreicherung oder breiten Einschluss. In einem Benchmark mit 13 Programmen stieg der Anteil erfolgreicher Bestätigungsstudien von rund 28 auf etwa 39 bis 40 Prozent. Für 207 laufende Phase-III-Studien wurden Vorhersagen vorab festgelegt.
+
+medRxiv · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0w4u2lw10y.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Benchmarking Agentic AI for Clinico-Genomic Data Analysis</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Mit „ChatBPC“ liegt ein Benchmark vor, der KI-Agenten bei klinisch-genomischen Analysen in der Krebsforschung prüft: 205 Fragen zu sechs Kohorten mit 7.397 Patient:innen, getestet an zehn Modellen. Vollständig formulierte Analysen erledigten die meisten Modelle zuverlässig, unklare Forschungsfragen erkannten sie deutlich seltener. Lücken im statistischen Analyseplan wurden bei allen Modellen am häufigsten übersehen.
+
+medRxiv · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/13tv2tp0kj.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Artificial intelligence emerges as a flashpoint in Kaiser nurses’ 2-day walkout over contract - Local News Matters</title><link>https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFo1M056OVhPeWdUNzlQQ1NjODlHSnAwZm9RTGltVHBWNGVmc0FQeUp1RkR6bmNYRVVrdVdjY1E4NGlUYUJ1cmh0cU1qeHRndFRkdl9HdG11bFExRjBoUk0tX1d6QVZHTHJ5cWYtbUNrNnhrZ0kzenpzRnlWdEhXdG5SbHdaQmtBbEVvYlJZaTFoVThZMWs2UTJTU0FiZEZnQV9tRjlZTkdmbUJvM21IRkhUWUUwS0RuSmVfWjdocjJ5d2p0M3ZyNE5mYTBCQQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMizgFBVV95cUxNOFo1M056OVhPeWdUNzlQQ1NjODlHSnAwZm9RTGltVHBWNGVmc0FQeUp1RkR6bmNYRVVrdVdjY1E4NGlUYUJ1cmh0cU1qeHRndFRkdl9HdG11bFExRjBoUk0tX1d6QVZHTHJ5cWYtbUNrNnhrZ0kzenpzRnlWdEhXdG5SbHdaQmtBbEVvYlJZaTFoVThZMWs2UTJTU0FiZEZnQV9tRjlZTkdmbUJvM21IRkhUWUUwS0RuSmVfWjdocjJ5d2p0M3ZyNE5mYTBCQQ?oc=5</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Laut Local News Matters ist Künstliche Intelligenz ein Streitpunkt beim zweitägigen Streik von Pflegepersonen bei Kaiser rund um ihren Vertrag.
+
+Google News EN – nursing artificial intelligence · Bericht · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1jubi020e7.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>Künstliche Intelligenz: Tausende Pflegekräfte in Kalifornien streiken wegen KI-Einsatzes - Handelsblatt</title><link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNVU1SmNvd2M5NXhjZTBfVU45c2FGWmVzWE9sSzc0SkkxN1RadS14NFg5dG50Sk42c2JsR2x4MDQ3eUpxYnhESUd6anRGODBpVUVHYmpvQnpjcl95Rzd2bmFHeUZjRDR4TFpKQUZJclZCUThVekhVaUdaLVlxMmVLN0VwakxCU1FUUktfY3VJLUR3d1JaLVlvMTRZTE5nc0R1ZTNXWnEyc0JqVHYzSWoxN2w2dGZrSHJNNC1uR3hadW5HWk05RmIzcXpnTVRudGl1UDVWQ3VhSXN2b1kw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNVU1SmNvd2M5NXhjZTBfVU45c2FGWmVzWE9sSzc0SkkxN1RadS14NFg5dG50Sk42c2JsR2x4MDQ3eUpxYnhESUd6anRGODBpVUVHYmpvQnpjcl95Rzd2bmFHeUZjRDR4TFpKQUZJclZCUThVekhVaUdaLVlxMmVLN0VwakxCU1FUUktfY3VJLUR3d1JaLVlvMTRZTE5nc0R1ZTNXWnEyc0JqVHYzSWoxN2w2dGZrSHJNNC1uR3hadW5HWk05RmIzcXpnTVRudGl1UDVWQ3VhSXN2b1kw?oc=5</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Das Handelsblatt berichtet, dass in Kalifornien Tausende Pflegekräfte wegen des Einsatzes von KI streiken.
+
+Google News AT – KI Pflege · Bericht · veröffentlicht 22.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1mn5jfa00k.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Clinician engagement modifies effectiveness of AI-enabled ECG screening</title><link>https://www.nature.com/articles/s41746-026-03271-4</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03271-4</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Der Beitrag in npj Digital Medicine befasst sich laut Titel damit, dass das Engagement der Kliniker:innen die Wirksamkeit eines KI-gestützten EKG-Screenings beeinflusst. Weitere Details liegen nicht vor.
+
+npj Digital Medicine · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1t1uh6f169.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ AI-based X-ray diagnostics in the emergency orthopedic department – the work process and decision-making of the treating nurse</title><link>https://doi.org/10.7146/akut.173363</link><guid isPermaLink="true">https://doi.org/10.7146/akut.173363</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Seit 2023 können eigenständig arbeitende Pflegepersonen in der orthopädischen Notaufnahme der Region Nordjütland Frakturen auf Röntgenbildern mit KI-Unterstützung beurteilen, statt Ärzt:innen beizuziehen. Drei Interviews zeigen: Erfahrene Pflegepersonen entscheiden mit KI selbstständiger, weniger erfahrene halten weiterhin Rücksprache. Die Autor:innen empfehlen praxisnahe KI-Schulungen sowie klare Regeln zu Verantwortung und Ethik.
+
+Dansk Tidsskrift for Akutmedicin · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1iiv1ut0ze.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Who Answers When the Model Is Wrong? Accountability in Cancer-Centre Staff Accounts of Clinical Artificial Intelligence: A Secondary Qualitative Analysis</title><link>https://doi.org/10.3390/healthcare14244460</link><guid isPermaLink="true">https://doi.org/10.3390/healthcare14244460</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einer Sekundäranalyse von 21 Interviews mit Ärzt:innen, Pflegepersonen, Management und Technik eines Krebszentrums in Victoria, Australien, ging es um die Verantwortung bei KI-gestützten Entscheidungen. Fast alle (19 von 21) erwarteten, dass ein Mensch die KI-Ausgabe prüft, nur 4 sprachen Verantwortung für KI-bedingte Schäden an, und niemand kannte ein Verfahren für Uneinigkeit zwischen Klinik und KI. Ein Sprachmodell überschätzte interpretative Codes im Vergleich zu menschlichen Codierenden deutlich.
+
+Healthcare · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1tkfitq1et.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Artificial intelligence in emergency nursing: A national survey of Canadian nurses on needs and potential</title><link>https://doi.org/10.29173/cjen522</link><guid isPermaLink="true">https://doi.org/10.29173/cjen522</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><description>Eine landesweite Online-Befragung kanadischer Notfallpflegepersonen (147 vollständige Antworten, August bis Oktober 2024) erhob, wo KI ihre Arbeit am meisten entlasten könnte. Dokumentation und Triage lagen an der Spitze. 51,7 % erwarten einen mäßigen bis sehr großen Einfluss von KI auf die Notaufnahme, 48,3 % einen geringen oder keinen.
+
+Canadian Journal of Emergency Nursing · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1mu1ndk05t.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ A mixed-methods evaluation of six large language model outputs and six gynecologic oncology nurses’ responses to patient-informed discharge-readiness questions after cervical cancer surgery</title><link>https://doi.org/10.21203/rs.3.rs-11705366/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11705366/v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): An einem chinesischen Krebszentrum wurden Antworten von sechs Sprachmodellen und sechs gynäkoonkologischen Pflegepersonen auf 54 Patient:innenfragen zur Entlassung nach Zervixkarzinom-Operation verglichen. Bei Sicherheit und klinischer Genauigkeit zeigten sich keine signifikanten Unterschiede, die Pflegeantworten waren lesbarer, die Modelle schnitten bei Informationsqualität besser ab, lieferten aber teils falsche Beruhigung und unsichere Ratschläge. Die Autor:innen sehen Sprachmodelle nur als beaufsichtigte Ergänzung, nicht als Ersatz für pflegerische Beratung.
+
+Research Square · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1i50r5g00m.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Towards improved management of multimorbidity: Bayesian clustering of health record data using an informed prior</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370832v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.18.26370832v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Preprint (nicht begutachtet): Forschende entwickelten ein bayesianisches Netzwerk, das bekannte Multimorbiditäts-Cluster als schwaches Vorwissen einbezieht und an lokale Daten anpasst. Angewendet auf 415.049 Datensätze von 35.718 erwachsenen Patient:innen lieferte es reproduzierbare, interpretierbare Cluster, die auch bei kleinen Stichproben stabil blieben. Das sehen die Autor:innen als ersten Schritt zu besser abgestimmter Versorgung multimorbider Menschen.
+
+medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0iw7p6n1xr.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
+</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Mit Sprachmodellen wurden aus klinischen Notizen von 4158 Patient:innen fünf soziale Belastungsfaktoren wie Wohnungsunsicherheit oder soziale Isolation extrahiert. Zwei Ensemble-Ansätze erreichten 95,4 % bzw. 96,9 % Genauigkeit, waren aber dem Einzelmodell GPT-5.2 (97,0 %) nicht überlegen. Die hohe Genauigkeit verdeckte Schwierigkeiten beim Erkennen seltener positiver Befunde.
+
+medRxiv · Preprint · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0wuljp90je.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Experiences of nursing educators using large language models in nursing education: A descriptive phenomenological study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43222943/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43222943/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In halbstrukturierten Interviews schilderten 18 Pflegepädagog:innen ihre Erfahrungen mit großen Sprachmodellen im Unterricht. Sie schätzen die Modelle bei der Unterrichtsvorbereitung und beim Erstellen von Lernmaterialien. Menschliche Zuwendung, professionelles Urteilsvermögen und Wertevermittlung können die Modelle aus ihrer Sicht aber nicht ersetzen. Die Befragten wünschen sich institutionelle Leitlinien, Datenschutzregeln und gezielte Weiterbildung.
+
+Nurse education today · Studie · veröffentlicht 17.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1lnd2nu1lk.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ From Competency Mapping to Competency Evidence: An Architecture for Practice Readiness in Nursing and Health Professions Education.</title><link>https://pubmed.ncbi.nlm.nih.gov/43220080/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43220080/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Vorgestellt wird ein vierschichtiges Infrastrukturmodell, das Kompetenznachweise in der kompetenzbasierten Ausbildung strukturiert und über die Zeit nutzbar machen soll. In einer ersten Machbarkeitsprüfung wurden 20 Nachweisfelder 8 Prüfungen in 2 Nurse-Practitioner-Kursen zugeordnet. Alle Felder ließen sich in bestehende Strukturen einordnen, 16 davon könnten automatisch befüllt werden. Das Modell soll eine Grundlage für Lernanalysen und KI-gestützte Entscheidungsunterstützung bieten.
+
+Nurse Educator · Studie · veröffentlicht 21.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0mmhldq13s.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ The Impact of Artificial Intelligence Anxiety on Nurses' Attitudes Toward AI and AI Readiness: A Cross-Sectional Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43218939/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43218939/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Eine Querschnittserhebung unter 14.138 Pflegepersonen in China untersuchte, wie KI-Angst, Einstellungen zu KI und KI-Bereitschaft zusammenhängen. Die Einstellungen vermittelten den Zusammenhang teilweise: Der indirekte Pfad über die Einstellungen war positiv, der bereinigte direkte Effekt der Angst auf die Bereitschaft dagegen negativ. Die Autor:innen empfehlen dem Pflegemanagement, nicht nur technisch zu schulen, sondern gezielt an den Einstellungen anzusetzen.
+
+Journal of Nursing Management · Studie · veröffentlicht 01.01.2026
+Im Archiv: https://nursing-ai.org/artikel/16iwdkg113.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ การประเมินความต้องการจำเป็นของผู้มีส่วนได้ส่วนเสียเพื่อพัฒนาคุณลักษณะบัณฑิตที่พึงประสงค์ สำหรับการพัฒนาหลักสูตรพยาบาลศาสตรบัณฑิต (ฉบับปรับปรุง พ.ศ. 2569) คณะพยาบาลศาสตร์เกื้อการุณย์ มหาวิทยาลัยนวมินทราธิราช</title><link>https://openalex.org/works/W7253791727</link><guid isPermaLink="true">https://openalex.org/works/W7253791727</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><description>Für die Überarbeitung eines Bachelorstudiums Pflege an der Kuakarun Faculty of Nursing der Navamindradhiraj University in Thailand wurden 480 Stakeholder online befragt. Am dringendsten ist der Bedarf beim Wissen, gefolgt von allgemeinen und fachspezifischen Fähigkeiten. Innerhalb der Kompetenzbereiche liegen Wissen über Patient:innenrechte und Informationstechnologie sowie Kompetenzen im Umgang mit digitalen Werkzeugen und KI vorne.
+
+JOURNAL OF THE POLICE NURSES AND HEALTH SCIENCE · Studie · veröffentlicht 19.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0don1jf1ks.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Job demands or job resources? The dual role of artificial intelligence applications in the operating room on nurses' burnout: a scoping review based on the Job Demands-Resources model</title><link>https://openalex.org/works/W7253788952</link><guid isPermaLink="true">https://openalex.org/works/W7253788952</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Das Protokoll beschreibt ein geplantes Scoping Review auf Basis des Job-Demands-Resources-Modells. Es soll erfassen, welche neuen Belastungen und welche Entlastungen KI und robotergestützte Chirurgie für OP-Pflegepersonen mit sich bringen. Untersucht wird auch, wie sich das auf mentale Beanspruchung, Technostress, KI-Angst und Burnout auswirkt. Vorgesehen ist eine narrative Synthese ohne Metaanalyse.
+
+OSF Preprints (OSF Preprints) · Preprint · veröffentlicht 19.12.2026
+Im Archiv: https://nursing-ai.org/artikel/098rtq3171.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+<item><title>★ Thousands of Kaiser nurses across California begin 48-hour strike over AI concerns - ABC News - Breaking News, Latest News and Videos</title><link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3FPTEh0a3FhczRfRlBNZndWTHhKc29QaFdJd3JER3o0TzR0Q2ZMMHdwZXRGZWQ1THBONnpsS1NVVmtYNFFGblpxOXlITk5kSWUyOFpmMzREa0pxdjg1MHNmaGxrYS1LM2tLZVoyX1ptdXQtZklmTWxPLVhYU0xXcTkzd2ZQMXpBRmVobDdlanRvdTFZdnA4UHZ4YWFrYUczZENTbHdfU1BhQdIBrwFBVV95cUxNc19uMGwzMTBRMVpHMDQ2ZmtjZjlEdlBaMnJadEJGbHVrelpmeGs1bF9QNTA2RXVBVTMyNVRQc1lzbzI4Y0J0WUE3NkFxek81SUM5a3hQeW16bkNWemRycWM0eU9NRVVya2l2RzMwcDZkWktjclAwTjB3SE5IYy1oS3I3ZUdQVG5DVkNvWFhmYXVHLW5RZG80cFlPZWpQXzNhdHlpVVg5d21ZQk9HeWxJ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa3FPTEh0a3FhczRfRlBNZndWTHhKc29QaFdJd3JER3o0TzR0Q2ZMMHdwZXRGZWQ1THBONnpsS1NVVmtYNFFGblpxOXlITk5kSWUyOFpmMzREa0pxdjg1MHNmaGxrYS1LM2tLZVoyX1ptdXQtZklmTWxPLVhYU0xXcTkzd2ZQMXpBRmVobDdlanRvdTFZdnA4UHZ4YWFrYUczZENTbHdfU1BhQdIBrwFBVV95cUxNc19uMGwzMTBRMVpHMDQ2ZmtjZjlEdlBaMnJadEJGbHVrelpmeGs1bF9QNTA2RXVBVTMyNVRQc1lzbzI4Y0J0WUE3NkFxek81SUM5a3hQeW16bkNWemRycWM0eU9NRVVya2l2RzMwcDZkWktjclAwTjB3SE5IYy1oS3I3ZUdQVG5DVkNvWFhmYXVHLW5RZG80cFlPZWpQXzNhdHlpVVg5d21ZQk9HeWxJ?oc=5</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Weitere Themen</category><description>Laut ABC News sind Tausende Pflegepersonen von Kaiser in ganz Kalifornien in einen 48-stündigen Streik getreten. Anlass sind Bedenken gegenüber dem Einsatz künstlicher Intelligenz.
+
+Google News EN – nursing artificial intelligence · Bericht · veröffentlicht 22.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1hnh8bu09l.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 </channel></rss>
