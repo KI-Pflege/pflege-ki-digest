@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest · Politik, Finanzierung &amp; Organisation</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-politik-finanzierung-organisation.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Politik, Finanzierung &amp; Organisation. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>The Marginal Value of Previous Hospitalization Records for Predicting Intensive Care Unit Stay Outcomes of Adult Patients: Ablation Study Using Transformer Models of Medical Record Timeseries</title><link>https://ai.jmir.org/2026/1/e108174</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108174</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Mit dem Modell TransEHR2 und 10.385 Zeitreihen aus dem MIMIC-IV-Datensatz wurde geprüft, ob frühere Krankenhausaufenthalte Vorhersagen für Intensivpatient:innen verbessern. Für Sterblichkeit und Aufenthaltsdauer brachten historische Daten keinen Zusatznutzen. Frühere Entlassungsberichte und Diagnosebeschreibungen verbesserten jedoch die Vorhersage der Entlassungsdiagnosen, etwa auf eine Micro-AUPRC von 0,671.
+
+JMIR AI · Studie · veröffentlicht 23.12.2026
+Im Archiv: https://nursing-ai.org/artikel/01s57ba1l4.html
+Im Digest: https://nursing-ai.org/digest/2026-12-25.html</description></item>
 <item><title>Lenora Health Raises $7.5 Million Led by Edison Partners | Smirk Health Raises $12 Million</title><link>https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Lenora Health hat 7,5 Millionen Dollar unter Führung von Edison Partners eingesammelt, um mittelgroßen Unternehmen KI-gestützte, ärztlich geleitete Gesundheitsversorgung im eigenen Haus zu ermöglichen. Smirk Health erhielt 12 Millionen Dollar.
 
 Healthcare IT Today · Firmen-News · veröffentlicht 21.12.2026
@@ -149,10 +154,5 @@ Im Digest: https://nursing-ai.org/digest/2026-12-07.html</description></item>
 
 Google News CH – KI Pflege · Firmen-News · veröffentlicht 04.12.2026
 Im Archiv: https://nursing-ai.org/artikel/1iz18xb0fg.html
-Im Digest: https://nursing-ai.org/digest/2026-12-07.html</description></item>
-<item><title>★ Implementation of Digital Medicines Optimization Interventions for Older Adults With Polypharmacy: Realist Synthesis of What Works, for Whom, and Under What Circumstances</title><link>https://aging.jmir.org/2026/1/e97743</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e97743</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Wann gelingt die Einführung digitaler und KI-gestützter Medikationsoptimierung bei älteren Menschen mit Polypharmazie? Eine realistische Synthese von 23 Studien nennt Integration in Arbeitsabläufe, umsetzbare Empfehlungen, multiprofessionelle Überprüfung, menschliche Aufsicht und erklärbare Systeme als förderlich. Störungen im Ablauf, Alarmmüdigkeit, fehlende organisatorische Unterstützung und mangelnde Transparenz bremsen dagegen die Akzeptanz beim Fachpersonal.
-
-JMIR Aging · Studie · veröffentlicht 04.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0t1h57f00e.html
 Im Digest: https://nursing-ai.org/digest/2026-12-07.html</description></item>
 </channel></rss>

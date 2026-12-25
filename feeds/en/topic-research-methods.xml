@@ -4,7 +4,32 @@
 <title>Pflege-KI-Digest (English) · Research &amp; methods</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-research-methods.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Research &amp; methods. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>A No–Fine-Tuning Open-Weight Language Model Framework for Anatomy-Based Classification of Prenatal Ultrasound Anomaly Reports: 5-fold Internal and External Validation</title><link>https://medinform.jmir.org/2026/1/e106942</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e106942</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Researchers at two centers tested open language models without task-specific fine-tuning on classifying 504 Chinese findings excerpts from prenatal ultrasound reports into 12 anatomical categories and three levels of certainty. With similarity-based RAG, the best configurations reached joint F scores of 0.957 internally and 0.981 externally. Even the smaller Qwen3.5-9B delivered good results without examples, and RAG improved it further.
+
+JMIR Medical Informatics · Study · International · published 23 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0ke284s1iu.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Frailty and Integration: A Narrative Review of Geriatric Oncology Nursing in the Era of Global Aging.</title><link>https://pubmed.ncbi.nlm.nih.gov/43236648/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43236648/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review summarizes literature from 2021 to 2026 on geriatric oncology nursing, including frailty assessment, palliative care, digital health and AI. Care guided by comprehensive geriatric assessment was associated with lower chemotherapy toxicity, but a benefit for overall survival or quality of life could not be demonstrated. Digital health and AI are considered promising but require careful evaluation and ethical frameworks.
+
+Cancer Management and Research · Study · International · published 19 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1tgttgv0pq.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ When Consistency Stops Tracking Correctness: A Predeployment Evaluation of Large Language Models on a National Nursing Licensing Examination.</title><link>https://pubmed.ncbi.nlm.nih.gov/43234019/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43234019/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>Three commercial language models each answered 90 questions from the Japanese national nursing licensing examination 30 times, for a total of 29,700 answers. Accuracy ranged from 0.93 to 0.98, but every model consistently gave the same wrong answer to some questions. Consistent answers are therefore not automatically correct: consistency can complement testing against reference answers and human oversight, but not replace them.
+
+Applied Clinical Informatics · Study · International · published 23 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1uxhj3d1b3.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Artificial intelligence ethics in nursing education: A scoping review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43233526/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43233526/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>How is AI ethics addressed in nursing education? A scoping review of 45 studies from 2018 to 2025 shows that they mostly concern nursing students and generative AI. The most frequently addressed topic is academic integrity and plagiarism (16 studies, 35.6%). Only six studies (13.3%) actually implemented an educational intervention, and the authors recommend taking cognitive, emotional and institutional factors into account.
+
+Nurse Education Today · Study · International · published 22 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0924j330jn.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ A Scoping Review on Ambient Artificial Intelligence Systems for Clinical Documentation across Clinicians and Care Settings.</title><link>https://pubmed.ncbi.nlm.nih.gov/43234021/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43234021/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Research &amp; methods</category><description>A scoping review analyzed 15 studies on ambient AI systems for clinical documentation, mostly on DAX and Abridge. They were used by physicians and other health professionals in outpatient care; not a single study examined registered nurses as users. All evaluations lasted 12 months at most. The authors propose four evaluation domains and call for nursing to be included in the future.
+
+Applied Clinical Informatics · Study · International · published 23 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0bqkv2o0gz.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>A systematic scoping review and maturity framework for digital twins in the intensive care unit</title><link>https://www.nature.com/articles/s41746-026-03646-7</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03646-7</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>According to its title, the article in npj Digital Medicine offers a systematic scoping review of digital twins in the intensive care unit and a maturity framework for them. No further information is available.
 
 npj Digital Medicine · Study · International · published 22 Dec 2026
@@ -145,30 +170,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 OpenAlex – KI + Pflege · Preprint · International · published 16 Dec 2026
 In the archive: https://nursing-ai.org/en/article/0qm12521c7.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ A domain-specific large language model for evidence-based nursing: development and multi-method evaluation of EviNurse.</title><link>https://pubmed.ncbi.nlm.nih.gov/43206472/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43206472/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>A research team developed EviNurse, a language model specialized in evidence-based nursing and built on Qwen3-32B. It was fine-tuned with the custom-built dataset NursData and combined with an evidence search. On 3438 multiple-choice questions it reached 91.45% accuracy, ranking second. In expert ratings it performed significantly better than general models, and 316 nurses from across mainland China rated its usability positively.
-
-npj Digital Medicine · Study · International · published 9 Sept 2026
-In the archive: https://nursing-ai.org/en/article/0g5buix0n4.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Nursing care technologies to promote surgical patient safety: a scoping review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43197931/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43197931/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>The study examines technologies for promoting patient safety in nursing during surgical procedures. More than half of the publications examined deal with technologies in the field of nursing.
-
-Revista da Escola de Enfermagem da USP · Study · International · published 14 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0qv3o301yo.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Explainable machine learning for identifying dyspnea-related clinical profiles in patients with lung cancer: a retrospective study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43194936/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43194936/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>The study examines the identification of patients with lung cancer-related dyspnea using machine learning. The artificial neural network showed the highest predictive accuracy, but requires further external and prospective validation.
-
-Frontiers in Physiology · Study · International · published 1 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1kf8bja1gz.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Large Language Models in Qualitative Research: A Systematic Review</title><link>https://pubmed.ncbi.nlm.nih.gov/43185231/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43185231/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>The study examines the use of large language models in qualitative research. It shows that these models are used mainly in iterative processes with human involvement and show efficiency advantages in half of the cases.
-
-JAMA Network Open · Study · International · published 1 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0lqd19w11j.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Risk prediction models for nurses’ compassion fatigue: a systematic review and meta-analysis</title><link>https://doi.org/10.1186/s12912-026-05734-1</link><guid isPermaLink="true">https://doi.org/10.1186/s12912-026-05734-1</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>The study examines the effectiveness of models for predicting compassion fatigue in nurses. It analyses the characteristics and limitations of existing models in order to create a scientific basis for selecting and developing suitable assessment instruments for practice.
-
-BMC Nursing · Study · International · published 15 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1p6gkbm0yq.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest (English) · Policy, funding &amp; organisation</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-policy-funding-organisation.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Policy, funding &amp; organisation. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>The Marginal Value of Previous Hospitalization Records for Predicting Intensive Care Unit Stay Outcomes of Adult Patients: Ablation Study Using Transformer Models of Medical Record Timeseries</title><link>https://ai.jmir.org/2026/1/e108174</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108174</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>Using the TransEHR2 model and 10,385 time series from the MIMIC-IV dataset, the researchers tested whether previous hospital stays improve predictions for intensive care patients. For mortality and length of stay, historical data brought no added benefit. However, previous discharge reports and diagnosis descriptions improved the prediction of discharge diagnoses, for example to a micro-AUPRC of 0.671.
+
+JMIR AI · Study · International · published 23 Dec 2026
+In the archive: https://nursing-ai.org/en/article/01s57ba1l4.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Lenora Health Raises $7.5 Million Led by Edison Partners | Smirk Health Raises $12 Million</title><link>https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>Lenora Health has raised 7.5 million dollars led by Edison Partners to enable mid-sized companies to offer AI-supported, physician-led health care in-house. Smirk Health received 12 million dollars.
 
 Healthcare IT Today · Company news · International · published 21 Dec 2026
@@ -149,10 +154,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Google News CH – KI Pflege · Company news · International · published 4 Dec 2026
 In the archive: https://nursing-ai.org/en/article/1iz18xb0fg.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Implementation of Digital Medicines Optimization Interventions for Older Adults With Polypharmacy: Realist Synthesis of What Works, for Whom, and Under What Circumstances</title><link>https://aging.jmir.org/2026/1/e97743</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e97743</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Policy, funding &amp; organisation</category><description>When does the introduction of digital and AI-supported medication optimization succeed for older people with polypharmacy? A realist synthesis of 23 studies names integration into workflows, actionable recommendations, multiprofessional review, human oversight and explainable systems as helpful. Workflow disruptions, alert fatigue, lack of organizational support and insufficient transparency, in contrast, hinder acceptance among staff.
-
-JMIR Aging · Study · International · published 4 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0t1h57f00e.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>
