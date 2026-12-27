@@ -4,7 +4,22 @@
 <title>Pflege-KI-Digest (English) · Policy, funding &amp; organisation</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-policy-funding-organisation.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Policy, funding &amp; organisation. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>AI: Digital Minister Wildberger calls for deregulation - young people in crafts, care, creative industries - Dr. Windows</title><link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVIWG1YY2ttSW5lT2M5OFhFZWtiWEwzd2VRSHctem94UldpZ2xZQ2pDVkxoNGJhd3lqSEdFY1BFOHNoUE15MzdacGpyQXZ6cGFaVDlxVHJFR25ZTEJvWGNsc3RPTEZSNnJsWkFhdTFydjgxTjUwdGJWN3FWclB1eDlFZmZkNWNoOWYtczJ0M1BQempYUVE5R0x5VmhIZW53ZllPQnhNTmQ1TmVwVjh2cktSdG11WjRzZlQ3ZWFuSDk?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVIWG1YY2ttSW5lT2M5OFhFZWtiWEwzd2VRSHctem94UldpZ2xZQ2pDVkxoNGJhd3lqSEdFY1BFOHNoUE15MzdacGpyQXZ6cGFaVDlxVHJFR25ZTEJvWGNsc3RPTEZSNnJsWkFhdTFydjgxTjUwdGJWN3FWclB1eDlFZmZkNWNoOWYtczJ0M1BQempYUVE5R0x5VmhIZW53ZllPQnhNTmQ1TmVwVjh2cktSdG11WjRzZlQ3ZWFuSDk?oc=5</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>According to the headline, Digital Minister Wildberger calls for deregulation on the topic of AI; it also covers young people in crafts, care and creative industries. No further details can be taken from the text provided.
+
+Google News AT – KI Pflege · Policy/funding · Austria · published 26 Dec 2026
+In the archive: https://nursing-ai.org/en/article/07xpej70sx.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ THE EFFECT OF AI-DRIVEN HUMAN RESOURCE PRACTICES ON EMPLOYEE ENGAGEMENT AND OPERATIONAL EFFICIENCY IN THE HEALTHCARE INDUSTRY</title><link>https://doi.org/10.25258/ijddt.16.79s.166</link><guid isPermaLink="true">https://doi.org/10.25258/ijddt.16.79s.166</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>300 employees, including physicians and nurses, from hospitals in Chennai were surveyed about AI-supported HR measures such as recruitment, shift scheduling and health promotion. All six areas examined were positively associated with employee engagement and operational efficiency; the strongest effects were of AI-supported well-being support on engagement and of AI shift scheduling on efficiency. This is a questionnaire survey that shows associations but not causes.
+
+International Journal of Drug Delivery Technology · Study · International · published 26 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1b4fuu918v.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Toward an Instructional Framework for Epistemic Integrity in Generative AI-Supported Nursing Education: A Case Study</title><link>https://doi.org/10.21009/jtp.v28i3.73395</link><guid isPermaLink="true">https://doi.org/10.21009/jtp.v28i3.73395</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>A qualitative case study with 15 students examined how nursing students in Jambi City, Indonesia, evaluate and adapt outputs of generative AI in a health promotion course. Five dimensions shaped their decisions, including conditional trust and responsibility. From this, the authors derive a preliminary instructional framework that allows teachers to follow source checking and justifications in assignments.
+
+JTP - Jurnal Teknologi Pendidikan · Study · International · published 22 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1ik73d81ku.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>The Marginal Value of Previous Hospitalization Records for Predicting Intensive Care Unit Stay Outcomes of Adult Patients: Ablation Study Using Transformer Models of Medical Record Timeseries</title><link>https://ai.jmir.org/2026/1/e108174</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108174</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>Using the TransEHR2 model and 10,385 time series from the MIMIC-IV dataset, the researchers tested whether previous hospital stays improve predictions for intensive care patients. For mortality and length of stay, historical data brought no added benefit. However, previous discharge reports and diagnosis descriptions improved the prediction of discharge diagnoses, for example to a micro-AUPRC of 0.671.
 
 JMIR AI · Study · International · published 23 Dec 2026
@@ -139,20 +154,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Journal of Nursing Management · Study · International · published 1 Nov 2026
 In the archive: https://nursing-ai.org/en/article/1ylca6i1k1.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Volume-Adaptive Machine Learning Framework for Dynamic Nurse Staffing in Emergency Department Surge Periods</title><link>https://doi.org/10.48550/arxiv.2612.08284</link><guid isPermaLink="true">https://doi.org/10.48550/arxiv.2612.08284</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): A two-stage machine learning model forecasts nurse staffing needs in an emergency department over the long term and the short term during patient surges. In a four-month pilot in a high-volume adult emergency department, the alignment of workload and staffing improved by 34% and hourly staffing costs fell by 162 dollars, without patient throughput getting worse.
-
-arXiv · Preprint · International · published 4 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0hkhaws0yr.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Nursing’s Digital Identity: Leveraging Unique Nurse Identifiers and Artificial Intelligence-Based Tools to Transform Hospital Nurse Staffing Models</title><link>https://doi.org/10.1016/j.mnl.2026.102700</link><guid isPermaLink="true">https://doi.org/10.1016/j.mnl.2026.102700</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>The article in Nurse Leader looks at how unique identifiers for nurses and AI-based tools could change staffing models in hospitals. No further details are available.
-
-Nurse Leader · Study · International · published 1 Aug 2026
-In the archive: https://nursing-ai.org/en/article/1gdzoig04s.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Roger Healthcare secures 30 million dollars for AI nursing care - n24.com.tr</title><link>https://news.google.com/rss/articles/CBMingFBVV95cUxORGZoT0VxM09HUWpxVFNsYkRuTHF5bjR3WkRnMGU1aUloVXRYQmczM19wc2RwdGF3eUZpRlVmMWc5TnRrRGhnNkpIMDJLMGxBYUI2ZFZrb0ZHSnRlSHlDelZWTl9wcnhqVnkyWWctbzJyY05CR3htZkpDTmlKMFdDbXk4NkJtY2UxZWxFZTVZVDdPT2pVcGRVSWNxbXczdw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMingFBVV95cUxORGZoT0VxM09HUWpxVFNsYkRuTHF5bjR3WkRnMGU1aUloVXRYQmczM19wc2RwdGF3eUZpRlVmMWc5TnRrRGhnNkpIMDJLMGxBYUI2ZFZrb0ZHSnRlSHlDelZWTl9wcnhqVnkyWWctbzJyY05CR3htZkpDTmlKMFdDbXk4NkJtY2UxZWxFZTVZVDdPT2pVcGRVSWNxbXczdw?oc=5</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Policy, funding &amp; organisation</category><description>According to a report, the company Roger Healthcare has raised 30 million dollars for AI in nursing care. The source text contains no further information.
-
-Google News CH – KI Pflege · Company news · International · published 4 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1iz18xb0fg.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>
