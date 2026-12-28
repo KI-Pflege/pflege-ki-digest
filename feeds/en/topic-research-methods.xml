@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest (English) · Research &amp; methods</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-research-methods.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Research &amp; methods. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Feasibility and Client Acceptance of Conversational AI for Outbound Scheduling Calls in Home Aged Care: Mixed Methods Service Evaluation</title><link>https://aging.jmir.org/2026/1/e93655</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e93655</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>From August to November 2025, the Australian provider Silverchain trialed AI-driven calls in Western Australia for appointment confirmations, changes and cancellations in home care for older people. Of 570 clients, 86.8 percent remained in the pilot, 74.2 percent of calls delivered the message successfully, and complaints were below 0.5 percent. There were no short-term efficiency gains, and staff workload temporarily increased.
+
+JMIR Aging · Study · International · published 15 Dec 2026 · from the archive
+In the archive: https://nursing-ai.org/en/article/0c9j5pf1ea.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Four large language models generated 4,196 associations between phenotype and genotype, which were checked against genomic databases. 64.8 percent found strong or moderate confirmation, with less at the level of individual gene variants and for rare diseases; 12.0 percent of the documented associations were false positives. The models can provide candidates but require careful validation.
 
 Pflege) / Journal of the American Medical Informatics Association : JAMIA · Study · International · published 26 Dec 2026
@@ -161,10 +166,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 npj Digital Medicine · Study · International · published 18 Dec 2026
 In the archive: https://nursing-ai.org/en/article/0hxp1g41lp.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Diagnostic Accuracy and Intrinsic Validity of Self-report Screening Tools for Depression and Substance Use Disorders: A Prospective Triage Validation Study for Psychiatric Outpatients.</title><link>https://pubmed.ncbi.nlm.nih.gov/43208846/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43208846/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>At a psychiatric outpatient clinic in Navi Mumbai, four self-report screening tools for depression and substance use were validated in 1110 participants and developed further with machine learning into a traffic-light triage model. The optimal cut-offs were below international standards; the DAST-10 reached 98.6% accuracy from a score of 1. Because abstract questions sometimes led to up to 50% non-response, the authors recommend support by nurses or physicians rather than purely digital use.
-
-Annals of African Medicine · Study · International · published 18 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0x6rnbi1ny.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

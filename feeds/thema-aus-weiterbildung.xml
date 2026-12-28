@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest · Aus- &amp; Weiterbildung</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-aus-weiterbildung.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Aus- &amp; Weiterbildung. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einem Kurs zur reproduktiven Gesundheit für Studierende der Hebammenkunde und Nurse Practitioners wurden angepasste Google-Gem-Chatbots eingesetzt: Die Studierenden bearbeiteten selbstständig fünf sich entwickelnde Fallszenarien anhand der US-Kriterien zur medizinischen Eignung von Verhütungsmethoden (USMEC). Laut Befragung fühlten sie sich sicher, Fehler zu machen, und die Mehrheit berichtete mehr Wissen und Sicherheit bei der Anwendung der Kriterien. Die Lehrenden müssen die Simulationen laut den Autor:innen weiterhin begleiten.
+
+Journal of midwifery &amp; women's health · Studie · veröffentlicht 27.12.2026
+Im Archiv: https://nursing-ai.org/artikel/06cj9n11tz.html
+Im Digest: https://nursing-ai.org/digest/2026-12-28.html</description></item>
 <item><title>Sustainable health management in Saudi Arabian mass gatherings: a conceptual framework for digital climate-health adaptation</title><link>https://doi.org/10.3389/fpubh.2026.2051887</link><guid isPermaLink="true">https://doi.org/10.3389/fpubh.2026.2051887</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Für Massenveranstaltungen in Saudi-Arabien wie die Hajj-Pilgerfahrt schlagen Forschende ein konzeptuelles Modell vor, das tragbare Biosensoren, Umweltdaten und erklärbare KI kombiniert, um Hitzebelastung früh zu erkennen und eine pflegegeleitete Triage zu unterstützen. Gemeindepflegepersonen sollen so vor einer klinischen Verschlechterung handeln können. Die erwarteten Vorteile sind laut Autor:innen bislang nicht belegt, als Nächstes braucht es Pilotversuche, Simulationen und Feldstudien.
 
 Frontiers in Public Health · Studie · veröffentlicht 24.12.2026
@@ -149,10 +154,5 @@ Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 
 npj Digital Medicine · Studie · veröffentlicht 20.12.2026
 Im Archiv: https://nursing-ai.org/artikel/1d7i2j218t.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>ChatGPT-assisted evaluation of lactational mastitis videos on Douyin: quality and reliability as a health education resource.</title><link>https://pubmed.ncbi.nlm.nih.gov/43206868/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43206868/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Für 50 Douyin-Kurzvideos zur Stillmastitis kombinierten Forschende ChatGPT-4 mit dem Bewertungsinstrument DISCERN zum Framework AI-DISCERN. Die KI-Bewertung stimmte sehr gut mit jener zweier Pflegeexpert:innen überein (ICC 0,994) und war rund 2,69-mal so schnell. Die Videoqualität hing mit der Videolänge zusammen, nicht jedoch mit Interaktionskennzahlen wie Likes.
-
-BMC Nursing · Studie · veröffentlicht 29.09.2026
-Im Archiv: https://nursing-ai.org/artikel/1oau8i01yx.html
 Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 </channel></rss>

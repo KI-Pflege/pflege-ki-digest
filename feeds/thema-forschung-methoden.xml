@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest · Forschung &amp; Methoden</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-forschung-methoden.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Forschung &amp; Methoden. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Feasibility and Client Acceptance of Conversational AI for Outbound Scheduling Calls in Home Aged Care: Mixed Methods Service Evaluation</title><link>https://aging.jmir.org/2026/1/e93655</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e93655</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>Der australische Anbieter Silverchain hat von August bis November 2025 in Westaustralien KI-gesteuerte Anrufe für Terminbestätigungen, -änderungen und Absagen in der Hauskrankenpflege für ältere Menschen erprobt. Von 570 Klient:innen blieben 86,8 Prozent im Pilotprojekt, 74,2 Prozent der Anrufe übermittelten die Nachricht erfolgreich, Beschwerden lagen unter 0,5 Prozent. Kurzfristige Effizienzgewinne gab es nicht, die Arbeitslast des Personals stieg vorübergehend.
+
+JMIR Aging · Studie · veröffentlicht 15.12.2026 · aus dem Archiv
+Im Archiv: https://nursing-ai.org/artikel/0c9j5pf1ea.html
+Im Digest: https://nursing-ai.org/digest/2026-12-28.html</description></item>
 <item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Vier große Sprachmodelle erzeugten 4.196 Zusammenhänge zwischen Phänotyp und Genotyp, die gegen genomische Datenbanken geprüft wurden. 64,8 Prozent fanden starke oder mäßige Bestätigung, auf Ebene einzelner Genvarianten und bei seltenen Erkrankungen weniger; 12,0 Prozent der dokumentierten Zusammenhänge waren falsch positiv. Die Modelle können Kandidaten liefern, brauchen aber eine sorgfältige Validierung.
 
 Pflege) / Journal of the American Medical Informatics Association : JAMIA · Studie · veröffentlicht 26.12.2026
@@ -161,10 +166,5 @@ Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 
 npj Digital Medicine · Studie · veröffentlicht 18.12.2026
 Im Archiv: https://nursing-ai.org/artikel/0hxp1g41lp.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>Diagnostic Accuracy and Intrinsic Validity of Self-report Screening Tools for Depression and Substance Use Disorders: A Prospective Triage Validation Study for Psychiatric Outpatients.</title><link>https://pubmed.ncbi.nlm.nih.gov/43208846/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43208846/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Forschung &amp; Methoden</category><description>An einer psychiatrischen Ambulanz in Navi Mumbai wurden vier Selbstauskunfts-Screenings für Depression und Substanzgebrauch bei 1110 Teilnehmenden validiert und mit Machine Learning zu einem Ampel-Triagemodell weiterentwickelt. Die optimalen Grenzwerte lagen unter internationalen Standards; der DAST-10 erreichte ab 1 Punkt 98,6 % Genauigkeit. Da abstrakte Fragen teils bis zu 50 % Nichtbeantwortung verursachten, empfehlen die Autor:innen eine Begleitung durch Pflegepersonen oder Ärzt:innen statt rein digitaler Anwendung.
-
-Annals of African Medicine · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0x6rnbi1ny.html
 Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 </channel></rss>

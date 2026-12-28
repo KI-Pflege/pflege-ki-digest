@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest (English) · Language models &amp; chatbots</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-language-models-chatbots.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Language models &amp; chatbots. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>In a reproductive health course for midwifery students and nurse practitioners, customized Google Gem chatbots were used: the students worked independently through five evolving case scenarios based on the US Medical Eligibility Criteria for Contraceptive Use (USMEC). According to a survey, they felt safe making mistakes, and the majority reported more knowledge and confidence in applying the criteria. According to the authors, instructors still need to supervise the simulations.
+
+Journal of midwifery &amp; women's health · Study · International · published 27 Dec 2026
+In the archive: https://nursing-ai.org/en/article/06cj9n11tz.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Four large language models generated 4,196 associations between phenotype and genotype, which were checked against genomic databases. 64.8 percent found strong or moderate confirmation, with less at the level of individual gene variants and for rare diseases; 12.0 percent of the documented associations were false positives. The models can provide candidates but require careful validation.
 
 Pflege) / Journal of the American Medical Informatics Association : JAMIA · Study · International · published 26 Dec 2026
@@ -157,10 +162,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 BMC Nursing · Study · International · published 29 Sept 2026
 In the archive: https://nursing-ai.org/en/article/1oau8i01yx.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>The Generative Responsibility of Communication: Artificial Intelligence and the Development of the Receiving Intelligence</title><link>https://doi.org/10.5281/zenodo.25275754</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25275754</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>Preprint (not peer-reviewed): The focus is on whether AI explanations actually improve recipients' judgment. An experiment serves as an example: with common language model explanations, participants distinguished human from AI texts at about chance level, while with a model trained on human decisions the hit rate rose to around 64 percent. The paper introduces the concepts of communicative generativity and communicative deterioration.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 16 Dec 2026
-In the archive: https://nursing-ai.org/en/article/01h7oj70pw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

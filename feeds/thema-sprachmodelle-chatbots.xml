@@ -4,7 +4,12 @@
 <title>Pflege-KI-Digest · Sprachmodelle &amp; Chatbots</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-sprachmodelle-chatbots.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Sprachmodelle &amp; Chatbots. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einem Kurs zur reproduktiven Gesundheit für Studierende der Hebammenkunde und Nurse Practitioners wurden angepasste Google-Gem-Chatbots eingesetzt: Die Studierenden bearbeiteten selbstständig fünf sich entwickelnde Fallszenarien anhand der US-Kriterien zur medizinischen Eignung von Verhütungsmethoden (USMEC). Laut Befragung fühlten sie sich sicher, Fehler zu machen, und die Mehrheit berichtete mehr Wissen und Sicherheit bei der Anwendung der Kriterien. Die Lehrenden müssen die Simulationen laut den Autor:innen weiterhin begleiten.
+
+Journal of midwifery &amp; women's health · Studie · veröffentlicht 27.12.2026
+Im Archiv: https://nursing-ai.org/artikel/06cj9n11tz.html
+Im Digest: https://nursing-ai.org/digest/2026-12-28.html</description></item>
 <item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Vier große Sprachmodelle erzeugten 4.196 Zusammenhänge zwischen Phänotyp und Genotyp, die gegen genomische Datenbanken geprüft wurden. 64,8 Prozent fanden starke oder mäßige Bestätigung, auf Ebene einzelner Genvarianten und bei seltenen Erkrankungen weniger; 12,0 Prozent der dokumentierten Zusammenhänge waren falsch positiv. Die Modelle können Kandidaten liefern, brauchen aber eine sorgfältige Validierung.
 
 Pflege) / Journal of the American Medical Informatics Association : JAMIA · Studie · veröffentlicht 26.12.2026
@@ -157,10 +162,5 @@ Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 
 BMC Nursing · Studie · veröffentlicht 29.09.2026
 Im Archiv: https://nursing-ai.org/artikel/1oau8i01yx.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>The Generative Responsibility of Communication: Artificial Intelligence and the Development of the Receiving Intelligence</title><link>https://doi.org/10.5281/zenodo.25275754</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25275754</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Im Mittelpunkt steht die Frage, ob KI-Erklärungen das Urteilsvermögen der Empfänger:innen tatsächlich verbessern. Als Beispiel dient ein Experiment: Mit üblichen Sprachmodell-Erklärungen unterschieden Teilnehmende menschliche von KI-Texten etwa auf Zufallsniveau, mit einem an menschlichen Entscheidungen trainierten Modell stieg die Trefferquote auf rund 64 Prozent. Die Arbeit führt dazu die Begriffe kommunikative Generativität und kommunikative Verschlechterung ein.
-
-Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 16.12.2026
-Im Archiv: https://nursing-ai.org/artikel/01h7oj70pw.html
 Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 </channel></rss>
