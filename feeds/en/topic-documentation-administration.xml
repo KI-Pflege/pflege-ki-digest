@@ -4,7 +4,22 @@
 <title>Pflege-KI-Digest (English) · Documentation &amp; administration</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-documentation-administration.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Documentation &amp; administration. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Diagnostic accuracy of EHR-based artificial intelligence and machine learning models for delirium prediction: a systematic review and meta-analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247626/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247626/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A systematic review with meta-analysis evaluated 17 studies on AI and machine learning models that predict delirium based on electronic health records and were compared with standardized bedside delirium assessments. Pooled results showed a sensitivity of 0.735 and a specificity of 0.767; the summary AUROC was 0.843, although with marked heterogeneity between studies.
+
+Frontiers in medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1bvc5pv0uz.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Implementation of an AI based CDSS for detection of risk of HAPI: a quasi-experimental pre-post hybrid type II study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246966/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246966/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>At a Swiss university hospital, an AI-based decision support system for assessing pressure injury risk was introduced on acute care wards. Despite good model performance, neither risk assessment nor preventive measures changed measurably, and only one ward used the system routinely. According to the study, factors such as benefit compared with the Braden Scale, documentation effort, integration into workflows and leadership stability were decisive, not algorithm performance.
+
+Frontiers in health services · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1s6s91n1xr.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Preparing nurses for an artificial intelligence-enabled healthcare future: a framework for nursing education, digital competence and professional transformation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43245439/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43245439/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>The article presents a framework for how nurses can be prepared for AI-supported healthcare through education and digital competencies. No abstract is available.
+
+Journal of research in nursing : JRN · Study · International · published 22 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1mtuvwb0k5.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Beyond Complete Blood Counts: Integrating Advanced Hematological Indices, Inflammatory Biomarkers, and Machine Learning for Early Disease Risk Prediction</title><link>https://doi.org/10.70957/1658-9823.1209</link><guid isPermaLink="true">https://doi.org/10.70957/1658-9823.1209</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A narrative review summarises literature from 2017 to 2025 on how advanced blood count indices, inflammatory markers and machine learning could contribute to early risk prediction for cancer, infections and ageing. The associations are consistent but nonspecific, and the ML models were rarely validated prospectively. The authors recommend a cautious introduction in which nurses are involved in follow-up and communication.
 
 Saudi Toxicology Journal · Study · International · published 23 Dec 2026
@@ -143,24 +158,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Dansk Tidsskrift for Akutmedicin · Study · International · published 21 Dec 2026
 In the archive: https://nursing-ai.org/en/article/1iiv1ut0ze.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Artificial intelligence in emergency nursing: A national survey of Canadian nurses on needs and potential</title><link>https://doi.org/10.29173/cjen522</link><guid isPermaLink="true">https://doi.org/10.29173/cjen522</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><description>A nationwide online survey of Canadian emergency nurses (147 complete responses, August to October 2024) examined where AI could relieve their work the most. Documentation and triage ranked highest. 51.7% expect a moderate to very large impact of AI on the emergency department, 48.3% a small or no impact.
-
-Canadian Journal of Emergency Nursing · Study · International · published 21 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1mu1ndk05t.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ A mixed-methods evaluation of six large language model outputs and six gynecologic oncology nurses’ responses to patient-informed discharge-readiness questions after cervical cancer surgery</title><link>https://doi.org/10.21203/rs.3.rs-11705366/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11705366/v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): At a Chinese cancer centre, responses from six language models and six gynecologic oncology nurses to 54 patient questions about discharge after cervical cancer surgery were compared. There were no significant differences in safety and clinical accuracy; the nurses' answers were more readable, and the models performed better on information quality but sometimes gave false reassurance and unsafe advice. The authors see language models only as a supervised supplement, not as a replacement for nursing counseling.
-
-Research Square · Preprint · International · published 21 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1i50r5g00m.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>Preprint (not peer-reviewed): Language models were used to extract five social risk factors, such as housing insecurity or social isolation, from the clinical notes of 4158 patients. Two ensemble approaches reached 95.4% and 96.9% accuracy, but were not superior to the single model GPT-5.2 (97.0%). The high accuracy masked difficulties in detecting rare positive findings.
-
-medRxiv · Preprint · International · published 21 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0wuljp90je.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

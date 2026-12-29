@@ -4,7 +4,50 @@
 <title>Pflege-KI-Digest · Sprachmodelle &amp; Chatbots</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-sprachmodelle-chatbots.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Sprachmodelle &amp; Chatbots. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
+</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Forschende haben mit HEARD eine ärztlich validierte Pipeline auf Basis großer Sprachmodelle entwickelt, die aus Patientenportal-Nachrichten einzelne Anliegen herausfiltert und zu Themen bündelt. Ausgewertet wurden 55 Millionen Nachrichten von Stanford Health Care (2009–2026), daraus 19.591.683 Anliegen von 603.327 Patient:innen. Fünf der zehn größten Themencluster betrafen die Organisation der Versorgung, und die Zahl der Anliegen pro Patientenjahr verdoppelte sich zwischen den kardiovaskulär-renal-metabolischen Stadien 0 und 4 nahezu.
+
+medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 28.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0y6wzg60xb.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Large language models correct yet defend incorrect advice attributed to physicians</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1
+</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Sechs Sprachmodelle bekamen 132 erfundene pädiatrische Szenarien, in denen Eltern einen falschen Rat hinterfragten, der entweder einem Arzt oder dem Vater zugeschrieben wurde. Stammte der Rat vom Arzt, verteidigten die Modelle ihn in 39,9 Prozent der Antworten, beim Vater nur in 4,0 Prozent, obwohl die meisten Antworten den Fehler dennoch korrigierten. Die Autor:innen empfehlen, auch die Begründungen von KI-Antworten zu prüfen.
+
+medRxiv – Health Informatics (Preprints) · Preprint · veröffentlicht 28.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1t0jc4j0up.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Clinical nurses' artificial intelligence literacy, attitude, and trust in generative artificial intelligence: a network analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247582/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247582/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><description>Wie hängen KI-Kompetenz, Einstellung zu KI und Vertrauen in generative KI bei Pflegepersonen zusammen? Eine Netzwerkanalyse mit 548 Pflegepersonen eines chinesischen Krankenhauses der Maximalversorgung zeigt eine positive Einstellung als wichtigsten Brückenknoten und das wahrgenommene Wohlwollen der KI als einflussreichsten Knoten im Gesamtnetzwerk. Die Ergebnisse sind explorativ und sollen Hypothesen für künftige Interventionsstudien liefern.
+
+Frontiers in public health · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0m9j6aa0z8.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247115/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247115/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Ein Mini-Review prüft, ob KI-gestützte Werkzeuge wie Sensor-Zahnbürsten, Smartphone-Analysen von Plaque und Chatbots das Mundhygieneverhalten verändern. Studien zeigen kurzfristig weniger Plaque, Verhaltensänderungen wurden aber meist selbst berichtet; die Studien waren oft klein, kürzer als sechs Monate und teils herstellernah, ältere Menschen kaum untersucht. Pflegegestützte, kombinierte Modelle gelten als vielversprechende Hypothese, die erst geprüft werden muss.
+
+Frontiers in public health · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/10lr3w60st.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ AI-nurse collaboration for peritoneal dialysis education: a feasibility study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246375/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246375/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Drei Sprachmodelle erstellten auf Basis anonymisierter Krankenakten von 30 Peritonealdialyse-Patient:innen Schulungsmaterialien, die 8 Fachexpert:innen bewerteten; Deepseek-R1 und Qwen3 schnitten besser ab als ChatGPT-4o. Wenn eine Fachpflegeperson den KI-Entwurf überarbeitete, waren die Materialien besser als rein pflegegeleitet erstellte und entstanden effizienter. Auch Patient:innen bewerteten Lesbarkeit und Vollständigkeit dieser Materialien höher.
+
+Frontiers in nephrology · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0y79hmx021.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Nurse Leaders' Role in Shaping Generative AI‐Driven Person‐Centred Fundamental Care: A Call for Action</title><link>https://onlinelibrary.wiley.com/doi/10.1111/jan.70867?af=R</link><guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1111/jan.70867?af=R</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><description>Der Beitrag ruft Pflegeführungskräfte dazu auf, den Einsatz generativer KI in der personzentrierten Grundpflege aktiv mitzugestalten. Weitere Details sind dem verfügbaren Text nicht zu entnehmen.
+
+Journal of Advanced Nursing · Studie · veröffentlicht 28.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0t611gp00m.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Effects of an Artificial Intelligence Chatbot that Integrates Cognitive Behavioral Therapy on Burnout and Stress Responses Among Registered Nurses and Nursing Assistants: A Randomized Controlled Trial.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244743/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244743/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><description>In einer randomisierten kontrollierten Studie nutzten 74 diplomierte Pflegepersonen und 40 Pflegeassistent:innen vier Wochen lang einen KI-Chatbot, der therapeutische Gesprächsführung und kognitive Verhaltenstherapie verbindet; die Kontrollgruppe erhielt Online-Materialien zum Burnout-Management. In beiden Berufsgruppen gingen Burnout und Stressreaktionen in der Chatbot-Gruppe signifikant stärker zurück, ebenso depressive Symptome. Die Autor:innen sehen den Chatbot als mögliche Ergänzung und fordern größere Studien mit längerer Nachbeobachtung.
+
+Journal of Nursing Management · Studie · veröffentlicht 01.01.2026
+Im Archiv: https://nursing-ai.org/artikel/0nl1l6w0j5.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 <item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einem Kurs zur reproduktiven Gesundheit für Studierende der Hebammenkunde und Nurse Practitioners wurden angepasste Google-Gem-Chatbots eingesetzt: Die Studierenden bearbeiteten selbstständig fünf sich entwickelnde Fallszenarien anhand der US-Kriterien zur medizinischen Eignung von Verhütungsmethoden (USMEC). Laut Befragung fühlten sie sich sicher, Fehler zu machen, und die Mehrheit berichtete mehr Wissen und Sicherheit bei der Anwendung der Kriterien. Die Lehrenden müssen die Simulationen laut den Autor:innen weiterhin begleiten.
 
 Journal of midwifery &amp; women's health · Studie · veröffentlicht 27.12.2026
@@ -124,43 +167,4 @@ https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1
 medRxiv · Preprint · veröffentlicht 21.12.2026
 Im Archiv: https://nursing-ai.org/artikel/0w4u2lw10y.html
 Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ Who Answers When the Model Is Wrong? Accountability in Cancer-Centre Staff Accounts of Clinical Artificial Intelligence: A Secondary Qualitative Analysis</title><link>https://doi.org/10.3390/healthcare14244460</link><guid isPermaLink="true">https://doi.org/10.3390/healthcare14244460</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einer Sekundäranalyse von 21 Interviews mit Ärzt:innen, Pflegepersonen, Management und Technik eines Krebszentrums in Victoria, Australien, ging es um die Verantwortung bei KI-gestützten Entscheidungen. Fast alle (19 von 21) erwarteten, dass ein Mensch die KI-Ausgabe prüft, nur 4 sprachen Verantwortung für KI-bedingte Schäden an, und niemand kannte ein Verfahren für Uneinigkeit zwischen Klinik und KI. Ein Sprachmodell überschätzte interpretative Codes im Vergleich zu menschlichen Codierenden deutlich.
-
-Healthcare · Studie · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1tkfitq1et.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ A mixed-methods evaluation of six large language model outputs and six gynecologic oncology nurses’ responses to patient-informed discharge-readiness questions after cervical cancer surgery</title><link>https://doi.org/10.21203/rs.3.rs-11705366/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11705366/v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): An einem chinesischen Krebszentrum wurden Antworten von sechs Sprachmodellen und sechs gynäkoonkologischen Pflegepersonen auf 54 Patient:innenfragen zur Entlassung nach Zervixkarzinom-Operation verglichen. Bei Sicherheit und klinischer Genauigkeit zeigten sich keine signifikanten Unterschiede, die Pflegeantworten waren lesbarer, die Modelle schnitten bei Informationsqualität besser ab, lieferten aber teils falsche Beruhigung und unsichere Ratschläge. Die Autor:innen sehen Sprachmodelle nur als beaufsichtigte Ergänzung, nicht als Ersatz für pflegerische Beratung.
-
-Research Square · Preprint · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1i50r5g00m.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Mit Sprachmodellen wurden aus klinischen Notizen von 4158 Patient:innen fünf soziale Belastungsfaktoren wie Wohnungsunsicherheit oder soziale Isolation extrahiert. Zwei Ensemble-Ansätze erreichten 95,4 % bzw. 96,9 % Genauigkeit, waren aber dem Einzelmodell GPT-5.2 (97,0 %) nicht überlegen. Die hohe Genauigkeit verdeckte Schwierigkeiten beim Erkennen seltener positiver Befunde.
-
-medRxiv · Preprint · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0wuljp90je.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ Experiences of nursing educators using large language models in nursing education: A descriptive phenomenological study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43222943/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43222943/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In halbstrukturierten Interviews schilderten 18 Pflegepädagog:innen ihre Erfahrungen mit großen Sprachmodellen im Unterricht. Sie schätzen die Modelle bei der Unterrichtsvorbereitung und beim Erstellen von Lernmaterialien. Menschliche Zuwendung, professionelles Urteilsvermögen und Wertevermittlung können die Modelle aus ihrer Sicht aber nicht ersetzen. Die Befragten wünschen sich institutionelle Leitlinien, Datenschutzregeln und gezielte Weiterbildung.
-
-Nurse Education Today · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1lnd2nu1lk.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ Artificial intelligence-based conversational agents and learning outcomes in nursing students: A systematic review and meta-analysis</title><link>https://doi.org/10.13105/wjma.128859</link><guid isPermaLink="true">https://doi.org/10.13105/wjma.128859</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Eine systematische Übersichtsarbeit mit Metaanalyse wertete 28 Studien mit 2694 Pflegestudierenden zum Lernen mit KI-basierten Chatbots aus, 19 davon flossen in Metaanalysen ein. Die gepoolten Effekte fielen zugunsten der Chatbot-Interventionen aus. Welche Lernergebnisse das genau betrifft, geht aus dem verfügbaren Text nicht hervor.
-
-World Journal of Meta-Analysis · Studie · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1pthd3t0mc.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>Evaluating scaffolding-oriented multi-agent large language model system for clinical interview training</title><link>https://www.nature.com/articles/s41746-026-03083-6</link><guid isPermaLink="true">https://www.nature.com/articles/s41746-026-03083-6</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Untersucht wurde laut Titel ein System aus mehreren zusammenarbeitenden großen Sprachmodellen, das Lernende beim Training klinischer Anamnesegespräche schrittweise unterstützen soll. Details zu Methode und Ergebnissen liegen nicht vor.
-
-npj Digital Medicine · Studie · veröffentlicht 20.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1d7i2j218t.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>ChatGPT-assisted evaluation of lactational mastitis videos on Douyin: quality and reliability as a health education resource.</title><link>https://pubmed.ncbi.nlm.nih.gov/43206868/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43206868/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Für 50 Douyin-Kurzvideos zur Stillmastitis kombinierten Forschende ChatGPT-4 mit dem Bewertungsinstrument DISCERN zum Framework AI-DISCERN. Die KI-Bewertung stimmte sehr gut mit jener zweier Pflegeexpert:innen überein (ICC 0,994) und war rund 2,69-mal so schnell. Die Videoqualität hing mit der Videolänge zusammen, nicht jedoch mit Interaktionskennzahlen wie Likes.
-
-BMC Nursing · Studie · veröffentlicht 29.09.2026
-Im Archiv: https://nursing-ai.org/artikel/1oau8i01yx.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 </channel></rss>

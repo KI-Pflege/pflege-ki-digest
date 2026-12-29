@@ -4,7 +4,22 @@
 <title>Pflege-KI-Digest · Dokumentation &amp; Verwaltung</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-dokumentation-verwaltung.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Dokumentation &amp; Verwaltung. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>★ Diagnostic accuracy of EHR-based artificial intelligence and machine learning models for delirium prediction: a systematic review and meta-analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247626/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247626/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Eine systematische Übersicht mit Metaanalyse wertete 17 Studien zu KI- und Machine-Learning-Modellen aus, die auf Basis elektronischer Patientenakten ein Delir vorhersagen und mit standardisierten Delir-Assessments am Krankenbett verglichen wurden. Gepoolt ergaben sich eine Sensitivität von 0,735 und eine Spezifität von 0,767; die zusammengefasste AUROC lag bei 0,843, allerdings bei deutlicher Heterogenität zwischen den Studien.
+
+Frontiers in medicine · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1bvc5pv0uz.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Implementation of an AI based CDSS for detection of risk of HAPI: a quasi-experimental pre-post hybrid type II study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246966/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246966/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>An einem Schweizer Universitätsspital wurde ein KI-basiertes Entscheidungsunterstützungssystem zur Einschätzung des Dekubitusrisikos auf Akutstationen eingeführt. Trotz guter Modellleistung änderten sich weder Risikoeinschätzung noch Präventionsmaßnahmen messbar, nur eine Station nutzte das System routinemäßig. Entscheidend waren laut Studie Faktoren wie Nutzen im Vergleich zur Braden-Skala, Dokumentationsaufwand, Einbindung in Arbeitsabläufe und Führungsstabilität, nicht die Algorithmusleistung.
+
+Frontiers in health services · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1s6s91n1xr.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Preparing nurses for an artificial intelligence-enabled healthcare future: a framework for nursing education, digital competence and professional transformation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43245439/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43245439/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Der Beitrag stellt einen Rahmen vor, wie Pflegepersonen durch Ausbildung und digitale Kompetenzen auf eine KI-gestützte Gesundheitsversorgung vorbereitet werden können. Ein Abstract liegt nicht vor.
+
+Journal of research in nursing : JRN · Studie · veröffentlicht 22.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1mtuvwb0k5.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 <item><title>Beyond Complete Blood Counts: Integrating Advanced Hematological Indices, Inflammatory Biomarkers, and Machine Learning for Early Disease Risk Prediction</title><link>https://doi.org/10.70957/1658-9823.1209</link><guid isPermaLink="true">https://doi.org/10.70957/1658-9823.1209</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Eine narrative Übersichtsarbeit fasst Literatur von 2017 bis 2025 dazu zusammen, wie erweiterte Blutbild-Indizes, Entzündungsmarker und maschinelles Lernen zur frühen Risikovorhersage für Krebs, Infektionen und Alterung beitragen könnten. Die Zusammenhänge sind konsistent, aber unspezifisch, und die ML-Modelle wurden selten prospektiv validiert. Die Autor:innen empfehlen eine vorsichtige Einführung, bei der Pflegepersonen in Nachsorge und Kommunikation eingebunden sind.
 
 Saudi Toxicology Journal · Studie · veröffentlicht 23.12.2026
@@ -143,24 +158,5 @@ Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 
 Dansk Tidsskrift for Akutmedicin · Studie · veröffentlicht 21.12.2026
 Im Archiv: https://nursing-ai.org/artikel/1iiv1ut0ze.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ Artificial intelligence in emergency nursing: A national survey of Canadian nurses on needs and potential</title><link>https://doi.org/10.29173/cjen522</link><guid isPermaLink="true">https://doi.org/10.29173/cjen522</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><description>Eine landesweite Online-Befragung kanadischer Notfallpflegepersonen (147 vollständige Antworten, August bis Oktober 2024) erhob, wo KI ihre Arbeit am meisten entlasten könnte. Dokumentation und Triage lagen an der Spitze. 51,7 % erwarten einen mäßigen bis sehr großen Einfluss von KI auf die Notaufnahme, 48,3 % einen geringen oder keinen.
-
-Canadian Journal of Emergency Nursing · Studie · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1mu1ndk05t.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ A mixed-methods evaluation of six large language model outputs and six gynecologic oncology nurses’ responses to patient-informed discharge-readiness questions after cervical cancer surgery</title><link>https://doi.org/10.21203/rs.3.rs-11705366/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11705366/v1</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): An einem chinesischen Krebszentrum wurden Antworten von sechs Sprachmodellen und sechs gynäkoonkologischen Pflegepersonen auf 54 Patient:innenfragen zur Entlassung nach Zervixkarzinom-Operation verglichen. Bei Sicherheit und klinischer Genauigkeit zeigten sich keine signifikanten Unterschiede, die Pflegeantworten waren lesbarer, die Modelle schnitten bei Informationsqualität besser ab, lieferten aber teils falsche Beruhigung und unsichere Ratschläge. Die Autor:innen sehen Sprachmodelle nur als beaufsichtigte Ergänzung, nicht als Ersatz für pflegerische Beratung.
-
-Research Square · Preprint · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1i50r5g00m.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>★ From Definitions to Validation: A Practical Approach to LLM-Based Social Determinants of Health Extraction</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370776v1?rss=1
-</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><description>Preprint (nicht begutachtet): Mit Sprachmodellen wurden aus klinischen Notizen von 4158 Patient:innen fünf soziale Belastungsfaktoren wie Wohnungsunsicherheit oder soziale Isolation extrahiert. Zwei Ensemble-Ansätze erreichten 95,4 % bzw. 96,9 % Genauigkeit, waren aber dem Einzelmodell GPT-5.2 (97,0 %) nicht überlegen. Die hohe Genauigkeit verdeckte Schwierigkeiten beim Erkennen seltener positiver Befunde.
-
-medRxiv · Preprint · veröffentlicht 21.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0wuljp90je.html
 Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 </channel></rss>

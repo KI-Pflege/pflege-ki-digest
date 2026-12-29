@@ -4,7 +4,22 @@
 <title>Pflege-KI-Digest (English) · Ethics, law &amp; trust</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-ethics-law-trust.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Ethics, law &amp; trust. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>The integration of artificial intelligence into anesthetic decision-making: a narrative review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247865/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247865/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review summarizes how AI supports decisions in anesthesia before, during and after surgery, for example in airway prediction, depth of anesthesia, early warning of hypotension and the prediction of pain, nausea or delirium. Prospective validation, bias, integration into workflows, costs and legal issues slow implementation; improvements in patient-relevant outcomes are rarely demonstrated. AI is seen as a complement to, not a replacement for, anesthesiologists.
+
+Frontiers in medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1v1jbw20ve.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>Artificial intelligence for nutritional-care bottlenecks in gynecologic cancer: a structured narrative review from a nursing perspective.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246378/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246378/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review from a nursing perspective examined at which bottlenecks in nutritional care for patients with gynecologic cancers AI has already been used. Of eleven studies found, none was developed or externally validated in a gynecologic oncology cohort, and none measured effects on nursing workflows. AI-supported nutritional care is therefore considered unproven here.
+
+Frontiers in nutrition · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1xqadx80ax.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Clinical nurses' artificial intelligence literacy, attitude, and trust in generative artificial intelligence: a network analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247582/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247582/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><description>How are AI literacy, attitude toward AI and trust in generative AI related among nurses? A network analysis of 548 nurses at a Chinese tertiary hospital shows a positive attitude as the most important bridge node and perceived benevolence of AI as the most influential node in the overall network. The results are exploratory and are meant to provide hypotheses for future intervention studies.
+
+Frontiers in public health · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0m9j6aa0z8.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>In a reproductive health course for midwifery students and nurse practitioners, customized Google Gem chatbots were used: the students worked independently through five evolving case scenarios based on the US Medical Eligibility Criteria for Contraceptive Use (USMEC). According to a survey, they felt safe making mistakes, and the majority reported more knowledge and confidence in applying the criteria. According to the authors, instructors still need to supervise the simulations.
 
 Journal of midwifery &amp; women's health · Study · International · published 27 Dec 2026
@@ -139,20 +154,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Japan Journal of Nursing Science · Study · International · published 20 Dec 2026
 In the archive: https://nursing-ai.org/en/article/0v56egu0ib.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Applying Natural Language Processing to Address Healthcare Bias: Using CARE-SD to Evaluate the Distribution of Stigmatizing Language in Clinical Notes.</title><link>https://pubmed.ncbi.nlm.nih.gov/43213840/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43213840/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><description>Using lexicon matching and machine learning classifiers (CARE-SD), researchers searched the anonymized MIMIC-III database for stigmatizing terms and doubt markers in clinical notes. Black patients (RR 1.16), people with government insurance (RR 2.46) and self-paying patients (RR 2.12) were among those affected more often. Nurses (RR 1.40) and social workers (RR 2.25) also used stigmatizing terms more frequently.
-
-Humanities and Social Sciences Communications · Study · International · published 10 Sept 2026
-In the archive: https://nursing-ai.org/en/article/0wq46fw09k.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Large language models in geriatrics and gerontology focusing on communication, care and nursing: State of research and perspective</title><link>https://pubmed.ncbi.nlm.nih.gov/43210291/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43210291/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review gives an overview of large language models in geriatrics and gerontology. Used in an assistive and ethically responsible way, they can improve communication between physicians, older patients and family members and support tasks in professional and informal care. However, robust evaluations of effectiveness and efficiency are still lacking.
-
-Zeitschrift für Gerontologie und Geriatrie · Study · Germany · published 18 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0jq2ff90s3.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ AI motion analysis for nursing, medicine, therapy | LINDERA</title><link>https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</link><guid isPermaLink="true">https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><description>The Berlin company LINDERA presents its computer vision AI, which measures gait and mobility parameters from a 30 to 40 second smartphone video, without sensors or markers. According to the company, the mobility analysis is a Class I medical device and is used in four countries with over 15,000 analyses per month in nursing, medicine and therapy.
-
-Lindera – Blog · Company news · International · published 18 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0lecakf1yn.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

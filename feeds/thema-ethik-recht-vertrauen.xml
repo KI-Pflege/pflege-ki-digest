@@ -4,7 +4,22 @@
 <title>Pflege-KI-Digest · Ethik, Recht &amp; Vertrauen</title><link>https://nursing-ai.org/</link>
 <atom:link href="https://nursing-ai.org/feeds/thema-ethik-recht-vertrauen.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Ethik, Recht &amp; Vertrauen. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Mon, 28 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>The integration of artificial intelligence into anesthetic decision-making: a narrative review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247865/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247865/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein narratives Review fasst zusammen, wie KI Entscheidungen in der Anästhesie vor, während und nach Operationen unterstützt, etwa bei Atemwegsprognose, Narkosetiefe, Hypotonie-Frühwarnung und der Vorhersage von Schmerzen, Übelkeit oder Delir. Prospektive Validierung, Verzerrungen, Integration in Abläufe, Kosten und Rechtsfragen bremsen die Umsetzung; Verbesserungen patientenrelevanter Ergebnisse sind selten belegt. KI wird als Ergänzung, nicht als Ersatz für Anästhesist:innen gesehen.
+
+Frontiers in medicine · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1v1jbw20ve.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>Artificial intelligence for nutritional-care bottlenecks in gynecologic cancer: a structured narrative review from a nursing perspective.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246378/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246378/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein narratives Review aus Pflegesicht untersuchte, bei welchen Engpässen der Ernährungsversorgung von Patient:innen mit gynäkologischen Krebserkrankungen KI bereits eingesetzt wurde. Von elf gefundenen Studien wurde keine in einer gynäkologisch-onkologischen Kohorte entwickelt oder extern validiert, keine maß Auswirkungen auf pflegerische Abläufe. KI-gestützte Ernährungsversorgung gilt hier daher als unbewiesen.
+
+Frontiers in nutrition · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1xqadx80ax.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
+<item><title>★ Clinical nurses' artificial intelligence literacy, attitude, and trust in generative artificial intelligence: a network analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247582/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247582/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><description>Wie hängen KI-Kompetenz, Einstellung zu KI und Vertrauen in generative KI bei Pflegepersonen zusammen? Eine Netzwerkanalyse mit 548 Pflegepersonen eines chinesischen Krankenhauses der Maximalversorgung zeigt eine positive Einstellung als wichtigsten Brückenknoten und das wahrgenommene Wohlwollen der KI als einflussreichsten Knoten im Gesamtnetzwerk. Die Ergebnisse sind explorativ und sollen Hypothesen für künftige Interventionsstudien liefern.
+
+Frontiers in public health · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0m9j6aa0z8.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 <item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einem Kurs zur reproduktiven Gesundheit für Studierende der Hebammenkunde und Nurse Practitioners wurden angepasste Google-Gem-Chatbots eingesetzt: Die Studierenden bearbeiteten selbstständig fünf sich entwickelnde Fallszenarien anhand der US-Kriterien zur medizinischen Eignung von Verhütungsmethoden (USMEC). Laut Befragung fühlten sie sich sicher, Fehler zu machen, und die Mehrheit berichtete mehr Wissen und Sicherheit bei der Anwendung der Kriterien. Die Lehrenden müssen die Simulationen laut den Autor:innen weiterhin begleiten.
 
 Journal of midwifery &amp; women's health · Studie · veröffentlicht 27.12.2026
@@ -140,19 +155,4 @@ Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 Japan Journal of Nursing Science · Studie · veröffentlicht 20.12.2026
 Im Archiv: https://nursing-ai.org/artikel/0v56egu0ib.html
 Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
-<item><title>Applying Natural Language Processing to Address Healthcare Bias: Using CARE-SD to Evaluate the Distribution of Stigmatizing Language in Clinical Notes.</title><link>https://pubmed.ncbi.nlm.nih.gov/43213840/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43213840/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><description>Mit Lexikonabgleich und Machine-Learning-Klassifikatoren (CARE-SD) suchten Forschende in der anonymisierten Datenbank MIMIC-III nach stigmatisierenden Bezeichnungen und Zweifelsmarkern in klinischen Notizen. Häufiger betroffen waren unter anderem Schwarze Patient:innen (RR 1,16), Personen mit staatlicher Versicherung (RR 2,46) oder Selbstzahlende (RR 2,12). Auch Pflegepersonen (RR 1,40) und Sozialarbeiter:innen (RR 2,25) verwendeten vermehrt stigmatisierende Bezeichnungen.
-
-Humanities and Social Sciences Communications · Studie · veröffentlicht 10.09.2026
-Im Archiv: https://nursing-ai.org/artikel/0wq46fw09k.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ [Large language models in geriatrics and gerontology focusing on communication, care and nursing : State of research and perspective].</title><link>https://pubmed.ncbi.nlm.nih.gov/43210291/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43210291/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein narrativer Review gibt einen Überblick über große Sprachmodelle in Geriatrie und Gerontologie. Assistierend und ethisch verantwortungsvoll eingesetzt, können sie die Kommunikation zwischen Ärzt:innen, älteren Patient:innen und Angehörigen verbessern und Aufgaben in professioneller wie informeller Pflege unterstützen. Robuste Evaluationen zu Wirksamkeit und Effizienz fehlen jedoch noch.
-
-Zeitschrift für Gerontologie und Geriatrie · Studie · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0jq2ff90s3.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
-<item><title>★ KI-Bewegungsanalyse für Pflege, Medizin, Therapie | LINDERA</title><link>https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</link><guid isPermaLink="true">https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><description>Das Berliner Unternehmen LINDERA stellt seine Computer-Vision-KI vor, die aus einem 30 bis 40 Sekunden langen Smartphone-Video Gang- und Mobilitätsparameter misst, ohne Sensoren oder Marker. Laut Firmenangaben ist die Mobilitätsanalyse ein Medizinprodukt der Klasse I und wird in vier Ländern mit über 15.000 Analysen pro Monat in Pflege, Medizin und Therapie eingesetzt.
-
-Lindera – Blog · Firmen-News · veröffentlicht 18.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0lecakf1yn.html
-Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 </channel></rss>

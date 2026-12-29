@@ -4,7 +4,32 @@
 <title>Pflege-KI-Digest (English) · Nursing practice &amp; patient safety</title><link>https://nursing-ai.org/?lang=en</link>
 <atom:link href="https://nursing-ai.org/feeds/en/topic-nursing-practice-patient-safety.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Nursing practice &amp; patient safety. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>The integration of artificial intelligence into anesthetic decision-making: a narrative review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247865/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247865/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review summarizes how AI supports decisions in anesthesia before, during and after surgery, for example in airway prediction, depth of anesthesia, early warning of hypotension and the prediction of pain, nausea or delirium. Prospective validation, bias, integration into workflows, costs and legal issues slow implementation; improvements in patient-relevant outcomes are rarely demonstrated. AI is seen as a complement to, not a replacement for, anesthesiologists.
+
+Frontiers in medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1v1jbw20ve.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Diagnostic accuracy of EHR-based artificial intelligence and machine learning models for delirium prediction: a systematic review and meta-analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247626/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247626/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A systematic review with meta-analysis evaluated 17 studies on AI and machine learning models that predict delirium based on electronic health records and were compared with standardized bedside delirium assessments. Pooled results showed a sensitivity of 0.735 and a specificity of 0.767; the summary AUROC was 0.843, although with marked heterogeneity between studies.
+
+Frontiers in medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1bvc5pv0uz.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Machine learning prediction of postoperative delirium in gastric cancer patients.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246465/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246465/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>Using data from 477 patients after gastric cancer surgery, researchers compared seven machine learning methods for predicting postoperative delirium. XGBoost performed best (AUC 0.952 in the validation cohort); the most important predictors were psychiatric history, alcohol consumption and dementia. The model could identify high-risk patients for preventive measures but still needs external validation.
+
+Frontiers in oncology · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0o7c0d11gm.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247115/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247115/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A mini-review examines whether AI-supported tools such as sensor toothbrushes, smartphone plaque analysis and chatbots change oral hygiene behavior. Studies show less plaque in the short term, but behavior changes were mostly self-reported; the studies were often small, shorter than six months and partly manufacturer-affiliated, and older people were hardly studied. Nurse-supported, combined models are considered a promising hypothesis that still needs to be tested.
+
+Frontiers in public health · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/10lr3w60st.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Implementation of an AI based CDSS for detection of risk of HAPI: a quasi-experimental pre-post hybrid type II study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246966/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246966/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><description>At a Swiss university hospital, an AI-based decision support system for assessing pressure injury risk was introduced on acute care wards. Despite good model performance, neither risk assessment nor preventive measures changed measurably, and only one ward used the system routinely. According to the study, factors such as benefit compared with the Braden Scale, documentation effort, integration into workflows and leadership stability were decisive, not algorithm performance.
+
+Frontiers in health services · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1s6s91n1xr.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Beyond Complete Blood Counts: Integrating Advanced Hematological Indices, Inflammatory Biomarkers, and Machine Learning for Early Disease Risk Prediction</title><link>https://doi.org/10.70957/1658-9823.1209</link><guid isPermaLink="true">https://doi.org/10.70957/1658-9823.1209</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A narrative review summarises literature from 2017 to 2025 on how advanced blood count indices, inflammatory markers and machine learning could contribute to early risk prediction for cancer, infections and ageing. The associations are consistent but nonspecific, and the ML models were rarely validated prospectively. The authors recommend a cautious introduction in which nurses are involved in follow-up and communication.
 
 Saudi Toxicology Journal · Study · International · published 23 Dec 2026
@@ -133,34 +158,5 @@ Summary automatically translated from German (Claude). The linked original is au
 
 Research Square · Preprint · International · published 16 Dec 2026
 In the archive: https://nursing-ai.org/en/article/07i2u6h1w9.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ AI motion analysis for nursing, medicine, therapy | LINDERA</title><link>https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</link><guid isPermaLink="true">https://lindera.de/de/blog/deep-tech-ki-bewegungsanalyse-pflege-medizin-therapie</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><description>The Berlin company LINDERA presents its computer vision AI, which measures gait and mobility parameters from a 30 to 40 second smartphone video, without sensors or markers. According to the company, the mobility analysis is a Class I medical device and is used in four countries with over 15,000 analyses per month in nursing, medicine and therapy.
-
-Lindera – Blog · Company news · International · published 18 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0lecakf1yn.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Sleep staging from smartphone audio: the Sleep Cycle algorithm against at-home polysomnography in a community and clinical sample</title><link>
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1?rss=1
-</link><guid isPermaLink="true">
-https://www.medrxiv.org/content/10.64898/2026.12.17.26370749v1?rss=1
-</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Preprint (not peer-reviewed): The Sleep Cycle algorithm, which determines sleep stages from smartphone audio alone, was compared with at-home polysomnography in 247 adults. Agreement across four sleep stages was substantial (kappa 0.656) and did not differ by sleep apnea severity. The results apply to people sleeping alone without loud ambient noise.
-
-medRxiv · Preprint · International · published 18 Dec 2026
-In the archive: https://nursing-ai.org/en/article/1oasqvz0ps.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Identification of Fall Risk Factors and Development of an Optimal Fall Prediction Model in Elderly General Surgical Oncology Patients: A Retrospective Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43208600/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43208600/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>Using data from 395 older patients in general surgical oncology (China Health and Retirement Longitudinal Study, 2018), researchers retrospectively searched for fall risk factors. They identified nine variables, including pain, hypertension and mobility abilities. Among four models, logistic regression performed best (AUC close to 0.8). The nomograms derived from it for first falls, subsequent falls and serious fall injuries reached AUC values of 0.856, 0.825 and 0.863.
-
-Health Science Reports · Study · International · published 17 Dec 2026
-In the archive: https://nursing-ai.org/en/article/0swry361wa.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Multiple Mediating Effects of Emotional Labor and Sleep Inertia Among ICU Nurses in the AI Era: A Cross-Sectional Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43207267/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43207267/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><description>A cross-sectional survey of 579 ICU nurses in six Chinese hospitals examined how professional resilience relates to a sense of calling. Emotional labor and sleep inertia mediated this relationship. Among nurses who used AI frequently, the indirect effect was markedly weaker (0.089 compared with 0.193). The authors therefore interpret frequent AI interaction as a possible new work burden.
-
-Journal of Nursing Management · Study · International · published 1 Jan 2026
-In the archive: https://nursing-ai.org/en/article/1knxrmm0y9.html
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Safety-Enhancing Digital and AI-Enabled Technologies in Nursing Homes: A Scoping Review of Reported Benefits and Implementation Barriers with Implications for Sustainable Smart Regions</title><link>https://doi.org/10.3390/su182412924</link><guid isPermaLink="true">https://doi.org/10.3390/su182412924</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A scoping review maps the benefits and implementation barriers of digital and AI-enabled safety technologies in nursing homes and other long-term care facilities. Of 131 sources, 73 related directly to this setting, most often covering telemedicine, wearable monitoring devices and fall detection. Need for training, disrupted workflows and lack of acceptance were consistently named as barriers. Comparative data on outcomes were sparse and inconsistent.
-
-Sustainability · Study · International · published 17 Dec 2026
-In the archive: https://nursing-ai.org/en/article/19pkaul172.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>
