@@ -1,88 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../feed.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest · Robotik &amp; Assistenzsysteme</title><link>https://nursing-ai.org/</link>
-<atom:link href="https://nursing-ai.org/feeds/thema-robotik-assistenzsysteme.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest · Robotik &amp; Assistenzsysteme</title><link>https://ki-pflege.github.io/pflege-ki-digest/</link>
+<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/thema-robotik-assistenzsysteme.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Robotik &amp; Assistenzsysteme. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>Gesundheit: Wenn die Pflege Verstärkung durch Roboter bekommt - Finanz und Wirtschaft</title><link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTJtLUhaaHJwY0NSZnduQ0M1Nm9zUkZrR2g4NnhjUnZTMXZmVldReEoxYWJ1MEhxZGdEUmxYbEo0RTJjLUZBbGEzTXkxWXRmMnRyRk5mZ1poLTY5d2x3MjNGTWp0SVZFWXd1OG9JWlJ6ckZsZ3hIZERhMFNlWlhkdFRYY3NHQll5S3JSTEdBNUk5Zw?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTJtLUhaaHJwY0NSZnduQ0M1Nm9zUkZrR2g4NnhjUnZTMXZmVldReEoxYWJ1MEhxZGdEUmxYbEo0RTJjLUZBbGEzTXkxWXRmMnRyRk5mZ1poLTY5d2x3MjNGTWp0SVZFWXd1OG9JWlJ6ckZsZ3hIZERhMFNlWlhkdFRYY3NHQll5S3JSTEdBNUk5Zw?oc=5</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Finanz und Wirtschaft befasst sich mit dem Einsatz von Robotern zur Unterstützung der Pflege. Nähere Angaben liegen nicht vor.
+
+Google News AT – KI Pflege · Bericht · veröffentlicht 29.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=187g8a51b7
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+<item><title>★ Autonomy and artificial intelligence: nursing robots and respect for the autonomy of older adult patients with physical limitations in the administration of medication</title><link>https://doi.org/10.35383/apuntes.v9i2.1536</link><guid isPermaLink="true">https://doi.org/10.35383/apuntes.v9i2.1536</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Robotik &amp; Assistenzsysteme</category><category>Ethik, Recht &amp; Vertrauen</category><description>Der bioethische Beitrag argumentiert, dass Pflegeroboter bei körperlich eingeschränkten, kognitiv klaren älteren Menschen die Autonomie gefährden können, etwa wenn jemand ein Medikament ablehnt. Da KI die praktische Urteilskraft für solche Situationen fehle, drohe Zwang. Der Einsatz sei bei bestimmten Pflegeaufgaben ethisch vertretbar, wenn menschliche Aufsicht gewährleistet ist.
+
+Apuntes de bioética · Studie · veröffentlicht 30.12.2026
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1qtvr6o158
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
 <item><title>Robotic Procedures On the Rise, But OR Infrastructure Still Lags</title><link>https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/robotic-procedures-on-the-rise-but-or-infrastructure-still-lags/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>In den USA wird fast ein Viertel aller Operationen robotergestützt durchgeführt, Tendenz steigend. Der Bericht thematisiert, dass die Infrastruktur in den Operationssälen damit nicht Schritt hält und Spitäler sich an die veränderten Anforderungen anpassen müssen.
 
 MedCity News · Bericht · veröffentlicht 23.12.2026
-Im Archiv: https://nursing-ai.org/artikel/1s242eu157.html
-Im Digest: https://nursing-ai.org/digest/2026-12-25.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1s242eu157
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-25.html</description></item>
 <item><title>★ KI in der Pflege: Wie gefährlich sind Pflegeroboter wirklich? - SRF</title><link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQdllmUmhHdEtPWFI5aVBqb0FIXzM2QTY1ZzlDYmd4bWFqX0YwWE53NXFyX1NyX1lZOXEweUszeVdMQTZpMVZVQnhBVDV4UXowUHdyTF94WlptbWN5S3AxRVFsa0s4cGJxeUNDN1BNbGFOVlRYdXUydjhReXRRMmpfMVNnY0JKSVFSSFpITDJIS0x4QjR0X1ZzNGhOWmQ1SHRPazkwYllxTG9INzZ3TlEzMDN1SnQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMitAFBVV95cUxQdllmUmhHdEtPWFI5aVBqb0FIXzM2QTY1ZzlDYmd4bWFqX0YwWE53NXFyX1NyX1lZOXEweUszeVdMQTZpMVZVQnhBVDV4UXowUHdyTF94WlptbWN5S3AxRVFsa0s4cGJxeUNDN1BNbGFOVlRYdXUydjhReXRRMmpfMVNnY0JKSVFSSFpITDJIS0x4QjR0X1ZzNGhOWmQ1SHRPazkwYllxTG9INzZ3TlEzMDN1SnQ?oc=5</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Ein SRF-Beitrag geht der Frage nach, wie gefährlich Pflegeroboter und KI in der Pflege tatsächlich sind. Weitere Details liegen nur im Titel vor.
 
 Google News AT – KI Pflege · Bericht · veröffentlicht 23.12.2026
-Im Archiv: https://nursing-ai.org/artikel/052vxod1ip.html
-Im Digest: https://nursing-ai.org/digest/2026-12-25.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=052vxod1ip
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-25.html</description></item>
 <item><title>★ Non-Invasive Sensor-Based Fall Detection for Ambient Assisted Living.</title><link>https://pubmed.ncbi.nlm.nih.gov/43232328/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43232328/</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Robotik &amp; Assistenzsysteme</category><description>Vorgestellt wird ein Sturzerkennungssystem für das häusliche Umfeld, das einen niedrig auflösenden Wärmesensor mit einem LiDAR-Sensor kombiniert und so die Privatsphäre schützen soll. In Tests mit mehreren Teilnehmenden unter kontrollierten Bedingungen erkannte es Körperhaltungen mit einer Genauigkeit von bis zu 97 % und Stürze mit einer Erkennungsrate von 79 %. Die Forschenden sehen darin eine Grundlage für künftige Überwachungssysteme für ältere Menschen.
 
 Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC) · Studie · veröffentlicht 01.07.2026
-Im Archiv: https://nursing-ai.org/artikel/1563xf81d1.html
-Im Digest: https://nursing-ai.org/digest/2026-12-25.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1563xf81d1
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-25.html</description></item>
 <item><title>★ Job demands or job resources? The dual role of artificial intelligence applications in the operating room on nurses' burnout: a scoping review based on the Job Demands-Resources model</title><link>https://openalex.org/works/W7253788952</link><guid isPermaLink="true">https://openalex.org/works/W7253788952</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Das Protokoll beschreibt ein geplantes Scoping Review auf Basis des Job-Demands-Resources-Modells. Es soll erfassen, welche neuen Belastungen und welche Entlastungen KI und robotergestützte Chirurgie für OP-Pflegepersonen mit sich bringen. Untersucht wird auch, wie sich das auf mentale Beanspruchung, Technostress, KI-Angst und Burnout auswirkt. Vorgesehen ist eine narrative Synthese ohne Metaanalyse.
 
 OSF Preprints (OSF Preprints) · Preprint · veröffentlicht 19.12.2026
-Im Archiv: https://nursing-ai.org/artikel/098rtq3171.html
-Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=098rtq3171
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-22.html</description></item>
 <item><title>Robotik in der Altenhilfe: Delegation sichtet Trends in China</title><link>https://www.altenheim.net/robotik-in-der-altenhilfe-delegation-sichtet-trends-in-china/</link><guid isPermaLink="true">https://www.altenheim.net/robotik-in-der-altenhilfe-delegation-sichtet-trends-in-china/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Eine deutsche Pflege-Delegation hat im November in China technologische Lösungen in der Altenhilfe besichtigt. Dabei wurden Systeme wie sprachgesteuerte Toilettensysteme und Roboter zur Unterstützung von Rollstuhlfahrern vorgestellt.
 
 Altenheim (Vincentz) · Bericht · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/16256o908y.html
-Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=16256o908y
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
 <item><title>★ Acceptance of Artificial Intelligence Among Older Adults With Chronic Disease: A Bibliometric Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43194796/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43194796/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Robotik &amp; Assistenzsysteme</category><category>Forschung &amp; Methoden</category><description>Eine bibliometrische Analyse der Forschung von 2004 bis August 2026 zur KI-Akzeptanz älterer Menschen mit chronischen Erkrankungen zeigt die USA, China und Großbritannien als führende Länder. Schwerpunkte waren unter anderem Pflegeroboter, Selbstmanagement-Schulung und Typ-2-Diabetes. Für das Pflegemanagement folgt daraus, KI so nützlich, verständlich und gut eingebettet zu gestalten, dass Akzeptanz verdient ist, ohne Autonomie, Würde oder menschliche Unterstützung zu schmälern.
 
 Journal of Nursing Management · Studie · veröffentlicht 01.01.2026
-Im Archiv: https://nursing-ai.org/artikel/1f9ique17w.html
-Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1f9ique17w
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
 <item><title>★ Engagement of Older Adults With Mild Cognitive Impairment in a Social Robot–Based Intervention: Multicountry Proof-of-Concept Study</title><link>https://aging.jmir.org/2026/1/e104686</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e104686</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>In einer Machbarkeitsstudie in Italien, der Schweiz und Norwegen nutzten ältere Menschen mit leichter kognitiver Beeinträchtigung sechs Monate lang die engAGE-Plattform aus sozialem Roboter, App und Aktivitätstracker. Ausgewertet wurden 44 von 50 Teilnehmenden; in der Interventionsgruppe nahmen subjektive Gedächtnisbeschwerden in einer unkontrollierten Analyse ab. Im kontrollierten Vergleich, der nur in Italien möglich war, zeigte die Interventionsgruppe geringere Einsamkeitswerte.
 
 JMIR Aging · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://nursing-ai.org/artikel/09tdw3s1jn.html
-Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=09tdw3s1jn
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
 <item><title>★ A scoping review of artificial intelligence applications and emerging trends in nursing practice</title><link>https://doi.org/10.1007/s44163-026-02960-z</link><guid isPermaLink="true">https://doi.org/10.1007/s44163-026-02960-z</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Robotik &amp; Assistenzsysteme</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 64 eingeschlossenen Quellen bildet KI-Anwendungen in der Pflege ab, etwa maschinelles Lernen, Sprachverarbeitung, Robotik und vernetzte Medizingeräte für Entscheidungsunterstützung, Monitoring und Dokumentation. Wiederkehrende Herausforderungen sind Datenschutz, algorithmische Verzerrung, Verantwortlichkeit und Integration in Arbeitsabläufe; generative KI wurde nicht untersucht. Daraus entwickelten die Autor:innen einen konzeptionellen Entscheidungsablauf mit drei Einführungsstufen, der noch empirisch geprüft werden muss.
 
 Discover Artificial Intelligence · Studie · veröffentlicht 08.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0809nmi1lz.html
-Im Digest: https://nursing-ai.org/digest/2026-12-10.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0809nmi1lz
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
 <item><title>★ Beyond the human dyad: An ethical reconceptualisation of person-centred fundamental care in an AI-mediated era.</title><link>https://pubmed.ncbi.nlm.nih.gov/43140298/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43140298/</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><category>Ethik, Recht &amp; Vertrauen</category><description>Ein philosophischer Beitrag fragt, ob durch KI und Robotik vermittelte Grundpflege personenzentriert bleiben kann, ohne moralische Verantwortung an Technik abzugeben. Technik könne zur Pflege beitragen, sei aber keine moralisch verantwortliche Pflegeperson. Gefordert werden Transparenz, wirksame menschliche Aufsicht, Wahlmöglichkeiten für Patient:innen, gerechter Zugang und eine klare institutionelle Verantwortung; eine Checkliste soll die Umsetzung erleichtern.
 
 Nursing Ethics · Studie · veröffentlicht 04.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0duwmjk0b6.html
-Im Digest: https://nursing-ai.org/digest/2026-12-07.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0duwmjk0b6
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-07.html</description></item>
 <item><title>★ Artificial Intelligence–Based Conversational Interventions for Older Adults’ Health: A Scoping Review</title><link>https://openalex.org/works/W7214569845</link><guid isPermaLink="true">https://openalex.org/works/W7214569845</guid><pubDate>Mon, 07 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Robotik &amp; Assistenzsysteme</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Ein Scoping Review nach JBI-Methodik erfasst KI-basierte Gesprächsinterventionen für ältere Menschen im Gesundheitswesen, von Chatbots und Sprachassistenten über soziale Roboter bis zu Systemen auf Basis großer Sprachmodelle. Betrachtet werden Gesundheitsergebnisse, Akzeptanz, Nutzbarkeit, Autonomiegrad der Systeme und die Rolle von Gesundheitsfachkräften einschließlich der Pflege. Ergebnisse werden im Ausgangstext nicht genannt.
 
 OSF Preprints (OSF Preprints) · Preprint · veröffentlicht 01.12.2026
-Im Archiv: https://nursing-ai.org/artikel/0rljbxw0e1.html
-Im Digest: https://nursing-ai.org/digest/2026-12-07.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0rljbxw0e1
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-07.html</description></item>
 <item><title>Lungenkrebsscreening für Österreich gefordert</title><link>https://www.derstandard.at/story/3000000351079/lungenkrebsscreening-fuer-oesterreich-gefordert?ref=rss</link><guid isPermaLink="true">https://www.derstandard.at/story/3000000351079/lungenkrebsscreening-fuer-oesterreich-gefordert?ref=rss</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Der Pneumologe Arschang Valipour fordert ein Lungenkrebsscreening für Österreich: Starke Raucher:innen sollen ab 55 Jahren regelmäßig untersucht werden. In der Wiener Klinik Floridsdorf unterstützt laut Bericht der erste Bronchoskopie-Roboter Österreichs bei der Diagnose.
 
 derStandard.at – Gesundheit · Bericht · veröffentlicht 25.11.2026
-Im Archiv: https://nursing-ai.org/artikel/0op9ayj08p.html
-Im Digest: https://nursing-ai.org/digest/2026-11-27.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0op9ayj08p
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-27.html</description></item>
 <item><title>Seeing Before Sticking: From AI-Assisted Vascular Recognition to Variant-Aware Upper-Limb Vascular Access-A Targeted Narrative Review and the AI-VASC Framework.</title><link>https://pubmed.ncbi.nlm.nih.gov/43083492/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43083492/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><category>Forschung &amp; Methoden</category><description>Ein gezieltes narratives Review mit 40 Berichten beleuchtet KI-gestützte Gefäßerkennung für venöse Zugänge am Arm. Belegt sind vor allem Strukturerkennung, präklinische Nadelführung und kleine Machbarkeitsstudien; keine Studie zeigte eine umfassende Erkennung anatomischer Varianten oder eine Vermeidung relevanter Komplikationen. Das daraus abgeleitete pflegeorientierte Rahmenmodell AI-VASC ist noch nicht validiert.
 
 Nursing Reports · Studie · veröffentlicht 17.11.2026
-Im Archiv: https://nursing-ai.org/artikel/1wiu96y1au.html
-Im Digest: https://nursing-ai.org/digest/2026-11-27.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1wiu96y1au
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-27.html</description></item>
 <item><title>★ KI-Roboter in der Pflege: TU Dresden schlägt sechsstufiges Sicherheitsmodell vor - ad-hoc-news.de</title><link>https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTG9zdjcwdjJjRnB5bUVzcUhXX1RiYUczMW5VbGgycUhpcjhleGphS1hWZDFOQmpyUUI4ZXlMTmtJYTltWkJpbkFxVURIeHZvY0VNamN1Qm9UdXNja1V5dTg2YnJWYU12NFVlSlhTMlRKRVlkQ2xLM1F6UG1uUlFtbjRUQjgyc1dNX1RBRUFYSTB1SVVXTUpMcjUtRFE1Mi1aVno4Tm96dnF4cFJ1aWZISWpwVEZuRXI1Wk8tMjVueldoRndWM2FkNQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTG9zdjcwdjJjRnB5bUVzcUhXX1RiYUczMW5VbGgycUhpcjhleGphS1hWZDFOQmpyUUI4ZXlMTmtJYTltWkJpbkFxVURIeHZvY0VNamN1Qm9UdXNja1V5dTg2YnJWYU12NFVlSlhTMlRKRVlkQ2xLM1F6UG1uUlFtbjRUQjgyc1dNX1RBRUFYSTB1SVVXTUpMcjUtRFE1Mi1aVno4Tm96dnF4cFJ1aWZISWpwVEZuRXI1Wk8tMjVueldoRndWM2FkNQ?oc=5</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Laut Bericht schlägt die TU Dresden ein sechsstufiges Sicherheitsmodell für KI-gestützte Roboter in der Pflege vor. Nähere Angaben zum Inhalt liegen in der Meldung nicht vor.
 
 Google News AT – KI Pflege · Firmen-News · veröffentlicht 26.11.2026
-Im Archiv: https://nursing-ai.org/artikel/0rgvwe21lc.html
-Im Digest: https://nursing-ai.org/digest/2026-11-27.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0rgvwe21lc
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-27.html</description></item>
 <item><title>★ Individual Innovativeness, General Attitudes Toward Artificial Intelligence, and Perceptions of an AI-Equipped Robotic Nursing Support System Among Intensive Care Nurses: An Analytical Cross-Sectional Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43089161/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43089161/</guid><pubDate>Fri, 27 Nov 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Robotik &amp; Assistenzsysteme</category><description>Befragt wurden 100 Intensivpflegepersonen eines Zentrums in Istanbul, die mit einem KI-gestützten Pflegeroboter arbeiten. Höhere individuelle Innovationsbereitschaft ging mit positiveren Einstellungen zu KI einher, ebenso frühere Schulungen zu KI und Robotik. 86 Prozent sahen beruflichen Nutzen und Arbeitsentlastung, 70 Prozent waren mit dem System zufrieden – dabei handelt es sich um Einschätzungen, nicht um gemessene klinische Ergebnisse.
 
 Healthcare · Studie · veröffentlicht 10.11.2026
-Im Archiv: https://nursing-ai.org/artikel/1ukwf7v17g.html
-Im Digest: https://nursing-ai.org/digest/2026-11-27.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1ukwf7v17g
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-27.html</description></item>
 <item><title>&quot;ROBOTIC DRUG DISPENSING AND PHARMACY AUTOMATION: TRANSFORMING MEDICATION MANAGEMENT THROUGH ADVANCED TECHNOLOGY&quot;</title><link>https://doi.org/10.5281/zenodo.24457564</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.24457564</guid><pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Robotik &amp; Assistenzsysteme</category><description>Preprint (nicht begutachtet): Die Übersichtsarbeit beschreibt Grundlagen, Einsatzbereiche, Vor- und Nachteile von Kommissionierrobotern und Apothekenautomatisierung, die Lagerung, Zählen, Verpacken, Etikettieren und Ausgabe von Medikamenten übernehmen und dabei etwa Barcode-Scans und KI nutzen. Genannt werden weniger Fehler, Entlastung von Pharmazeut:innen und bessere Lagerhaltung. Dem stehen hohe Anschaffungskosten, Wartung, Schulungsbedarf und die Einbindung in bestehende Systeme gegenüber.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 23.11.2026
-Im Archiv: https://nursing-ai.org/artikel/0yul12r14m.html
-Im Digest: https://nursing-ai.org/digest/2026-11-25.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0yul12r14m
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-25.html</description></item>
 <item><title>★ Projekt „Muroc“: Ein Roboter für Logistik und Patientenkontakt – damit er sich rechnet</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/pflegeroboter-der-charite-logistik-plus-patientenkontakt-56575</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/pflegeroboter-der-charite-logistik-plus-patientenkontakt-56575</guid><pubDate>Wed, 25 Nov 2026 12:00:00 +0100</pubDate><category>Robotik &amp; Assistenzsysteme</category><description>Leerlauf macht Pflegeroboter unwirtschaftlich. Im Projekt „Muroc“ soll ein neuer „Assistent“ der Charité deshalb Material selbst greifen und bis zum Point-of-Use bringen. In freien Phasen zwischen den Transporten soll er sich um Patient:innen kümmern und dabei auch Vitaldaten erfassen.
 
 kma Online – Aktuelle Nachrichten · Firmen-News · veröffentlicht 24.11.2026
-Im Archiv: https://nursing-ai.org/artikel/08v0st80ta.html
-Im Digest: https://nursing-ai.org/digest/2026-11-25.html</description></item>
+Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=08v0st80ta
+Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-11-25.html</description></item>
 </channel></rss>
