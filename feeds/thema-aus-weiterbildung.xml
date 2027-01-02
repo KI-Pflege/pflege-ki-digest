@@ -1,158 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../feed.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest · Aus- &amp; Weiterbildung</title><link>https://ki-pflege.github.io/pflege-ki-digest/</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/thema-aus-weiterbildung.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest · Aus- &amp; Weiterbildung</title><link>https://nursing-ai.org/</link>
+<atom:link href="https://nursing-ai.org/feeds/thema-aus-weiterbildung.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Aus- &amp; Weiterbildung. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>ARTIFICIAL INTELLIGENCE IN HEALTHCARE: TRANSFORMING CLINICAL DECISION-MAKING, PATIENT OUTCOMES, AND HEALTHCARE SERVICE DELIVERY</title><link>https://doi.org/10.84066/bsiv3i3i2026240</link><guid isPermaLink="true">https://doi.org/10.84066/bsiv3i3i2026240</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><description>Befragt wurden 300 Gesundheitsfachkräfte, darunter Ärzt:innen, Pflegepersonen und Verwaltungspersonal, in Krankenhäusern ausgewählter Regionen Pakistans zu ihrer Einschätzung von KI in Diagnostik, Behandlungsplanung und Patient:innenüberwachung. Die Fragebogenergebnisse auf Basis einer Gelegenheitsstichprobe unterstreichen das Potenzial von KI. Betont werden zudem verlässliche Infrastruktur, Schulung, Datenschutz und ethische Steuerung als Voraussetzungen.
+
+Bioscience Insights · Studie · veröffentlicht 31.12.2026
+Im Archiv: https://nursing-ai.org/artikel/1ebeusb1vj.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Forschende testeten 23 Versionen großer Sprachmodelle in drei gepaarten medizinischen Simulationen darauf, wie sie mit geänderten kausalen Annahmen umgehen. 37 von 49 auswertbaren Paaren (75,5 %) erfüllten die Hauptkriterien, doch auch korrekte Berichte enthielten teils nicht belegte Zusatzinterpretationen. Die Bewertung erfolgte durch ein Sprachmodell, deren Genauigkeit nicht unabhängig geprüft wurde.
+
+medRxiv · Preprint · veröffentlicht 31.12.2026
+Im Archiv: https://nursing-ai.org/artikel/13zt8gs1q0.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ The Impact of Management Approach in Healthcare Institutions on Organizational Innovation, Artificial Intelligence Literacy, and Ergonomic Culture</title><link>https://doi.org/10.58724/assam.1954357</link><guid isPermaLink="true">https://doi.org/10.58724/assam.1954357</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Befragt wurden 307 Intensivpflegepersonen in der Provinz Diyarbakır in der Türkei zu organisationaler Innovation, KI-Kompetenz und ergonomischer Kultur. Organisationale Innovation hing positiv mit der ergonomischen Kultur zusammen, auch KI-Kompetenz stand in signifikantem Zusammenhang mit ihr. Zudem zeigten sich Unterschiede nach Ausbildungsniveau und Berufserfahrung.
+
+ASSAM Uluslararası Hakemli Dergi · Studie · veröffentlicht 01.01.2027
+Im Archiv: https://nursing-ai.org/artikel/0xbvsne1p5.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ Behavioral Personas of Generative Artificial Intelligence Use Among Clinical Nurses: A Qualitative Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43259544/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43259544/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Aus Interviews mit 22 klinisch tätigen Pflegepersonen leitete ein Forschungsteam vier Nutzungstypen generativer KI ab: vorsichtige Unterstützung, effizienzorientierte Delegation, befähigende Zusammenarbeit und kognitives Auslagern. Sie unterscheiden sich vor allem darin, wie viel Denkarbeit abgegeben wird und wie stark Überprüfung und fachliche Verantwortung bei der Pflegeperson bleiben. Für das Pflegemanagement empfehlen die Autor:innen differenzierte Schulungen, eine Einstufung von Aufgaben nach Risiko und klare Prüfpflichten.
+
+Journal of Nursing Management · Studie · veröffentlicht 01.01.2026
+Im Archiv: https://nursing-ai.org/artikel/0sofkqf0fv.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ ประสิทธิผลของโปรแกรม 3ED แห่งการเรียนรู้ ในการพัฒนาทักษะดิจิทัล และความสามารถการเขียนและการใช้ Prompt ในการเรียนรายวิชาปฏิบัติการพยาบาล</title><link>https://openalex.org/works/W7255486193</link><guid isPermaLink="true">https://openalex.org/works/W7255486193</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>An der Nakhon Pathom Rajabhat University in Thailand absolvierten 45 Pflegestudierende des dritten und vierten Jahres das „3ED Learning Program“: sechs kurze Einheiten mit insgesamt 105 Minuten über vier Wochen, unter anderem zum Schreiben von Prompts anhand pflegerischer Fallbeispiele und zu digitaler Ethik. In der Selbsteinschätzung stiegen die digitalen Fähigkeiten von 37,73 auf 46,27 Punkte, die Prompt-Kompetenz von 35,24 auf 46,98 Punkte; eine Kontrollgruppe gab es nicht.
+
+The Academic and Nursing Journal of Boromarajonani College of Nursing, Chakriraj · Studie · veröffentlicht 30.12.2026
+Im Archiv: https://nursing-ai.org/artikel/07pmtgv1kr.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ Digital Competencies and AI Literacy in Nursing Education: A Systematic Review</title><link>https://doi.org/10.64923/ceniiac.e0012</link><guid isPermaLink="true">https://doi.org/10.64923/ceniiac.e0012</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Ein systematischer Review fasst 22 Studien mit 5.130 Teilnehmenden zu digitalen Kompetenzen und KI-Kompetenz in der Pflegeausbildung zusammen. Günstigere Lernergebnisse zeigten sich, wenn Technologien an klare Aufgaben, strukturierte Didaktik, Begleitung durch Lehrende und passende Infrastruktur gekoppelt waren. KI-gestützte Lehrstrategien lieferten allerdings uneinheitliche Ergebnisse und waren herkömmlichen Ansätzen nicht durchgängig überlegen.
+
+Ceniiac · Studie · veröffentlicht 31.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0p9va9n0jq.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ The Relationship Between Artificial Intelligence Literacy and Attitudes Toward Artificial Intelligence Among Nursing Students</title><link>https://doi.org/10.14744/jern.2026.59752</link><guid isPermaLink="true">https://doi.org/10.14744/jern.2026.59752</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>In einer Querschnittsbefragung von 478 Pflegestudierenden hing höhere KI-Kompetenz mäßig stark mit einer positiveren Einstellung zu KI zusammen (r=0,502). Beide Werte unterschieden sich je nach Studienjahr, Interesse an KI und Wissen über KI-Anwendungen in Gesundheitswissenschaften und Pflege. Die Autor:innen empfehlen, KI-Kompetenz gezielt in die Pflegeausbildung aufzunehmen.
+
+Journal of Education and Research in Nursing · Studie · veröffentlicht 13.08.2026
+Im Archiv: https://nursing-ai.org/artikel/1emzgkw0qo.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ Optimists, Realists, and Traditionalists: Profiling Nursing Students' Engagement with Artificial Intelligence (AI) in Pediatric Nursing Education</title><link>https://doi.org/10.14744/jern.2026.03064</link><guid isPermaLink="true">https://doi.org/10.14744/jern.2026.03064</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>241 Pflegestudierende eines Kurses in Kinderkrankenpflege wurden nach ihrer Haltung zu KI in drei Gruppen eingeteilt: Optimist:innen (95), Realist:innen (102) und Traditionalist:innen (44). Die Optimist:innen nutzten KI in der Praxis und bei der Vorbereitung auf Praxiseinsätze am häufigsten, die Traditionalist:innen am seltensten, zudem äußerten sie die negativsten Einstellungen und das geringste Vertrauen. Das Forschungsteam plädiert für differenzierte Lehransätze statt eines einheitlichen Curriculums.
+
+Journal of Education and Research in Nursing · Studie · veröffentlicht 13.08.2026
+Im Archiv: https://nursing-ai.org/artikel/1pkicyl15v.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
 <item><title>Students’ attitudes towards artificial intelligence: A scale validity and reliability study</title><link>https://doi.org/10.5604/01.3001.0056.2039</link><guid isPermaLink="true">https://doi.org/10.5604/01.3001.0056.2039</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Forschende haben die türkische Fassung der Student Attitudes toward Artificial Intelligence Scale (SATAIS) mit 326 Pflegestudierenden einer staatlichen Universität geprüft. Wie im Original ergab sich eine Struktur mit drei Faktoren, alle 26 Items blieben erhalten, und interne Konsistenz sowie Test-Retest-Reliabilität wurden bestätigt. Das Instrument eignet sich damit laut den Autor:innen, um Einstellungen von Pflegestudierenden in der Türkei zu KI zu erfassen.
 
 Progress in Health Sciences · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0y63ny80fe
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0y63ny80fe.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>The Recursive Inheritance of Knowledge: Artificial Intelligence and the Missing Witness</title><link>https://doi.org/10.5281/zenodo.25721115</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25721115</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Preprint (nicht begutachtet): Anlass des Essays ist eine US-Umfrage zur Hebammenversorgung, deren 25.000 Befragte per KI-Simulation von Aaru erzeugt wurden, während etwa Medienberichte diesen Umstand teils nicht erwähnten. Untersucht wird, wie aus menschlicher Erfahrung abgeleitetes Wissen über KI zurück in die Öffentlichkeit gelangt und dort als Erfahrungsevidenz erscheint, obwohl niemand die beschriebenen Umstände selbst erlebt hat.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1xqyvx80oe
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1xqyvx80oe.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>Learning Medical Terminology through AI-Assisted TikTok Projects: Nursing and Midwifery Students’ Experiences</title><link>https://doi.org/10.21009/ijlecr.v12i2.75128</link><guid isPermaLink="true">https://doi.org/10.21009/ijlecr.v12i2.75128</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>45 Pflege- und Hebammenstudierende an der STIKes Flora lernten medizinische Fachbegriffe auf Englisch in einem zwölf Einheiten umfassenden Projekt, bei dem sie mit KI-Unterstützung TikTok-Videos erstellten. In Interviews beschrieben sie das Lernen als angenehm und praxisnah, nutzten KI als Gerüst mit Selbstkontrolle und Korrektur durch Lehrende, sahen aber Probleme bei Aussprache, Netzverbindung, Bezahlfunktionen und KI-Genauigkeit. Lernzuwächse wurden nicht objektiv gemessen, die Ergebnisse spiegeln nur Wahrnehmungen wider.
 
 IJLECR - INTERNATIONAL JOURNAL OF LANGUAGE EDUCATION AND CULTURE REVIEW · Studie · veröffentlicht 29.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1taxdu71ah
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1taxdu71ah.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>Integrating generative artificial intelligence facilitates faculty interaction network and role transition in a biostatistics curriculum</title><link>https://doi.org/10.1038/s41746-026-03376-w</link><guid isPermaLink="true">https://doi.org/10.1038/s41746-026-03376-w</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>In einer zweijährigen Aktionsforschung zu einem Biostatistik-Curriculum für Studierende der Pflege, Pharmazie und medizinischen Biotechnologie wurde generative KI zuerst als Tutor und dann als Partner beim Lösen von Fallaufgaben genutzt. Die Analyse von Reflexionsprotokollen und 4697 LINE-Nachrichten zeigt, dass sich die Lehrenden von Wissensvermittler:innen zu Begleiter:innen kritischen Fragens entwickelten. Für den Austausch über Fachgrenzen hinweg braucht es bewusst geschaffene Strukturen.
 
 npj Digital Medicine · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0xg5kdd0hb
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0xg5kdd0hb.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>Leveraging System Analytics to Improve Nursing Practice Through Targeted Clinical Education.</title><link>https://pubmed.ncbi.nlm.nih.gov/43257800/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43257800/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Der Beitrag beschreibt, wie sich Systemanalysedaten nutzen lassen, um die Pflegepraxis durch gezielte klinische Schulungen zu verbessern. Ein Abstract liegt nicht vor.
 
 Computers, informatics, nursing : CIN · Studie · veröffentlicht 24.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1u7ouzc0x0
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1u7ouzc0x0.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Human-Artificial Intelligence Collaboration in Psychiatric and Mental Health Nursing: Nursing Roles, Clinical Accountability, and Person-Centred Care-A Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43251634/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43251634/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 15 Studien prüfte, wie Aufgaben, Entscheidungsbefugnis und Verantwortung zwischen Pflegepersonen und KI in der psychiatrischen Pflege verteilt sind. Nur drei Studien beobachteten Pflegepersonen im realen oder prototypischen Arbeitsablauf, Eskalationswege beschrieben nur drei, ein formaler Verantwortungsrahmen wurde nie empirisch evaluiert. Die Evidenz spricht für KI als Ergänzung, nicht als autonome Instanz, stützt sich aber vor allem auf Simulationen.
 
 Journal of Nursing Scholarship · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1wc0pxh0xb
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1wc0pxh0xb.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Artificial Intelligence in Cardiovascular Imaging Education: A Scoping Review of Educational Applications, Training Platforms, and Future Directions</title><link>https://doi.org/10.1093/ehjimp/qyag210</link><guid isPermaLink="true">https://doi.org/10.1093/ehjimp/qyag210</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review hat untersucht, wie KI und Simulation in der Ausbildung für kardiovaskuläre Bildgebung eingesetzt werden: Von 2.710 Treffern wurden 19 Studien eingeschlossen, 18 davon zur Echokardiographie oder zum kardialen Point-of-Care-Ultraschall. Pflegepersonen waren in 4 Studien die Lernenden. Die Ergebnisse sind gemischt; KI-gestützte Bildaufnahme und Simulation könnten den Einstieg ins Echo-Training unterstützen, die Evidenz ist aber begrenzt, heterogen und überwiegend kurzfristig.
 
 European Heart Journal - Imaging Methods and Practice · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=02j0am90jm
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/02j0am90jm.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Defining Sustainable Intensive Care: An Etymological, Empirical, and AI-Assisted Concept Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43256824/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43256824/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Was nachhaltige Intensivpflege bedeutet, wurde aus drei Perspektiven analysiert: sprachgeschichtlich, mittels Befragung von 35 Studierenden der Intensivpflege-Weiterbildung und über Abfragen bei ChatGPT, Microsoft Copilot und Scopus AI. Die Befragten betonten ethische Entscheidungen, Wohlbefinden des Personals, Kompetenz und Patient:innenoutcomes, die KI-Tools vor allem geringere Umweltbelastung bei sicherer Versorgung. Nachhaltigkeit umfasst demnach evidenzbasierte Standards, Patient:innensicherheit, Umweltbewusstsein und ausreichende Ressourcen.
 
 Scandinavian Journal of Caring Sciences · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0nuvenp0qn
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0nuvenp0qn.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253706/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253706/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Zwanzig häufige Fragen zur Kolostomieversorgung wurden ChatGPT, Gemini und Perplexity gestellt und die Antworten nach Lesbarkeit, Verlässlichkeit und Qualität bewertet. ChatGPT schnitt bei mehreren Lesbarkeitsmaßen günstig ab, Perplexity bei Verlässlichkeit und Qualität der Patient:inneninformation; keine Plattform war in allen Bereichen vorne. KI-Antworten können die Stomaschulung durch Pflegepersonen ergänzen, aber nicht ersetzen.
 
 The American Journal of Surgery · Studie · veröffentlicht 23.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=06c83od16f
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/06c83od16f.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Accuracy and Agreement of ChatGPT-4o in Generating Nursing Care Plans Using the Omaha System.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253335/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253335/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><description>ChatGPT-4o erstellte auf Basis von Fallzusammenfassungen von 36 Pflegestudierenden Pflegepläne nach dem Omaha-System, die mit den Plänen der Studierenden verglichen wurden. Von 3205 generierten Codes und Konzepten stimmten 18,22 % überein, 35,73 % kamen nur von der KI und passten nicht zum Fall. Bei physiologischen Problemen war die Übereinstimmung höher als im psychosozialen Bereich, KI-Pläne sollten daher von Pflegepersonen geprüft werden.
 
 CIN: Computers, Informatics, Nursing · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1ybyver0pa
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1ybyver0pa.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ AI-assisted Teach-back training with nurse educator-calibrated feedback for nursing students: An exploratory randomized educational intervention study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43250667/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43250667/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>In einer explorativen randomisierten Studie mit 140 Pflegestudierenden wurde vier Wochen lang Teach-back-Training mit KI-simulierten Patient:innen und von Lehrenden überprüftem Feedback mit herkömmlichem Unterricht verglichen. Die KI-Gruppe erzielte kurzfristig bessere Werte bei Gesundheitsberatungsfähigkeit, Kommunikation, Teach-back-Leistung und Selbstwirksamkeit. Wegen unterschiedlicher Trainingsstrukturen lassen sich die Effekte laut Autor:innen nicht allein der KI zuschreiben.
 
 Nurse Education Today · Studie · veröffentlicht 21.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=08ta2ia0tn
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/08ta2ia0tn.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ การเขียนสถานการณ์จำลองเสมือนจริงในการเรียนการสอน นักศึกษาพยาบาล: จากทฤษฎีสู่การนำไปใช้</title><link>https://openalex.org/works/W7255132318</link><guid isPermaLink="true">https://openalex.org/works/W7255132318</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Der thailändische Fachartikel erklärt, wie Lehrende Simulationsszenarien für Pflegestudierende entwickeln, gestützt auf die INACSL-Standards und Literatur. Er führt von Lernzielen über Szenarioverlauf, Prebriefing und Debriefing bis zu Validierung und Pilottest. Zusätzlich enthält er einen Leitfaden, generative KI als unterstützendes Werkzeug und Mitgestalterin bei der Szenarioentwicklung einzusetzen.
 
 Kuakarun Journal of Nursing · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1r1zrak1hw
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1r1zrak1hw.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Artificial Intelligence in Nursing Education: A Critical Review</title><link>https://doi.org/10.9734/ajrnh/2026/v9i1447</link><guid isPermaLink="true">https://doi.org/10.9734/ajrnh/2026/v9i1447</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Ein kritisches narratives Review ordnet den Einsatz von KI in der Pflegeausbildung von Chatbots bis zu großen Sprachmodellen ein. Kontrollierte Studien zeigen meist günstige Kurzzeiteffekte, einige aber keinen Vorteil gegenüber herkömmlichem Unterricht; die Evidenz stammt überwiegend aus kleinen, kurzen Einzelstandortstudien. KI kann gezielte Lernaufgaben unterstützen, Behauptungen einer Transformation gehen jedoch über die Datenlage hinaus.
 
 OpenAlex – KI + Pflege · Studie · veröffentlicht 27.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=096b1t3019
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/096b1t3019.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Artificial intelligence use and academic performance among nursing students: a cross-sectional study in Saudi Arabia</title><link>https://doi.org/10.7717/peerj.22122</link><guid isPermaLink="true">https://doi.org/10.7717/peerj.22122</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>An der Taif University in Saudi-Arabien wurden 195 Pflegestudierende zu KI-Nutzung und Studienleistung befragt. Fast alle (98,5 %) nutzten KI-Tools fürs Lernen, meist ChatGPT, und äußerten sich positiv und zufrieden. Ein durchgängiger Zusammenhang zwischen KI-Nutzung und Notendurchschnitt zeigte sich in der Querschnittsstudie nicht.
 
 PeerJ · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0x0yfya05p
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0x0yfya05p.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Graduate nursing students' experience with generative artificial intelligence</title><link>https://doi.org/10.55976/jdh.52026172713-23</link><guid isPermaLink="true">https://doi.org/10.55976/jdh.52026172713-23</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>18 Masterstudierende der Pflege an einer US-Hochschule beschrieben nach einer Aufgabe mit generativer KI deren Nutzen und Grenzen. Wer bereits KI-Erfahrung hatte, beurteilte die Genauigkeit der Ergebnisse kritischer. Ausgewertet wurde mit einer Kombination aus manueller Themenanalyse und Sprachverarbeitung, die sich als hilfreich erwies.
 
 Journal of Digital Health · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1627kjn0sk
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1627kjn0sk.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Preparing nurses for AI-enabled healthcare: A transformative education and lifelong learning framework for professional competency development</title><link>https://doi.org/10.65655/ocp.oj-tell.197</link><guid isPermaLink="true">https://doi.org/10.65655/ocp.oj-tell.197</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Ein kritisches narratives Review auf Basis von zehn ausgewählten Publikationen beleuchtet, wie Pflegepersonen auf KI im Gesundheitswesen vorbereitet werden. Es zeigt Lücken zwischen positiven Einstellungen und tatsächlicher Kompetenz, fragmentierte Curricula und ungleichen Zugang zu Fortbildung. Das vorgeschlagene TACLL-Framework mit sechs Kompetenzbereichen versteht KI-Kompetenz als laufend zu erneuernde Fähigkeit, muss aber erst empirisch überprüft werden.
 
 Open Journal of Transformative Education &amp; Lifelong Learning · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0dkz3ii0qe
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0dkz3ii0qe.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Trends in Generative Artificial Intelligence in Nursing Research: A Text Network Analysis</title><link>https://doi.org/10.34089/jknr.2026.10.4.7</link><guid isPermaLink="true">https://doi.org/10.34089/jknr.2026.10.4.7</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Mit einer Textnetzwerkanalyse von 493 Abstracts aus den Jahren 2022 bis 2025 wurde untersucht, wie die Pflegeforschung zu generativer KI strukturiert ist. Am häufigsten kamen „ChatGPT“, „Pflegestudierende“ und „Pflegefachpersonen“ vor. Die Forschung gliedert sich in drei Achsen: Werkzeugnutzung, Pflegeausbildung und klinische Praxis rund um die Patient:innenversorgung, was als Grundlage für KI-Kompetenzschulungen und sichere Anwendungsstandards dienen soll.
 
 OpenAlex – KI + Pflege · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0impvxy1dx
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0impvxy1dx.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ A Meta-synthesis of nursing students’ experiences with generative artificial intelligence-assisted learning</title><link>https://doi.org/10.3389/fmed.2026.1874158</link><guid isPermaLink="true">https://doi.org/10.3389/fmed.2026.1874158</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einer Metasynthese wurden 18 qualitative Studien zu den Erfahrungen von Pflegestudierenden mit generativer KI beim Lernen ausgewertet. Vier Kernbefunde zeigen sich: Befähigung und Herausforderungen zugleich, ein Spannungsfeld zwischen Technik und pflegerischer Menschlichkeit, unterschiedliche Erfahrungen unter praktischen Einschränkungen sowie der Wunsch nach Unterstützung und Bildungsreform. Gefordert werden mehr KI-Kompetenz, ethisches Bewusstsein und klare Leitlinien in der Ausbildung.
 
 Frontiers in Medicine · Studie · veröffentlicht 16.07.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=19luyp41wr
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/19luyp41wr.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Development and Effectiveness of EdTech and Generative AI-Based Education Programs for Nursing Students: An Integrative Literature Review</title><link>https://doi.org/10.23149/jdp.2026.5.4.307</link><guid isPermaLink="true">https://doi.org/10.23149/jdp.2026.5.4.307</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Ein integratives Review fasst 16 Studien (2020–2026) zu Bildungsprogrammen mit EdTech und generativer KI wie ChatGPT für Pflegestudierende zusammen. Berichtet werden positive Effekte etwa auf kritisches Denken, Selbstregulation, KI-Kompetenz, Selbstwirksamkeit und klinische Kompetenzen, allerdings bei hohem Selektionsbias. Empfohlen wird, kritische KI-Kompetenz und bioethische Prinzipien in Curricula zu verankern und längerfristig zu evaluieren.
 
 디지털정책학회지 · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1454o791sl
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1454o791sl.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Effect of Surgical Nurses Educational Intervention Regarding Artificial Intelligence on Nurses' Performance and Attitude for Children's Preoperative Anxiety</title><link>https://doi.org/10.21608/sjns.2026.524873.1135</link><guid isPermaLink="true">https://doi.org/10.21608/sjns.2026.524873.1135</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Am Sohag University Hospital erhielten Pflegepersonen der Kinderchirurgie eine Schulung zum Einsatz von KI gegen präoperative Angst bei Kindern; quasi-experimentell verglichen wurden je 22 Pflegepersonen und je 50 Kinder pro Gruppe. Wissen, Einstellung und Verhalten verbesserten sich in der Interventionsgruppe stärker, die von ihr betreuten Kinder zeigten geringere Angstwerte. Die Autor:innen empfehlen größere, randomisierte Multicenterstudien.
 
 Sohag Journal of Nursing Science · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1gqykdt0oc
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1gqykdt0oc.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>care:xpo 2027: „Das Lernen wandert dorthin, wo die Situation entsteht, an den Point of Care“</title><link>https://www.altenpflege-online.net/?p=34216</link><guid isPermaLink="true">https://www.altenpflege-online.net/?p=34216</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><description>Vor der care:xpo in Nürnberg, die von 20. bis 22. April 2027 stattfindet, spricht SuperNurse-Gründerin Judith Ebel im Interview über ihr Angebot. Es geht um kurze Lerneinheiten und gezielte Übersetzungen, die Pflegekräfte im Alltag unterstützen sollen, sowie um die künftige Rolle von Präsenzformaten und KI in der Fortbildung.
 
 Altenpflege (Vincentz) · Bericht · Heftdatum 09.03.2027
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0853ofm1cr
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-29.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0853ofm1cr.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 <item><title>★ AI-nurse collaboration for peritoneal dialysis education: a feasibility study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246375/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246375/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Drei Sprachmodelle erstellten auf Basis anonymisierter Krankenakten von 30 Peritonealdialyse-Patient:innen Schulungsmaterialien, die 8 Fachexpert:innen bewerteten; Deepseek-R1 und Qwen3 schnitten besser ab als ChatGPT-4o. Wenn eine Fachpflegeperson den KI-Entwurf überarbeitete, waren die Materialien besser als rein pflegegeleitet erstellte und entstanden effizienter. Auch Patient:innen bewerteten Lesbarkeit und Vollständigkeit dieser Materialien höher.
 
-Frontiers in nephrology · Studie · veröffentlicht 11.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0y79hmx021
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-29.html</description></item>
-<item><title>★ Preparing nurses for an artificial intelligence-enabled healthcare future: a framework for nursing education, digital competence and professional transformation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43245439/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43245439/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Aus- &amp; Weiterbildung</category><category>Forschung &amp; Methoden</category><description>Der Beitrag stellt einen Rahmen vor, wie Pflegepersonen durch Ausbildung und digitale Kompetenzen auf eine KI-gestützte Gesundheitsversorgung vorbereitet werden können. Ein Abstract liegt nicht vor.
-
-Journal of research in nursing : JRN · Studie · veröffentlicht 22.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1mtuvwb0k5
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-29.html</description></item>
-<item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>In einem Kurs zur reproduktiven Gesundheit für Studierende der Hebammenkunde und Nurse Practitioners wurden angepasste Google-Gem-Chatbots eingesetzt: Die Studierenden bearbeiteten selbstständig fünf sich entwickelnde Fallszenarien anhand der US-Kriterien zur medizinischen Eignung von Verhütungsmethoden (USMEC). Laut Befragung fühlten sie sich sicher, Fehler zu machen, und die Mehrheit berichtete mehr Wissen und Sicherheit bei der Anwendung der Kriterien. Die Lehrenden müssen die Simulationen laut den Autor:innen weiterhin begleiten.
-
-Journal of midwifery &amp; women's health · Studie · veröffentlicht 27.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=06cj9n11tz
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-28.html</description></item>
-<item><title>Sustainable health management in Saudi Arabian mass gatherings: a conceptual framework for digital climate-health adaptation</title><link>https://doi.org/10.3389/fpubh.2026.2051887</link><guid isPermaLink="true">https://doi.org/10.3389/fpubh.2026.2051887</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Forschung &amp; Methoden</category><description>Für Massenveranstaltungen in Saudi-Arabien wie die Hajj-Pilgerfahrt schlagen Forschende ein konzeptuelles Modell vor, das tragbare Biosensoren, Umweltdaten und erklärbare KI kombiniert, um Hitzebelastung früh zu erkennen und eine pflegegeleitete Triage zu unterstützen. Gemeindepflegepersonen sollen so vor einer klinischen Verschlechterung handeln können. Die erwarteten Vorteile sind laut Autor:innen bislang nicht belegt, als Nächstes braucht es Pilotversuche, Simulationen und Feldstudien.
-
-Frontiers in Public Health · Studie · veröffentlicht 24.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0od60y00zb
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
-<item><title>Cross-sectional Study to assess the Knowledge, Attitude, Responsible Practice and Utilization of Generative Artificial Intelligence among Nursing Faculty in Nursing colleges southern District Tamil Nadu:</title><link>https://doi.org/10.21203/rs.3.rs-11945742/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11945742/v1</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Preprint (nicht begutachtet): Im Oktober 2026 wurden 218 Lehrende aus 18 Pflegeschulen in den Distrikten Tenkasi und Tirunelveli (Tamil Nadu, Indien) zu generativer KI befragt. Obwohl 93,1 % sie zumindest gelegentlich nutzten, hatten nur 19,3 % eine formale KI-Schulung, und das Wissen über die Grenzen der Tools war am schwächsten. Als größte Hürden nannten die Befragten Kosten kostenpflichtiger Tools (52,8 %) und fehlende Schulungen an der eigenen Einrichtung (46,8 %).
-
-Research Square · Preprint · veröffentlicht 25.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=05p5zb404u
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
-<item><title>Generative artificial intelligence in Nursing Simulation: From Application to Evidence and Governance.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243336/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243336/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Der Beitrag befasst sich laut Titel mit generativer KI in der Pflegesimulation, von der Anwendung über die Evidenz bis zu Fragen der Steuerung und Regulierung. Ein Abstract liegt nicht vor.
-
-Asian Nursing Research · Studie · veröffentlicht 08.10.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=03h4mi50n5
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
-<item><title>★ Student and educator perceptions of Generative Artificial Intelligence misuse in undergraduate nursing education: An Integrative review</title><link>https://openalex.org/works/W7163850624</link><guid isPermaLink="true">https://openalex.org/works/W7163850624</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Forschung &amp; Methoden</category><description>Preprint (nicht begutachtet): Ein integratives Review widmet sich der Frage, wie Pflegestudierende und Lehrende den Missbrauch generativer KI wie ChatGPT in der grundständigen Pflegeausbildung wahrnehmen und erleben. Im Fokus steht, wie Missbrauch definiert und verhindert wird, da Abkürzungen im Studium Folgen für klinisches Denken und Patientensicherheit haben können. Ergebnisse sind im Ausgangstext nicht angeführt.
-
-Open Science Framework · Preprint · veröffentlicht 22.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0xcajl115l
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
-<item><title>★ Artificial Intelligence Utilization in Nursing Professional Courses Among Senior Nursing Students: Extent, Access, Familiarity, and Institutional Support</title><link>https://doi.org/10.65166/0ejte403</link><guid isPermaLink="true">https://doi.org/10.65166/0ejte403</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><description>Unter 190 Pflegestudierenden im vierten Jahr wurde erhoben, wie sie KI in zwei Pflege-Fachkursen nutzen. Am häufigsten genannt wurden Canva (96,84 %) und ChatGPT (97,89 %); die Vertrautheit mit KI war hoch, die institutionelle Unterstützung wurde schwächer bewertet, Seminare und Schulungen am schlechtesten. Die Autor:innen sehen Bedarf an strukturiertem KI-Kompetenztraining, klaren Vorgaben und Übungen zur Prüfung von Informationen.
-
-Asian Journal of Educational Leadership, Management and Pedagogy · Studie · veröffentlicht 25.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0jemekk0m9
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
-<item><title>★ Artificial Intelligence in Nursing Education: Innovative Approaches and Future Perspectives</title><link>https://doi.org/10.53490/egehemsire.1740214</link><guid isPermaLink="true">https://doi.org/10.53490/egehemsire.1740214</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><description>Eine Literaturübersicht über Arbeiten von 2019 bis 2025 beschreibt, wie KI in der Pflegeausbildung eingesetzt wird, etwa über Simulationen, Virtual Reality, personalisierte Lernplattformen und Entscheidungsunterstützung. Vorteilen wie interaktivem Lernen und Entlastung der Lehrenden stehen Datenschutz, ethische Fragen, Kosten und weniger menschlicher Austausch gegenüber. Empfohlen werden aktualisierte Curricula, Technikschulungen für Lehrende und rechtliche Rahmenbedingungen.
-
-Ege Üniversitesi Hemşirelik Fakültesi Dergisi · Studie · veröffentlicht 24.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0pg0ww91x7
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
+Frontiers in Nephrology · Studie · veröffentlicht 11.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0y79hmx021.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 </channel></rss>

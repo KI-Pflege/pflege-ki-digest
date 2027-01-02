@@ -1,158 +1,158 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../feed.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest · Politik, Finanzierung &amp; Organisation</title><link>https://ki-pflege.github.io/pflege-ki-digest/</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/thema-politik-finanzierung-organisation.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest · Politik, Finanzierung &amp; Organisation</title><link>https://nursing-ai.org/</link>
+<atom:link href="https://nursing-ai.org/feeds/thema-politik-finanzierung-organisation.xml" rel="self" type="application/rss+xml"/>
 <description>Auswahl: Politik, Finanzierung &amp; Organisation. Ausgewählte Meldungen und Studien zu KI in der Pflege, kurz zusammengefasst und mit Quelle. Kurzfassungen automatisch erstellt und vor Veröffentlichung von Hand freigegeben; maßgeblich sind die verlinkten Originale.</description>
-<language>de-AT</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>de-AT</language><lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>A narrative review of frontier prevention and improvement strategies of perioperative neurocognitive disorder.</title><link>https://pubmed.ncbi.nlm.nih.gov/43264580/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43264580/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Die narrative Übersichtsarbeit behandelt perioperative neurokognitive Störungen einschließlich postoperativen Delirs, ihre möglichen Mechanismen und Präventionsstrategien wie Frühmobilisation, Schlafoptimierung oder multimodale Schmerztherapie. Deren Wirkung variiert je nach Population und Protokoll. KI-gestützte Risikovorhersage und tragbare digitale Biomarker stehen noch in einem explorativen Stadium und beruhen meist auf kleinen monozentrischen Studien mit kurzfristigen Endpunkten.
+
+Frontiers in Aging Neuroscience · Studie · veröffentlicht 17.12.2026
+Im Archiv: https://nursing-ai.org/artikel/14bkjgb0zi.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
+<item><title>★ Digital Competencies and AI Literacy in Nursing Education: A Systematic Review</title><link>https://doi.org/10.64923/ceniiac.e0012</link><guid isPermaLink="true">https://doi.org/10.64923/ceniiac.e0012</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Ein systematischer Review fasst 22 Studien mit 5.130 Teilnehmenden zu digitalen Kompetenzen und KI-Kompetenz in der Pflegeausbildung zusammen. Günstigere Lernergebnisse zeigten sich, wenn Technologien an klare Aufgaben, strukturierte Didaktik, Begleitung durch Lehrende und passende Infrastruktur gekoppelt waren. KI-gestützte Lehrstrategien lieferten allerdings uneinheitliche Ergebnisse und waren herkömmlichen Ansätzen nicht durchgängig überlegen.
+
+Ceniiac · Studie · veröffentlicht 31.12.2026
+Im Archiv: https://nursing-ai.org/artikel/0p9va9n0jq.html
+Im Digest: https://nursing-ai.org/digest/2027-01-02.html</description></item>
 <item><title>Governing Artificial Intelligence in Nursing: A Policy Roadmap Toward Professional Authority.</title><link>https://pubmed.ncbi.nlm.nih.gov/43252961/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43252961/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Vorgestellt wird ein politischer Fahrplan, mit dem die Pflege bei der Steuerung von KI professionelle Entscheidungshoheit gewinnen soll. Ein Abstract ist nicht verfügbar.
 
 Journal of Psychosocial Nursing and Mental Health Services · Politik/Förderung · veröffentlicht 01.01.2027
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0am82r907y
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0am82r907y.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>A New Approach in Adolescent Health: Artificial Intelligence-Supported Mobile Applications in Supporting Nutrition, Exercise and Sleep</title><link>https://doi.org/10.64684/jicah.142</link><guid isPermaLink="true">https://doi.org/10.64684/jicah.142</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Ein Review betrachtet aus pflegerischer Sicht KI-gestützte Apps zur Förderung von Ernährung, Bewegung und Schlaf bei Jugendlichen. Digitale Interventionen können Gesundheitsverhalten unterstützen, belastbare Belege speziell für KI-gestützte Apps in dieser Altersgruppe fehlen aber noch. Vor einer Integration in die Schulgesundheit sind weitere Forschung sowie die Klärung von Datenschutz und algorithmischer Verzerrung nötig.
 
 Journal of Infant, Child and Adolescent Health · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=04m1gxb19c
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/04m1gxb19c.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>The Continuity of Beneficial Conduct: Artificial Intelligence and the Protection of What Nobody Assigned</title><link>https://doi.org/10.5281/zenodo.25774609</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25774609</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Preprint (nicht begutachtet): Ausgehend vom französischen Postdienst, der informelle Besuche bei allein lebenden älteren Menschen in ein Abo-Angebot namens Watch Over My Parents umwandelte, fragt der Essay, wie Institutionen wertvolles, nicht beauftragtes Verhalten bewahren können. Die These: Eher die Bedingungen, die solche Praktiken tragen, sollten geschützt werden als das Verhalten selbst, da Formalisierung und Bezahlung es verändern und Menschen ohne Geld ausschließen können.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1nkr21q0ld
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1nkr21q0ld.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43258128/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43258128/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Ein Scoping Review mit 65 Studien untersuchte, wie KI in der Gesundheitsversorgung eingeführt wird, vorwiegend in Ländern mit hohem Einkommen. Pflegepersonen waren in 28 % der Fälle vorgesehene Nutzer:innen, Patient:innen nur in 11 %. Identifiziert wurden 40 Barrieren und 56 förderliche Faktoren; Datenschutz, regulatorische Unsicherheit und die Perspektive der Patient:innen blieben wenig erforscht.
 
 Journal of medical Internet research · Studie · veröffentlicht 30.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=12aecai0r4
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/12aecai0r4.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>★ Governing Artificial Intelligence in Nursing Practice: An Equity-Centred Ethical and Policy Framework for Low- and Middle-Income Countries</title><link>https://doi.org/10.65655/ocp.oj-aes.196</link><guid isPermaLink="true">https://doi.org/10.65655/ocp.oj-aes.196</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Für Länder mit niedrigem und mittlerem Einkommen schlägt eine kritische Politikanalyse einen pflegespezifischen Rahmen zur Steuerung von KI vor. Er umfasst sieben Dimensionen, darunter gerechte Infrastruktur, Kompetenz und Handlungsspielraum der Pflege, algorithmische Fairness, Datenhoheit und Rechenschaftspflicht, sowie klare Bedingungen, unter denen ein Einsatz ausgesetzt oder beendet werden soll. Pflegepersonen und Patient:innen gelten darin als Mitgestaltende; empirisch validiert ist der Rahmen noch nicht.
 
 Open Journal of AI Ethics &amp; Society · Studie · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1yyddad1bj
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-31.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1yyddad1bj.html
+Im Digest: https://nursing-ai.org/digest/2026-12-31.html</description></item>
 <item><title>STAT+: 3 major trends to watch in telehealth</title><link>https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>STAT stellt drei Entwicklungen in der Telemedizin vor, die es zu beobachten gilt: die Kostenübernahme durch Versicherungen, die Zeit nach dem Trend zu medikamentenzentriertem Marketing und die Rolle von KI. Nähere Details gehen aus dem verfügbaren Text nicht hervor.
 
 STAT – Health Tech · Bericht · veröffentlicht 28.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0s6zend0mo
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-29.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0s6zend0mo.html
+Im Digest: https://nursing-ai.org/digest/2026-12-29.html</description></item>
 <item><title>KI: Digitalminister Wildberger fordert Deregulierung - Jugend in Handwerk, Pflege, Kreativbranchen - Dr. Windows</title><link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVIWG1YY2ttSW5lT2M5OFhFZWtiWEwzd2VRSHctem94UldpZ2xZQ2pDVkxoNGJhd3lqSEdFY1BFOHNoUE15MzdacGpyQXZ6cGFaVDlxVHJFR25ZTEJvWGNsc3RPTEZSNnJsWkFhdTFydjgxTjUwdGJWN3FWclB1eDlFZmZkNWNoOWYtczJ0M1BQempYUVE5R0x5VmhIZW53ZllPQnhNTmQ1TmVwVjh2cktSdG11WjRzZlQ3ZWFuSDk?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOHVIWG1YY2ttSW5lT2M5OFhFZWtiWEwzd2VRSHctem94UldpZ2xZQ2pDVkxoNGJhd3lqSEdFY1BFOHNoUE15MzdacGpyQXZ6cGFaVDlxVHJFR25ZTEJvWGNsc3RPTEZSNnJsWkFhdTFydjgxTjUwdGJWN3FWclB1eDlFZmZkNWNoOWYtczJ0M1BQempYUVE5R0x5VmhIZW53ZllPQnhNTmQ1TmVwVjh2cktSdG11WjRzZlQ3ZWFuSDk?oc=5</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Laut Schlagzeile fordert Digitalminister Wildberger beim Thema KI eine Deregulierung; zudem geht es um Jugendliche in Handwerk, Pflege und Kreativbranchen. Weitere Details sind dem vorliegenden Text nicht zu entnehmen.
 
 Google News AT – KI Pflege · Politik/Förderung · veröffentlicht 26.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=07xpej70sx
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/07xpej70sx.html
+Im Digest: https://nursing-ai.org/digest/2026-12-27.html</description></item>
 <item><title>★ THE EFFECT OF AI-DRIVEN HUMAN RESOURCE PRACTICES ON EMPLOYEE ENGAGEMENT AND OPERATIONAL EFFICIENCY IN THE HEALTHCARE INDUSTRY</title><link>https://doi.org/10.25258/ijddt.16.79s.166</link><guid isPermaLink="true">https://doi.org/10.25258/ijddt.16.79s.166</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Befragt wurden 300 Beschäftigte, darunter Ärzt:innen und Pflegepersonen, aus Spitälern in Chennai zu KI-gestützten Personalmaßnahmen wie Rekrutierung, Dienstplanung und Gesundheitsförderung. Alle sechs untersuchten Bereiche hingen positiv mit Mitarbeiterengagement und betrieblicher Effizienz zusammen; am stärksten wirkten KI-gestützte Unterstützung des Wohlbefindens auf das Engagement und KI-Dienstplanung auf die Effizienz. Es handelt sich um eine Fragebogenerhebung, die Zusammenhänge, aber keine Ursachen zeigt.
 
 International Journal of Drug Delivery Technology · Studie · veröffentlicht 26.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1b4fuu918v
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1b4fuu918v.html
+Im Digest: https://nursing-ai.org/digest/2026-12-27.html</description></item>
 <item><title>★ Toward an Instructional Framework for Epistemic Integrity in Generative AI-Supported Nursing Education: A Case Study</title><link>https://doi.org/10.21009/jtp.v28i3.73395</link><guid isPermaLink="true">https://doi.org/10.21009/jtp.v28i3.73395</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Wie Pflegestudierende in Jambi City, Indonesien, Ergebnisse generativer KI in einem Kurs zu Gesundheitsförderung bewerten und anpassen, untersuchte eine qualitative Fallstudie mit 15 Studierenden. Fünf Dimensionen prägten ihre Entscheidungen, darunter bedingtes Vertrauen und Verantwortung. Daraus leiten die Autor:innen einen vorläufigen didaktischen Rahmen ab, mit dem Lehrende Quellenprüfung und Begründungen bei Aufgaben nachvollziehen können.
 
 JTP - Jurnal Teknologi Pendidikan · Studie · veröffentlicht 22.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1ik73d81ku
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-27.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1ik73d81ku.html
+Im Digest: https://nursing-ai.org/digest/2026-12-27.html</description></item>
 <item><title>The Marginal Value of Previous Hospitalization Records for Predicting Intensive Care Unit Stay Outcomes of Adult Patients: Ablation Study Using Transformer Models of Medical Record Timeseries</title><link>https://ai.jmir.org/2026/1/e108174</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e108174</guid><pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Mit dem Modell TransEHR2 und 10.385 Zeitreihen aus dem MIMIC-IV-Datensatz wurde geprüft, ob frühere Krankenhausaufenthalte Vorhersagen für Intensivpatient:innen verbessern. Für Sterblichkeit und Aufenthaltsdauer brachten historische Daten keinen Zusatznutzen. Frühere Entlassungsberichte und Diagnosebeschreibungen verbesserten jedoch die Vorhersage der Entlassungsdiagnosen, etwa auf eine Micro-AUPRC von 0,671.
 
 JMIR AI · Studie · veröffentlicht 23.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=01s57ba1l4
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-25.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/01s57ba1l4.html
+Im Digest: https://nursing-ai.org/digest/2026-12-25.html</description></item>
 <item><title>Lenora Health Raises $7.5 Million Led by Edison Partners | Smirk Health Raises $12 Million</title><link>https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</link><guid isPermaLink="true">https://www.healthcareittoday.com/2026/12/21/lenora-health-raises-7-5-million-led-by-edison-partners-smirk-health-raises-12-million/</guid><pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Lenora Health hat 7,5 Millionen Dollar unter Führung von Edison Partners eingesammelt, um mittelgroßen Unternehmen KI-gestützte, ärztlich geleitete Gesundheitsversorgung im eigenen Haus zu ermöglichen. Smirk Health erhielt 12 Millionen Dollar.
 
 Healthcare IT Today · Firmen-News · veröffentlicht 21.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0488q8n1mp
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-22.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0488q8n1mp.html
+Im Digest: https://nursing-ai.org/digest/2026-12-22.html</description></item>
 <item><title>Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease</title><link>https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/</link><guid isPermaLink="true">https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Das Medizintechnikunternehmen Elucid hat in einer Series-D-Finanzierung 80 Millionen US-Dollar eingeworben, unter anderem von GE Healthcare und IAG Capital Partners. Das Geld soll in die Vermarktung von FFR-IQ fließen, einem KI-gestützten Bildgebungswerkzeug, das Ärzt:innen helfen soll, kardiovaskuläre Risiken früher zu erkennen.
 
 MedCity News · Firmen-News · veröffentlicht 20.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1b1mmys0r7
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-21.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1b1mmys0r7.html
+Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 <item><title>Discovering truth in the digital realm of nursing education: A perspective</title><link>https://doi.org/10.24198/jkp.v14i3.2776</link><guid isPermaLink="true">https://doi.org/10.24198/jkp.v14i3.2776</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Ein Perspektivenbeitrag beleuchtet, wie Studierende und Lehrende in der Pflegeausbildung angesichts der Informationsflut verlässliche Informationen finden können. Vorgeschlagen werden Strategien zur Stärkung von digitaler Kompetenz und kritischem Denken für Studierende, Lehrende und Institutionen, einschließlich eines angemessenen Umgangs mit künstlicher Intelligenz.
 
 Jurnal Keperawatan Padjadjaran · Meinung · veröffentlicht 16.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0l1m00x0nl
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-21.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0l1m00x0nl.html
+Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 <item><title>Replacing a missing week can improve staffing averages and obscure weekend differences</title><link>https://doi.org/10.5281/zenodo.25344229</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25344229</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Dokumentation &amp; Verwaltung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Preprint (nicht begutachtet): Anhand simulierter Lücken in Pflegedaten wird geprüft, ob das Ersetzen einer fehlenden Woche Quartalswerte und Wochenendvergleiche erhält. Laut Titel kann ein solcher Ersatz die Durchschnittswerte zur Personalbesetzung verbessern und Unterschiede am Wochenende verdecken.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0xpvxlx1e1
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-21.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0xpvxlx1e1.html
+Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 <item><title>★ Predictors of Therapy Intensity in Skilled Nursing Facilities After Medicare Payment Reform and During The COVID-19 Pandemic: A Machine Learning Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43209097/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43209097/</guid><pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Mittels maschinellen Lernens wurden über 1,66 Millionen Aufenthalte in 14.817 US-amerikanischen Pflegeeinrichtungen nach der Medicare-Vergütungsreform PDPM und während der COVID-19-Pandemie analysiert. Neben dem Bedarf der Patient:innen sagten auch Merkmale der Einrichtungen, etwa der Anteil an Medicare- und Medicaid-Versicherten, sowie die Pandemie die Therapieintensität voraus. Auf Unterschiede zwischen Einrichtungen entfielen 22 % der Gesamtvarianz.
 
 Physical Therapy · Studie · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0v3x8wr085
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-21.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0v3x8wr085.html
+Im Digest: https://nursing-ai.org/digest/2026-12-21.html</description></item>
 <item><title>Datenstrategie: Wie werden Klinikdaten KI-tauglich, Prof. Thun?</title><link>https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-spracherkennung-im-krankenhaus-vom-gespraech-ins-kis-56714</link><guid isPermaLink="true">https://www.kma-online.de/aktuelles/it-digital-health/detail/ki-spracherkennung-im-krankenhaus-vom-gespraech-ins-kis-56714</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Prof. Sylvia Thun diskutiert die Voraussetzungen für die Nutzung von KI in Kliniken. Sie beschreibt, wie Daten während der Behandlung strukturiert erfasst und über Systemgrenzen hinweg nutzbar gemacht werden sollen, um die Effektivität von KI zu gewährleisten.
 
 kma Online – Aktuelle Nachrichten · Bericht · veröffentlicht 17.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0feycua03e
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0feycua03e.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>The network and effects of long-term care insurance policy innovation diffusion in health industry of China.</title><link>https://pubmed.ncbi.nlm.nih.gov/43200005/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43200005/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Diffusion von Langzeitarztkassenleistungs-Politiken in China. Sie verwendet Algorithmen zur Analyse der Effektivität dieser Politiken und identifiziert Faktoren, die für den Erfolg von Pilotprojekten verantwortlich sind.
 
 BMC Health Services Research · Studie · veröffentlicht 09.11.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=193z2tx1km
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/193z2tx1km.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Nursing care technologies to promote surgical patient safety: a scoping review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43197931/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43197931/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Pflegepraxis &amp; Patientensicherheit</category><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Die Studie untersucht Technologien zur Förderung der Patientensicherheit in der Pflege während chirurgischer Eingriffe. Mehr als die Hälfte der untersuchten Publikationen befasst sich mit Technologien im Bereich der Pflege.
 
 Revista da Escola de Enfermagem da USP · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0qv3o301yo
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0qv3o301yo.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Professional Citizenship: A Responsibility Nurses Must Fulfill.</title><link>https://pubmed.ncbi.nlm.nih.gov/43196918/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43196918/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Die Forscherinnen definieren professionelle Zugehörigkeit als aktives Engagement von Pflegepersonen im Dienste der Profession und der Gesellschaft. Sie betonen die Notwendigkeit, dass Pflegepersonen durch KI angeregt werden, die Erstellung und Verbreitung von Pflegewissen zu fördern.
 
 Advances in Nursing Science · Meinung · veröffentlicht 16.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1nz966o1l7
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1nz966o1l7.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Advancing Nursing Informatics Through Collaboration, Education, and Leadership: The Role of the New England Nursing Informatics Consortium (NENIC).</title><link>https://pubmed.ncbi.nlm.nih.gov/43191652/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43191652/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Rolle des New England Nursing Informatics Consortium (NENIC) im Bereich der Pflegeinformatik. Ziel ist die Förderung der Zusammenarbeit, Bildung und Führung in diesem Bereich.
 
 CIN Computers Informatics Nursing · Studie · veröffentlicht 15.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0bviq8c1rq
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0bviq8c1rq.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>AI and the Metaverse as Potential Infrastructure for Global Health Workforce Training: an Oral Cancer Perspective.</title><link>https://pubmed.ncbi.nlm.nih.gov/43187955/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43187955/</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Forscherinnen und Forscher untersuchen, wie KI und das Metaversum als Schulungsinfrastruktur für Gesundheitskräfte eingesetzt werden könnten. Sie präsentieren ein Konzept, das die Schulung von Pflegepersonen und Ärzt:innen für die Vorbeugung und Früherkennung von Mundkrebs unterstützt.
 
 Journal of Cancer Education · Studie · veröffentlicht 14.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0hu7a8z0eh
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0hu7a8z0eh.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>FPÖ-Fiedler: „Heute unsere Eltern und Großeltern. Morgen vielleicht wir selbst!“ - OTS.at</title><link>https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX2V0LXFlTXZrczdpMGVlY0ZrTzEtbU9ncFFnZjQ0OVJFM0t6aDM2cnZ3V2J1MnNMcG9zWUNYWHFmQkx6M1gzc3lqa1NNQnhRdE5sY3kwaE9VMDZVMTBsclZR?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX2V0LXFlTXZrczdpMGVlY0ZrTzEtbU9ncFFnZjQ0OVJFM0t6aDM2cnZ3V2J1MnNMcG9zWUNYWHFmQkx6M1gzc3lqa1NNQnhRdE5sY3kwaE9VMDZVMTBsclZR?oc=5</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>FPÖ-Politikerin Fiedler betont die Bedeutung von KI für die Pflege älterer Menschen. Sie betont, dass die Technologie heute für Eltern und Großeltern relevant ist und möglicherweise auch für zukünftige Generationen.
 
 Google News – APA-OTS KI Gesundheit (site) · Politik/Förderung · veröffentlicht 12.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1vsva2f0en
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1vsva2f0en.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Human-AI-human interaction: the mediating role of generative AI in self-directed language learning</title><link>https://doi.org/10.21622/ilcc.2026.06.2.2049</link><guid isPermaLink="true">https://doi.org/10.21622/ilcc.2026.06.2.2049</guid><pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Politik, Finanzierung &amp; Organisation</category><description>Die Studie untersucht die Rolle von Generativen KI-Modellen in der beruflichen Sprachbildung für Pflegepersonen. Sie zeigt, dass diese Tools die Motivation und die Selbststeuerung von Pflegepersonen fördern können, jedoch auch digitale Kompetenzen und institutionelle Einschränkungen als Hindernisse aufweisen.
 
 Insights into Language Culture and Communication · Studie · veröffentlicht 12.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=18cxg300qh
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-18.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/18cxg300qh.html
+Im Digest: https://nursing-ai.org/digest/2026-12-18.html</description></item>
 <item><title>Vanessa Riley Presents Nursing Global Workforce Readiness, and AI Accountability at Stanford’s AI+HEALTH 2026 Conference - Shelby Star</title><link>https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWpfMkdIZjhiR1BBdXdXc3NWTXpRTkpiOG9YSVNlMnRZay1ISGVPWUlwTk9BTHBoNUI5SC04NXNKR290aDVvRDhVd1pXUzM0ZEFHdHJ2Zm1sbVl6RVpPRzRfTFhGQzFPZFVCWGpiaF9NYldSUmk3OWE2LVN5R3V4amhiNk1xaVJjcm5faGpiekliSGV0SkxheUlieVZWYndscnJ2M28yaFJzMlI0S3JwTDZ2Z1EyTzJaVGFvQXQtc1F4U0FYZmw5eEdZMUxpZklsR1lPNS1rSHB3NE9DbmdkTWJrbkRaanlGc204TzlJaU9TVEJCTXBCM3hKX25oY18xMkE?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMiggJBVV95cUxOSWpfMkdIZjhiR1BBdXdXc3NWTXpRTkpiOG9YSVNlMnRZay1ISGVPWUlwTk9BTHBoNUI5SC04NXNKR290aDVvRDhVd1pXUzM0ZEFHdHJ2Zm1sbVl6RVpPRzRfTFhGQzFPZFVCWGpiaF9NYldSUmk3OWE2LVN5R3V4amhiNk1xaVJjcm5faGpiekliSGV0SkxheUlieVZWYndscnJ2M28yaFJzMlI0S3JwTDZ2Z1EyTzJaVGFvQXQtc1F4U0FYZmw5eEdZMUxpZklsR1lPNS1rSHB3NE9DbmdkTWJrbkRaanlGc204TzlJaU9TVEJCTXBCM3hKX25oY18xMkE?oc=5</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Ethik, Recht &amp; Vertrauen</category><category>Politik, Finanzierung &amp; Organisation</category><description>Der Bericht kündigt einen Vortrag von Vanessa Riley auf der Konferenz AI+HEALTH 2026 in Stanford an. Themen sind laut Titel die globale Bereitschaft der Pflegekräfte und die Verantwortlichkeit beim Einsatz von KI.
 
 Google News EN – nursing artificial intelligence · Bericht · veröffentlicht 10.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1jrofje1bz
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1jrofje1bz.html
+Im Digest: https://nursing-ai.org/digest/2026-12-11.html</description></item>
 <item><title>Sustaining Clinical Oversight Under Advancing AI: Framework for Decorrelation Dynamics in Medical Imaging</title><link>https://medinform.jmir.org/2026/1/e101576</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e101576</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><category>Forschung &amp; Methoden</category><description>Wenn KI in der medizinischen Bildgebung ähnlich genau wird wie Menschen, entscheidet laut diesem Rahmenkonzept vor allem, wie unterschiedlich menschliche und KI-Fehler sind, über den Sicherheitswert menschlicher Kontrolle. Anhand publizierter Übereinstimmungsdaten werden Muster illustriert und Strategien wie das Halten von Kliniker:innen im Diagnoseprozess vorgeschlagen. Das Konzept versteht sich als hypothesengenerierend und formuliert überprüfbare Vorhersagen.
 
 JMIR Medical Informatics · Studie · veröffentlicht 10.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=0amzxg81nu
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/0amzxg81nu.html
+Im Digest: https://nursing-ai.org/digest/2026-12-11.html</description></item>
 <item><title>★ When AI falls silent: A descriptive phenomenological study of postgraduate nursing students' experiences of sudden generative artificial intelligence unavailability.</title><link>https://pubmed.ncbi.nlm.nih.gov/43166001/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43166001/</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Sprachmodelle &amp; Chatbots</category><category>Aus- &amp; Weiterbildung</category><category>Pflegepraxis &amp; Patientensicherheit</category><category>Politik, Finanzierung &amp; Organisation</category><description>Was passiert, wenn generative KI plötzlich ausfällt? Interviews mit 16 Pflegestudierenden im Masterstudium an einer Universität im Osten Chinas zeigen akute Belastung, eine bis dahin unbemerkte, oft an eine Plattform gebundene Abhängigkeit und improvisierte Bewältigungsstrategien. Die Autor:innen empfehlen, KI-Kompetenz um selbstregulative Fähigkeiten zu erweitern, etwa durch bewusstes Üben ohne KI und eingeübte Notfallroutinen ähnlich klinischen Ausfallprozeduren.
 
 Nurse Education Today · Studie · veröffentlicht 08.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1rqyv840ob
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1rqyv840ob.html
+Im Digest: https://nursing-ai.org/digest/2026-12-11.html</description></item>
 <item><title>★ Inteligencia artificial, experiencias y perspectiva para estudiantes de Enfermería</title><link>https://openalex.org/works/W7250182213</link><guid isPermaLink="true">https://openalex.org/works/W7250182213</guid><pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate><category>Aus- &amp; Weiterbildung</category><category>Politik, Finanzierung &amp; Organisation</category><description>An der Medizinischen Universität Granma in Kuba wurde ein Lehrbehelf für das Fach Kubanische Geschichte im Pflegestudium entwickelt, der den Umgang mit KI einbezieht. Grundlage waren eine Literaturrecherche und eine Analyse des Lehrplans: KI kann personalisiertes Lernen und kritisches Denken fördern, birgt aber Risiken wie Abhängigkeit und Gefährdung akademischer Integrität. Der Lehrbehelf setzt auf Übungen zum Quellenvergleich und zur Quellenprüfung.
 
 Multimed · Studie · veröffentlicht 08.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1k5qi8c1g2
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-11.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1k5qi8c1g2.html
+Im Digest: https://nursing-ai.org/digest/2026-12-11.html</description></item>
 <item><title>STAT+: Oura joins ARPA-H’s heart failure AI moonshot</title><link>https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Oura, ein Hersteller von Smart-Ringen, ist Teil eines neuen Bundesprojekts zur Entwicklung von KI-Tools für Patient:innen mit Herzinsuffizienz. Das Projekt zielt darauf ab, innovative AI-Lösungen für die Behandlung von Herzinsuffizienz zu entwickeln und einzuführen.
 
 STAT – Health Tech · Firmen-News · veröffentlicht 09.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1mmta861r8
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
-<item><title>STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research</title><link>https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss</link><guid isPermaLink="true">https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Große KI-Labore wie Anthropic, Google, Microsoft und OpenAI fördern die Forschung im Bereich der Verhaltenswissenschaften. Die Insel Hawaii entwickelt sich zu einem Zentrum für Telehealth-Anwendungen.
-
-STAT – Health Tech · Firmen-News · veröffentlicht 08.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=1l55r940qv
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
-<item><title>KI soll Pflegekräfte entlasten - Kommune21</title><link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNldXVG90SWJzQWVYc3ByalFLQnkwU0tGbk1pdkJsaWR4ZXFkYm1vNUl3NHNkQ0wwRlptbWVvZkdTdUtDOVp0SkJxeUx5SG84R1dfRTRlQWlrbnR6dV9LZE9qMzdIeG9BY2Fhendpc0NpQkRSZXJ0RVEwTQ?oc=5</link><guid isPermaLink="true">https://news.google.com/rss/articles/CBMie0FVX3lxTE9NNldXVG90SWJzQWVYc3ByalFLQnkwU0tGbk1pdkJsaWR4ZXFkYm1vNUl3NHNkQ0wwRlptbWVvZkdTdUtDOVp0SkJxeUx5SG84R1dfRTRlQWlrbnR6dV9LZE9qMzdIeG9BY2Fhendpc0NpQkRSZXJ0RVEwTQ?oc=5</guid><pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate><category>Politik, Finanzierung &amp; Organisation</category><description>Kommune21 berichtet darüber, dass Künstliche Intelligenz Pflegekräfte entlasten soll. Nähere Angaben liegen im Ausgangstext nicht vor.
-
-Google News AT – KI Pflege · Politik/Förderung · veröffentlicht 09.12.2026
-Im Archiv: https://ki-pflege.github.io/pflege-ki-digest/?id=18gsq3b09t
-Im Digest: https://ki-pflege.github.io/pflege-ki-digest/digest/2026-12-10.html</description></item>
+Im Archiv: https://nursing-ai.org/artikel/1mmta861r8.html
+Im Digest: https://nursing-ai.org/digest/2026-12-10.html</description></item>
 </channel></rss>

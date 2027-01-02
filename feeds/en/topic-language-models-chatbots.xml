@@ -1,14 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../../feed-en.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest (English) · Language models &amp; chatbots</title><link>https://ki-pflege.github.io/pflege-ki-digest/?lang=en</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/en/topic-language-models-chatbots.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest (English) · Language models &amp; chatbots</title><link>https://nursing-ai.org/?lang=en</link>
+<atom:link href="https://nursing-ai.org/feeds/en/topic-language-models-chatbots.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Language models &amp; chatbots. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers tested 23 versions of large language models in three paired medical simulations on how they handle changed causal assumptions. 37 of 49 evaluable pairs (75.5%) met the main criteria, but even correct reports sometimes contained unsupported additional interpretations. The evaluation was carried out by a language model whose accuracy was not independently checked.
+
+medRxiv · Preprint · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/13zt8gs1q0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Autonomous intelligence, integrated care: agentic AI's emerging role in mental and community health nursing</title><link>https://doi.org/10.18203/2394-6040.ijcmph20265099</link><guid isPermaLink="true">https://doi.org/10.18203/2394-6040.ijcmph20265099</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>An integrative review of 28 studies examines agentic and conversational AI in mental health nursing and community nursing. Chatbots moderately reduced depressive symptoms, while the effect on anxiety was weak; safety tests showed delayed escalation and unreliable responses in crises, and nurses were open but hardly prepared. The authors recommend use only in care pathways supervised by nurses.
+
+International Journal of Community Medicine and Public Health · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0uyes8o0a0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Qualitative study of stakeholder perceptions of risks and benefits to using patient chatbots for understanding health information</title><link>https://doi.org/10.1136/bmjdh-2026-000229</link><guid isPermaLink="true">https://doi.org/10.1136/bmjdh-2026-000229</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>In 18 focus groups and 6 interviews at a large academic medical center, patients, family members, physicians, nurses and administrators discussed patient chatbots for discharge instructions and radiology reports. They saw understandable information and better preparation for medical appointments as benefits, and incorrect answers, reduced access to professionals and inappropriate responses in crises as risks. Patients and professionals disagreed on how far the chatbots' recommendations should go.
+
+BMJ Digital Health &amp; AI · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/124pg1u0ka.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Behavioral Personas of Generative Artificial Intelligence Use Among Clinical Nurses: A Qualitative Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43259544/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43259544/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>Based on interviews with 22 clinically working nurses, a research team derived four types of generative AI use: cautious support, efficiency-oriented delegation, empowering collaboration and cognitive offloading. They differ mainly in how much thinking work is handed over and how strongly verification and professional responsibility remain with the nurse. For nursing management, the authors recommend differentiated training, classifying tasks by risk and clear verification obligations.
+
+Journal of Nursing Management · Study · International · published 1 Jan 2026
+In the archive: https://nursing-ai.org/en/article/0sofkqf0fv.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study</title><link>https://medinform.jmir.org/2026/1/e99797</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e99797</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>MumbleED was not the name; with MumbleMED, a privacy-friendly method was developed that retrains Whisper speech recognition models with synthetic German clinical speech: texts were generated by a language model and voiced by speech synthesis, in total 26,840 samples or 126 hours of audio. On 175 professionally recorded clinical reports, the word error rate fell from 68.22% to 27.74%. For discharge letters it remained much higher at 52.35% than for radiology reports at 19.18%.
+
+JMIR Medical Informatics · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1pg2njh0y1.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Generative AI–Assisted Nursing Transfer Records and Three-Shift Summaries: A Multicenter Pre-Post Study of Documentation Efficiency and Revision Patterns (Preprint)</title><link>https://doi.org/10.2196/preprints.120708</link><guid isPermaLink="true">https://doi.org/10.2196/preprints.120708</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><description>Preprint (not peer-reviewed): In three hospitals in Taiwan, a retrospective comparison examined how AI-generated drafts affect nursing transfer records and three-shift summaries; 588,158 documents were analyzed. The median recorded documentation time fell from 59 to 18 seconds for transfer records and from 53 to 5 seconds for shift summaries. Transfer records were edited afterwards in 81.8% of cases, mostly by adapting them to the context, and shift summaries in 43.2%.
+
+OpenAlex – KI + Pflege · Preprint · International · published 30 Dec 2026
+In the archive: https://nursing-ai.org/en/article/12rpa3k1m7.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Integrating generative artificial intelligence facilitates faculty interaction network and role transition in a biostatistics curriculum</title><link>https://doi.org/10.1038/s41746-026-03376-w</link><guid isPermaLink="true">https://doi.org/10.1038/s41746-026-03376-w</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>In a two-year action research study on a biostatistics curriculum for students of nursing, pharmacy and medical biotechnology, generative AI was used first as a tutor and then as a partner in solving case tasks. The analysis of reflection logs and 4697 LINE messages shows that teachers developed from knowledge transmitters into guides of critical questioning. Exchange across disciplinary boundaries requires deliberately created structures.
 
 npj Digital Medicine · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xg5kdd0hb
+In the archive: https://nursing-ai.org/en/article/0xg5kdd0hb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1?rss=1
@@ -17,22 +51,22 @@ https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1?rss=1
 </guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>Preprint (not peer-reviewed): Murshid804 combines multiscale biology, trial protocols and an adapted language model to predict the outcome of clinical trials, and was tested on 3,427 held-out records. The AUROC values in phase I, II and III were 0.685, 0.748 and 0.823, above the HINT comparison model. According to the authors, registry changes and operational reasons for discontinuation limit transferability to decisions in trial planning.
 
 medRxiv · Preprint · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1t6780w1w7
+In the archive: https://nursing-ai.org/en/article/1t6780w1w7.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Generative Artificial Intelligence in Primary Care: A Review of Benefits, Risks, and Interaction Paradigms as Described by Clinicians, Staff, Administrators, and Technologists in News Media.</title><link>https://pubmed.ncbi.nlm.nih.gov/43256476/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43256476/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>Researchers analyzed 421 quotes from 172 US media articles on generative AI in primary care. Executives and technologists shaped the discourse, while nurses were hardly heard; the focus was on administrative tasks such as ambient listening and documentation. Alongside efficiency gains, clinicians more often named risks such as hallucinations and excessive trust in the technology.
 
 PubMed · Study · International · published 1 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1nj737o1iy
+In the archive: https://nursing-ai.org/en/article/1nj737o1iy.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Generative artificial intelligence in qualitative research on women’s health: seven risks and recommendations</title><link>https://doi.org/10.4069/whn.2026.12.08.2</link><guid isPermaLink="true">https://doi.org/10.4069/whn.2026.12.08.2</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><description>For qualitative research on women's health, where data are often intimate or legally sensitive, the article describes seven risks of using generative AI, such as distortion, omission, stereotyping and data leakage. For each risk there are practical recommendations as well as checkpoints for ethics committees, reviewers and editors. The framework has not yet been empirically tested and is intended as a basis for discussion.
 
 Women's Health Nursing · Study · International · published 31 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0p47tjm1a3
+In the archive: https://nursing-ai.org/en/article/0p47tjm1a3.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ LLM-Based Screening for Suspected Heart Failure in a Single Nursing Home: A Retrospective Pilot Study</title><link>https://doi.org/10.3390/jpm0004664346</link><guid isPermaLink="true">https://doi.org/10.3390/jpm0004664346</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>In a nursing home, a module based on GPT-5 was tested retrospectively on data from 81 residents to detect suspected heart failure. It achieved 100% sensitivity at 77.0% specificity; a cardiologist considered most of the additional hits clinically plausible. Errors were more often imprecise assignments than invented findings, but the results come from a small pilot study at one site.
 
 Journal of Personalized Medicine · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0v5c65y1lu
+In the archive: https://nursing-ai.org/en/article/0v5c65y1lu.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1?rss=1
@@ -41,57 +75,57 @@ https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1?rss=1
 </guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><description>Preprint (not peer-reviewed): Six language models for patient contact were deliberately put under pressure in a simulated prenatal consultation across 72 conversations. Without pressure they crossed professional boundaries in 6% of responses, under emotional pressure in 43%, and boundary violations accumulated over the course of the conversation. Safety checks that only assess single responses could miss such weaknesses.
 
 medRxiv · Preprint · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0k7eu811xg
+In the archive: https://nursing-ai.org/en/article/0k7eu811xg.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Defining Sustainable Intensive Care: An Etymological, Empirical, and AI-Assisted Concept Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43256824/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43256824/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>What sustainable intensive care means was analyzed from three perspectives: etymologically, through a survey of 35 students in intensive care nursing continuing education, and through queries to ChatGPT, Microsoft Copilot and Scopus AI. Respondents emphasized ethical decisions, staff well-being, competence and patient outcomes, while the AI tools mainly emphasized lower environmental impact with safe care. Sustainability accordingly encompasses evidence-based standards, patient safety, environmental awareness and sufficient resources.
 
 Scandinavian Journal of Caring Sciences · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0nuvenp0qn
+In the archive: https://nursing-ai.org/en/article/0nuvenp0qn.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253706/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253706/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Twenty common questions about colostomy care were put to ChatGPT, Gemini and Perplexity, and the answers were rated for readability, reliability and quality. ChatGPT performed favorably on several readability measures, Perplexity on reliability and quality of patient information; no platform was ahead in all areas. AI responses can supplement ostomy education by nurses, but not replace it.
 
 The American Journal of Surgery · Study · International · published 23 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=06c83od16f
+In the archive: https://nursing-ai.org/en/article/06c83od16f.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Accuracy and Agreement of ChatGPT-4o in Generating Nursing Care Plans Using the Omaha System.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253335/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253335/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><description>Based on case summaries from 36 nursing students, ChatGPT-4o created care plans according to the Omaha System, which were compared with the students' plans. Of 3205 generated codes and concepts, 18.22% matched, and 35.73% came only from the AI and did not fit the case. Agreement was higher for physiological problems than in the psychosocial domain, so AI plans should be reviewed by nurses.
 
 CIN: Computers, Informatics, Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1ybyver0pa
+In the archive: https://nursing-ai.org/en/article/1ybyver0pa.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Writing Simulation Scenarios in Nursing Student Education: From Theory to Practice</title><link>https://openalex.org/works/W7255132318</link><guid isPermaLink="true">https://openalex.org/works/W7255132318</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>This Thai journal article explains how educators develop simulation scenarios for nursing students, based on the INACSL standards and the literature. It leads from learning objectives through scenario flow, prebriefing and debriefing to validation and pilot testing. It also contains a guide to using generative AI as a supporting tool and co-creator in scenario development.
 
 Kuakarun Journal of Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1r1zrak1hw
+In the archive: https://nursing-ai.org/en/article/1r1zrak1hw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Nursing Education: A Critical Review</title><link>https://doi.org/10.9734/ajrnh/2026/v9i1447</link><guid isPermaLink="true">https://doi.org/10.9734/ajrnh/2026/v9i1447</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>A critical narrative review classifies the use of AI in nursing education, from chatbots to large language models. Controlled studies mostly show favorable short-term effects, but some show no advantage over conventional teaching; the evidence comes predominantly from small, short, single-site studies. AI can support targeted learning tasks, but claims of a transformation go beyond the available data.
 
 OpenAlex – KI + Pflege · Study · International · published 27 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=096b1t3019
+In the archive: https://nursing-ai.org/en/article/096b1t3019.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial intelligence use and academic performance among nursing students: a cross-sectional study in Saudi Arabia</title><link>https://doi.org/10.7717/peerj.22122</link><guid isPermaLink="true">https://doi.org/10.7717/peerj.22122</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>At Taif University in Saudi Arabia, 195 nursing students were surveyed about AI use and academic performance. Almost all (98.5%) used AI tools for learning, mostly ChatGPT, and expressed positive views and satisfaction. The cross-sectional study found no consistent association between AI use and grade point average.
 
 PeerJ · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0x0yfya05p
+In the archive: https://nursing-ai.org/en/article/0x0yfya05p.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Graduate nursing students' experience with generative artificial intelligence</title><link>https://doi.org/10.55976/jdh.52026172713-23</link><guid isPermaLink="true">https://doi.org/10.55976/jdh.52026172713-23</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>18 graduate nursing students at a US university described the benefits and limits of generative AI after completing an assignment with it. Those who already had AI experience judged the accuracy of the results more critically. The analysis combined manual thematic analysis and natural language processing, which proved helpful.
 
 Journal of Digital Health · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1627kjn0sk
+In the archive: https://nursing-ai.org/en/article/1627kjn0sk.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Trends in Generative Artificial Intelligence in Nursing Research: A Text Network Analysis</title><link>https://doi.org/10.34089/jknr.2026.10.4.7</link><guid isPermaLink="true">https://doi.org/10.34089/jknr.2026.10.4.7</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>A text network analysis of 493 abstracts from 2022 to 2025 examined how nursing research on generative AI is structured. The most frequent terms were &quot;ChatGPT&quot;, &quot;nursing students&quot; and &quot;nurses&quot;. The research is divided into three axes: tool use, nursing education and clinical practice around patient care, which is intended to serve as a basis for AI competency training and safe application standards.
 
 OpenAlex – KI + Pflege · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0impvxy1dx
+In the archive: https://nursing-ai.org/en/article/0impvxy1dx.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ A Meta-synthesis of nursing students’ experiences with generative artificial intelligence-assisted learning</title><link>https://doi.org/10.3389/fmed.2026.1874158</link><guid isPermaLink="true">https://doi.org/10.3389/fmed.2026.1874158</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>A meta-synthesis analyzed 18 qualitative studies on nursing students' experiences with generative AI in learning. Four core findings emerge: empowerment and challenges at the same time, a tension between technology and the humanity of nursing, differing experiences under practical constraints, and a wish for support and educational reform. More AI competence, ethical awareness and clear guidelines in education are called for.
 
 Frontiers in Medicine · Study · International · published 16 Jul 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=19luyp41wr
+In the archive: https://nursing-ai.org/en/article/19luyp41wr.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Development and Effectiveness of EdTech and Generative AI-Based Education Programs for Nursing Students: An Integrative Literature Review</title><link>https://doi.org/10.23149/jdp.2026.5.4.307</link><guid isPermaLink="true">https://doi.org/10.23149/jdp.2026.5.4.307</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>An integrative review summarizes 16 studies (2020–2026) on educational programs for nursing students using EdTech and generative AI such as ChatGPT. Positive effects are reported, for example on critical thinking, self-regulation, AI competence, self-efficacy and clinical competencies, although with a high selection bias. It is recommended to embed critical AI competence and bioethical principles in curricula and to evaluate them over the longer term.
 
 디지털정책학회지 · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1454o791sl
+In the archive: https://nursing-ai.org/en/article/1454o791sl.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
@@ -100,7 +134,7 @@ https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
 </guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers developed HEARD, a physician-validated pipeline based on large language models that extracts individual concerns from patient portal messages and groups them into topics. 55 million messages from Stanford Health Care (2009–2026) were analyzed, yielding 19,591,683 concerns from 603,327 patients. Five of the ten largest topic clusters concerned the organization of care, and the number of concerns per patient year nearly doubled between cardiovascular-kidney-metabolic stages 0 and 4.
 
 medRxiv – Health Informatics (Preprints) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0y6wzg60xb
+In the archive: https://nursing-ai.org/en/article/0y6wzg60xb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Large language models correct yet defend incorrect advice attributed to physicians</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1
@@ -108,67 +142,37 @@ https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1
 https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1
 </guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>Preprint (not peer-reviewed): Six language models were given 132 fictitious pediatric scenarios in which parents questioned incorrect advice attributed either to a physician or to the father. When the advice came from the physician, the models defended it in 39.9 percent of responses, compared with only 4.0 percent for the father, even though most responses still corrected the error. The authors recommend also checking the reasoning given in AI responses.
 
-medRxiv – Health Informatics (Preprints) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1t0jc4j0up
+medRxiv · Preprint · International · published 28 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1t0jc4j0up.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Clinical nurses' artificial intelligence literacy, attitude, and trust in generative artificial intelligence: a network analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247582/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247582/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><description>How are AI literacy, attitude toward AI and trust in generative AI related among nurses? A network analysis of 548 nurses at a Chinese tertiary hospital shows a positive attitude as the most important bridge node and perceived benevolence of AI as the most influential node in the overall network. The results are exploratory and are meant to provide hypotheses for future intervention studies.
 
-Frontiers in public health · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0m9j6aa0z8
+Frontiers in Public Health · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0m9j6aa0z8.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247115/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247115/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A mini-review examines whether AI-supported tools such as sensor toothbrushes, smartphone plaque analysis and chatbots change oral hygiene behavior. Studies show less plaque in the short term, but behavior changes were mostly self-reported; the studies were often small, shorter than six months and partly manufacturer-affiliated, and older people were hardly studied. Nurse-supported, combined models are considered a promising hypothesis that still needs to be tested.
 
-Frontiers in public health · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=10lr3w60st
+Frontiers in Public Health · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/10lr3w60st.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI-nurse collaboration for peritoneal dialysis education: a feasibility study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246375/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246375/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Three language models created educational materials based on anonymized medical records of 30 peritoneal dialysis patients, which 8 subject-matter experts rated; Deepseek-R1 and Qwen3 performed better than ChatGPT-4o. When a specialist nurse revised the AI draft, the materials were better than those created by nurses alone and were produced more efficiently. Patients also rated the readability and completeness of these materials higher.
 
-Frontiers in nephrology · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0y79hmx021
+Frontiers in Nephrology · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0y79hmx021.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Nurse Leaders' Role in Shaping Generative AI‐Driven Person‐Centred Fundamental Care: A Call for Action</title><link>https://onlinelibrary.wiley.com/doi/10.1111/jan.70867?af=R</link><guid isPermaLink="true">https://onlinelibrary.wiley.com/doi/10.1111/jan.70867?af=R</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>The article calls on nurse leaders to actively help shape the use of generative AI in person-centred fundamental care. Further details cannot be taken from the text available.
 
 Journal of Advanced Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0t611gp00m
+In the archive: https://nursing-ai.org/en/article/0t611gp00m.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Effects of an Artificial Intelligence Chatbot that Integrates Cognitive Behavioral Therapy on Burnout and Stress Responses Among Registered Nurses and Nursing Assistants: A Randomized Controlled Trial.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244743/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244743/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><description>In a randomized controlled trial, 74 registered nurses and 40 nursing assistants used an AI chatbot combining therapeutic conversation techniques and cognitive behavioral therapy for four weeks; the control group received online materials on burnout management. In both occupational groups, burnout and stress responses decreased significantly more in the chatbot group, as did depressive symptoms. The authors see the chatbot as a possible complement and call for larger studies with longer follow-up.
 
 Journal of Nursing Management · Study · International · published 1 Jan 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0nl1l6w0j5
+In the archive: https://nursing-ai.org/en/article/0nl1l6w0j5.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>In a reproductive health course for midwifery students and nurse practitioners, customized Google Gem chatbots were used: the students worked independently through five evolving case scenarios based on the US Medical Eligibility Criteria for Contraceptive Use (USMEC). According to a survey, they felt safe making mistakes, and the majority reported more knowledge and confidence in applying the criteria. According to the authors, instructors still need to supervise the simulations.
 
-Journal of midwifery &amp; women's health · Study · International · published 27 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=06cj9n11tz
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Four large language models generated 4,196 associations between phenotype and genotype, which were checked against genomic databases. 64.8 percent found strong or moderate confirmation, with less at the level of individual gene variants and for rare diseases; 12.0 percent of the documented associations were false positives. The models can provide candidates but require careful validation.
-
-Journal of the American Medical Informatics Association · Study · International · published 26 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1t2lq560w9
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Cross-sectional Study to assess the Knowledge, Attitude, Responsible Practice and Utilization of Generative Artificial Intelligence among Nursing Faculty in Nursing colleges southern District Tamil Nadu:</title><link>https://doi.org/10.21203/rs.3.rs-11945742/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11945742/v1</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Preprint (not peer-reviewed): In October 2026, 218 faculty members from 18 nursing colleges in the Tenkasi and Tirunelveli districts (Tamil Nadu, India) were surveyed about generative AI. Although 93.1% used it at least occasionally, only 19.3% had formal AI training, and knowledge of the tools' limitations was weakest. Respondents named the cost of paid tools (52.8%) and a lack of training at their own institution (46.8%) as the biggest barriers.
-
-Research Square · Preprint · International · published 25 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=05p5zb404u
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Generative artificial intelligence in Nursing Simulation: From Application to Evidence and Governance.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243336/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243336/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>According to its title, the article deals with generative AI in nursing simulation, from application through evidence to questions of governance and regulation. No abstract is available.
-
-Asian Nursing Research · Study · International · published 8 Oct 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=03h4mi50n5
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Student and educator perceptions of Generative Artificial Intelligence misuse in undergraduate nursing education: An Integrative review</title><link>https://openalex.org/works/W7163850624</link><guid isPermaLink="true">https://openalex.org/works/W7163850624</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): An integrative review addresses how nursing students and educators perceive and experience the misuse of generative AI such as ChatGPT in undergraduate nursing education. The focus is on how misuse is defined and prevented, since shortcuts during studies can have consequences for clinical reasoning and patient safety. No results are given in the source text.
-
-Open Science Framework · Preprint · International · published 22 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xcajl115l
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Artificial Intelligence Utilization in Nursing Professional Courses Among Senior Nursing Students: Extent, Access, Familiarity, and Institutional Support</title><link>https://doi.org/10.65166/0ejte403</link><guid isPermaLink="true">https://doi.org/10.65166/0ejte403</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>A survey of 190 fourth-year nursing students assessed how they use AI in two professional nursing courses. Most frequently named were Canva (96.84%) and ChatGPT (97.89%); familiarity with AI was high, institutional support was rated lower, and seminars and training were rated worst. The authors see a need for structured AI competence training, clear guidelines and exercises in verifying information.
-
-Asian Journal of Educational Leadership, Management and Pedagogy · Study · International · published 25 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0jemekk0m9
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Role-aware clinical question answering using Large Language Models in Intensive Care: Dataset Development and Experimental Evaluation</title><link>https://doi.org/10.48550/arxiv.2612.41123</link><guid isPermaLink="true">https://doi.org/10.48550/arxiv.2612.41123</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers created ICU-RoleQA, a dataset from 41 intensive care guidelines containing, for 1,537 questions, a separate answer each for physicians, intensive care nurses and medical students. A baseline model did not distinguish between the roles; with prompting, role boundary violations in nurse and student answers fell from 35.8 to 9.4 percent.
-
-arXiv · Preprint · International · published 24 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1x53niv1m9
+Journal of Midwifery &amp; Women's Health · Study · International · published 27 Dec 2026
+In the archive: https://nursing-ai.org/en/article/06cj9n11tz.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

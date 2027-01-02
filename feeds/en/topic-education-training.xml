@@ -1,158 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../../feed-en.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest (English) · Education &amp; training</title><link>https://ki-pflege.github.io/pflege-ki-digest/?lang=en</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/en/topic-education-training.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest (English) · Education &amp; training</title><link>https://nursing-ai.org/?lang=en</link>
+<atom:link href="https://nursing-ai.org/feeds/en/topic-education-training.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Education &amp; training. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>ARTIFICIAL INTELLIGENCE IN HEALTHCARE: TRANSFORMING CLINICAL DECISION-MAKING, PATIENT OUTCOMES, AND HEALTHCARE SERVICE DELIVERY</title><link>https://doi.org/10.84066/bsiv3i3i2026240</link><guid isPermaLink="true">https://doi.org/10.84066/bsiv3i3i2026240</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><description>300 health care professionals, including physicians, nurses and administrative staff, in hospitals in selected regions of Pakistan were surveyed about their views on AI in diagnostics, treatment planning and patient monitoring. The questionnaire results, based on a convenience sample, underline the potential of AI. Reliable infrastructure, training, data protection and ethical governance are also emphasized as prerequisites.
+
+Bioscience Insights · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1ebeusb1vj.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers tested 23 versions of large language models in three paired medical simulations on how they handle changed causal assumptions. 37 of 49 evaluable pairs (75.5%) met the main criteria, but even correct reports sometimes contained unsupported additional interpretations. The evaluation was carried out by a language model whose accuracy was not independently checked.
+
+medRxiv · Preprint · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/13zt8gs1q0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ The Impact of Management Approach in Healthcare Institutions on Organizational Innovation, Artificial Intelligence Literacy, and Ergonomic Culture</title><link>https://doi.org/10.58724/assam.1954357</link><guid isPermaLink="true">https://doi.org/10.58724/assam.1954357</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>307 intensive care nurses in Diyarbakır province in Turkey were surveyed about organizational innovation, AI literacy and ergonomic culture. Organizational innovation was positively related to ergonomic culture, and AI literacy was also significantly associated with it. Differences also emerged by education level and professional experience.
+
+ASSAM Uluslararası Hakemli Dergi · Study · International · published 1 Jan 2027
+In the archive: https://nursing-ai.org/en/article/0xbvsne1p5.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Behavioral Personas of Generative Artificial Intelligence Use Among Clinical Nurses: A Qualitative Study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43259544/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43259544/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>Based on interviews with 22 clinically working nurses, a research team derived four types of generative AI use: cautious support, efficiency-oriented delegation, empowering collaboration and cognitive offloading. They differ mainly in how much thinking work is handed over and how strongly verification and professional responsibility remain with the nurse. For nursing management, the authors recommend differentiated training, classifying tasks by risk and clear verification obligations.
+
+Journal of Nursing Management · Study · International · published 1 Jan 2026
+In the archive: https://nursing-ai.org/en/article/0sofkqf0fv.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Effectiveness of the 3ED Learning Program in Developing Digital Skills and Prompt Writing and Usage Ability in Nursing Practicum Courses</title><link>https://openalex.org/works/W7255486193</link><guid isPermaLink="true">https://openalex.org/works/W7255486193</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>At Nakhon Pathom Rajabhat University in Thailand, 45 third- and fourth-year nursing students completed the &quot;3ED Learning Program&quot;: six short sessions totaling 105 minutes over four weeks, covering, among other things, writing prompts based on nursing case examples and digital ethics. In self-assessment, digital skills rose from 37.73 to 46.27 points and prompt competence from 35.24 to 46.98 points; there was no control group.
+
+The Academic and Nursing Journal of Boromarajonani College of Nursing, Chakriraj · Study · International · published 30 Dec 2026
+In the archive: https://nursing-ai.org/en/article/07pmtgv1kr.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Digital Competencies and AI Literacy in Nursing Education: A Systematic Review</title><link>https://doi.org/10.64923/ceniiac.e0012</link><guid isPermaLink="true">https://doi.org/10.64923/ceniiac.e0012</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>A systematic review summarizes 22 studies with 5,130 participants on digital competencies and AI literacy in nursing education. Learning outcomes were more favorable when technologies were linked to clear tasks, structured teaching methods, support from instructors and suitable infrastructure. However, AI-supported teaching strategies produced inconsistent results and were not consistently superior to conventional approaches.
+
+Ceniiac · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0p9va9n0jq.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ The Relationship Between Artificial Intelligence Literacy and Attitudes Toward Artificial Intelligence Among Nursing Students</title><link>https://doi.org/10.14744/jern.2026.59752</link><guid isPermaLink="true">https://doi.org/10.14744/jern.2026.59752</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>In a cross-sectional survey of 478 nursing students, higher AI literacy was moderately associated with a more positive attitude toward AI (r=0.502). Both scores differed by year of study, interest in AI and knowledge of AI applications in health sciences and nursing. The authors recommend deliberately including AI literacy in nursing education.
+
+Journal of Education and Research in Nursing · Study · International · published 13 Aug 2026
+In the archive: https://nursing-ai.org/en/article/1emzgkw0qo.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Optimists, Realists, and Traditionalists: Profiling Nursing Students' Engagement with Artificial Intelligence (AI) in Pediatric Nursing Education</title><link>https://doi.org/10.14744/jern.2026.03064</link><guid isPermaLink="true">https://doi.org/10.14744/jern.2026.03064</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>241 nursing students in a pediatric nursing course were divided into three groups according to their attitude toward AI: optimists (95), realists (102) and traditionalists (44). Optimists used AI most often in practice and when preparing for clinical placements, traditionalists least often; the latter also expressed the most negative attitudes and the lowest trust. The research team argues for differentiated teaching approaches instead of a uniform curriculum.
+
+Journal of Education and Research in Nursing · Study · International · published 13 Aug 2026
+In the archive: https://nursing-ai.org/en/article/1pkicyl15v.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Students’ attitudes towards artificial intelligence: A scale validity and reliability study</title><link>https://doi.org/10.5604/01.3001.0056.2039</link><guid isPermaLink="true">https://doi.org/10.5604/01.3001.0056.2039</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>Researchers tested the Turkish version of the Student Attitudes toward Artificial Intelligence Scale (SATAIS) with 326 nursing students at a state university. As in the original, a three-factor structure emerged, all 26 items were retained, and internal consistency and test-retest reliability were confirmed. According to the authors, the instrument is therefore suitable for assessing the attitudes of nursing students in Turkey toward AI.
 
 Progress in Health Sciences · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0y63ny80fe
+In the archive: https://nursing-ai.org/en/article/0y63ny80fe.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>The Recursive Inheritance of Knowledge: Artificial Intelligence and the Missing Witness</title><link>https://doi.org/10.5281/zenodo.25721115</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25721115</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>Preprint (not peer-reviewed): The essay was prompted by a US survey on midwifery care whose 25,000 respondents were generated by an AI simulation from Aaru, while media reports, for example, partly did not mention this fact. It examines how knowledge derived from human experience flows back into the public via AI and appears there as experiential evidence, although nobody has themselves experienced the circumstances described.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1xqyvx80oe
+In the archive: https://nursing-ai.org/en/article/1xqyvx80oe.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Learning Medical Terminology through AI-Assisted TikTok Projects: Nursing and Midwifery Students’ Experiences</title><link>https://doi.org/10.21009/ijlecr.v12i2.75128</link><guid isPermaLink="true">https://doi.org/10.21009/ijlecr.v12i2.75128</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>45 nursing and midwifery students at STIKes Flora learned medical terms in English in a project of twelve sessions in which they created TikTok videos with AI support. In interviews they described the learning as enjoyable and practical, used AI as scaffolding with self-checking and correction by teachers, but saw problems with pronunciation, network connection, paid features and AI accuracy. Learning gains were not measured objectively; the results reflect perceptions only.
 
 IJLECR - INTERNATIONAL JOURNAL OF LANGUAGE EDUCATION AND CULTURE REVIEW · Study · International · published 29 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1taxdu71ah
+In the archive: https://nursing-ai.org/en/article/1taxdu71ah.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Integrating generative artificial intelligence facilitates faculty interaction network and role transition in a biostatistics curriculum</title><link>https://doi.org/10.1038/s41746-026-03376-w</link><guid isPermaLink="true">https://doi.org/10.1038/s41746-026-03376-w</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>In a two-year action research study on a biostatistics curriculum for students of nursing, pharmacy and medical biotechnology, generative AI was used first as a tutor and then as a partner in solving case tasks. The analysis of reflection logs and 4697 LINE messages shows that teachers developed from knowledge transmitters into guides of critical questioning. Exchange across disciplinary boundaries requires deliberately created structures.
 
 npj Digital Medicine · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xg5kdd0hb
+In the archive: https://nursing-ai.org/en/article/0xg5kdd0hb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Leveraging System Analytics to Improve Nursing Practice Through Targeted Clinical Education.</title><link>https://pubmed.ncbi.nlm.nih.gov/43257800/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43257800/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>The article describes how system analytics data can be used to improve nursing practice through targeted clinical education. An abstract is not available.
 
 Computers, informatics, nursing : CIN · Study · International · published 24 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1u7ouzc0x0
+In the archive: https://nursing-ai.org/en/article/1u7ouzc0x0.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Human-Artificial Intelligence Collaboration in Psychiatric and Mental Health Nursing: Nursing Roles, Clinical Accountability, and Person-Centred Care-A Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43251634/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43251634/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A scoping review of 15 studies examined how tasks, decision-making authority and responsibility are distributed between nurses and AI in psychiatric nursing. Only three studies observed nurses in a real or prototype workflow, only three described escalation pathways, and a formal accountability framework was never empirically evaluated. The evidence supports AI as a supplement, not as an autonomous authority, but relies mainly on simulations.
 
 Journal of Nursing Scholarship · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1wc0pxh0xb
+In the archive: https://nursing-ai.org/en/article/1wc0pxh0xb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Cardiovascular Imaging Education: A Scoping Review of Educational Applications, Training Platforms, and Future Directions</title><link>https://doi.org/10.1093/ehjimp/qyag210</link><guid isPermaLink="true">https://doi.org/10.1093/ehjimp/qyag210</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A scoping review examined how AI and simulation are used in cardiovascular imaging education: of 2,710 hits, 19 studies were included, 18 of them on echocardiography or cardiac point-of-care ultrasound. Nurses were the learners in 4 studies. The results are mixed; AI-assisted image acquisition and simulation could support the start of echo training, but the evidence is limited, heterogeneous and mostly short-term.
 
 European Heart Journal - Imaging Methods and Practice · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=02j0am90jm
+In the archive: https://nursing-ai.org/en/article/02j0am90jm.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Defining Sustainable Intensive Care: An Etymological, Empirical, and AI-Assisted Concept Analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43256824/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43256824/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>What sustainable intensive care means was analyzed from three perspectives: etymologically, through a survey of 35 students in intensive care nursing continuing education, and through queries to ChatGPT, Microsoft Copilot and Scopus AI. Respondents emphasized ethical decisions, staff well-being, competence and patient outcomes, while the AI tools mainly emphasized lower environmental impact with safe care. Sustainability accordingly encompasses evidence-based standards, patient safety, environmental awareness and sufficient resources.
 
 Scandinavian Journal of Caring Sciences · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0nuvenp0qn
+In the archive: https://nursing-ai.org/en/article/0nuvenp0qn.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Evaluating the readability, quality, and reliability of responses generated by ChatGPT, Gemini, and Perplexity on the most commonly asked questions about colostomy care.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253706/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253706/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Twenty common questions about colostomy care were put to ChatGPT, Gemini and Perplexity, and the answers were rated for readability, reliability and quality. ChatGPT performed favorably on several readability measures, Perplexity on reliability and quality of patient information; no platform was ahead in all areas. AI responses can supplement ostomy education by nurses, but not replace it.
 
 The American Journal of Surgery · Study · International · published 23 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=06c83od16f
+In the archive: https://nursing-ai.org/en/article/06c83od16f.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Accuracy and Agreement of ChatGPT-4o in Generating Nursing Care Plans Using the Omaha System.</title><link>https://pubmed.ncbi.nlm.nih.gov/43253335/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43253335/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><description>Based on case summaries from 36 nursing students, ChatGPT-4o created care plans according to the Omaha System, which were compared with the students' plans. Of 3205 generated codes and concepts, 18.22% matched, and 35.73% came only from the AI and did not fit the case. Agreement was higher for physiological problems than in the psychosocial domain, so AI plans should be reviewed by nurses.
 
 CIN: Computers, Informatics, Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1ybyver0pa
+In the archive: https://nursing-ai.org/en/article/1ybyver0pa.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI-assisted Teach-back training with nurse educator-calibrated feedback for nursing students: An exploratory randomized educational intervention study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43250667/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43250667/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>In an exploratory randomized study with 140 nursing students, four weeks of teach-back training with AI-simulated patients and feedback reviewed by educators was compared with conventional teaching. The AI group achieved better short-term scores in health counseling ability, communication, teach-back performance and self-efficacy. According to the authors, because of differing training structures the effects cannot be attributed to the AI alone.
 
 Nurse Education Today · Study · International · published 21 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=08ta2ia0tn
+In the archive: https://nursing-ai.org/en/article/08ta2ia0tn.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Writing Simulation Scenarios in Nursing Student Education: From Theory to Practice</title><link>https://openalex.org/works/W7255132318</link><guid isPermaLink="true">https://openalex.org/works/W7255132318</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>This Thai journal article explains how educators develop simulation scenarios for nursing students, based on the INACSL standards and the literature. It leads from learning objectives through scenario flow, prebriefing and debriefing to validation and pilot testing. It also contains a guide to using generative AI as a supporting tool and co-creator in scenario development.
 
 Kuakarun Journal of Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1r1zrak1hw
+In the archive: https://nursing-ai.org/en/article/1r1zrak1hw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Nursing Education: A Critical Review</title><link>https://doi.org/10.9734/ajrnh/2026/v9i1447</link><guid isPermaLink="true">https://doi.org/10.9734/ajrnh/2026/v9i1447</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>A critical narrative review classifies the use of AI in nursing education, from chatbots to large language models. Controlled studies mostly show favorable short-term effects, but some show no advantage over conventional teaching; the evidence comes predominantly from small, short, single-site studies. AI can support targeted learning tasks, but claims of a transformation go beyond the available data.
 
 OpenAlex – KI + Pflege · Study · International · published 27 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=096b1t3019
+In the archive: https://nursing-ai.org/en/article/096b1t3019.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial intelligence use and academic performance among nursing students: a cross-sectional study in Saudi Arabia</title><link>https://doi.org/10.7717/peerj.22122</link><guid isPermaLink="true">https://doi.org/10.7717/peerj.22122</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>At Taif University in Saudi Arabia, 195 nursing students were surveyed about AI use and academic performance. Almost all (98.5%) used AI tools for learning, mostly ChatGPT, and expressed positive views and satisfaction. The cross-sectional study found no consistent association between AI use and grade point average.
 
 PeerJ · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0x0yfya05p
+In the archive: https://nursing-ai.org/en/article/0x0yfya05p.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Graduate nursing students' experience with generative artificial intelligence</title><link>https://doi.org/10.55976/jdh.52026172713-23</link><guid isPermaLink="true">https://doi.org/10.55976/jdh.52026172713-23</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>18 graduate nursing students at a US university described the benefits and limits of generative AI after completing an assignment with it. Those who already had AI experience judged the accuracy of the results more critically. The analysis combined manual thematic analysis and natural language processing, which proved helpful.
 
 Journal of Digital Health · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1627kjn0sk
+In the archive: https://nursing-ai.org/en/article/1627kjn0sk.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Preparing nurses for AI-enabled healthcare: A transformative education and lifelong learning framework for professional competency development</title><link>https://doi.org/10.65655/ocp.oj-tell.197</link><guid isPermaLink="true">https://doi.org/10.65655/ocp.oj-tell.197</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>A critical narrative review based on ten selected publications examines how nurses are prepared for AI in healthcare. It shows gaps between positive attitudes and actual competence, fragmented curricula and unequal access to continuing education. The proposed TACLL framework with six competency domains views AI competence as an ability that must be continually renewed, but it still needs empirical testing.
 
 Open Journal of Transformative Education &amp; Lifelong Learning · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0dkz3ii0qe
+In the archive: https://nursing-ai.org/en/article/0dkz3ii0qe.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Trends in Generative Artificial Intelligence in Nursing Research: A Text Network Analysis</title><link>https://doi.org/10.34089/jknr.2026.10.4.7</link><guid isPermaLink="true">https://doi.org/10.34089/jknr.2026.10.4.7</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>A text network analysis of 493 abstracts from 2022 to 2025 examined how nursing research on generative AI is structured. The most frequent terms were &quot;ChatGPT&quot;, &quot;nursing students&quot; and &quot;nurses&quot;. The research is divided into three axes: tool use, nursing education and clinical practice around patient care, which is intended to serve as a basis for AI competency training and safe application standards.
 
 OpenAlex – KI + Pflege · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0impvxy1dx
+In the archive: https://nursing-ai.org/en/article/0impvxy1dx.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ A Meta-synthesis of nursing students’ experiences with generative artificial intelligence-assisted learning</title><link>https://doi.org/10.3389/fmed.2026.1874158</link><guid isPermaLink="true">https://doi.org/10.3389/fmed.2026.1874158</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>A meta-synthesis analyzed 18 qualitative studies on nursing students' experiences with generative AI in learning. Four core findings emerge: empowerment and challenges at the same time, a tension between technology and the humanity of nursing, differing experiences under practical constraints, and a wish for support and educational reform. More AI competence, ethical awareness and clear guidelines in education are called for.
 
 Frontiers in Medicine · Study · International · published 16 Jul 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=19luyp41wr
+In the archive: https://nursing-ai.org/en/article/19luyp41wr.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Development and Effectiveness of EdTech and Generative AI-Based Education Programs for Nursing Students: An Integrative Literature Review</title><link>https://doi.org/10.23149/jdp.2026.5.4.307</link><guid isPermaLink="true">https://doi.org/10.23149/jdp.2026.5.4.307</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>An integrative review summarizes 16 studies (2020–2026) on educational programs for nursing students using EdTech and generative AI such as ChatGPT. Positive effects are reported, for example on critical thinking, self-regulation, AI competence, self-efficacy and clinical competencies, although with a high selection bias. It is recommended to embed critical AI competence and bioethical principles in curricula and to evaluate them over the longer term.
 
 디지털정책학회지 · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1454o791sl
+In the archive: https://nursing-ai.org/en/article/1454o791sl.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Effect of Surgical Nurses Educational Intervention Regarding Artificial Intelligence on Nurses' Performance and Attitude for Children's Preoperative Anxiety</title><link>https://doi.org/10.21608/sjns.2026.524873.1135</link><guid isPermaLink="true">https://doi.org/10.21608/sjns.2026.524873.1135</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>At Sohag University Hospital, pediatric surgical nurses received training on using AI against preoperative anxiety in children; in a quasi-experimental design, 22 nurses and 50 children per group were compared. Knowledge, attitude and behavior improved more in the intervention group, and the children they cared for showed lower anxiety scores. The authors recommend larger, randomized multicenter studies.
 
 Sohag Journal of Nursing Science · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1gqykdt0oc
+In the archive: https://nursing-ai.org/en/article/1gqykdt0oc.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>care:xpo 2027: &quot;Learning moves to where the situation arises, to the point of care&quot;</title><link>https://www.altenpflege-online.net/?p=34216</link><guid isPermaLink="true">https://www.altenpflege-online.net/?p=34216</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><description>Ahead of care:xpo in Nuremberg, taking place from 20 to 22 April 2027, SuperNurse founder Judith Ebel talks in an interview about her offering. It covers short learning units and targeted translations intended to support nurses in daily practice, as well as the future role of in-person formats and AI in continuing education.
 
 Altenpflege (Vincentz) · Report · DACH · issue date 9 Mar 2027
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0853ofm1cr
+In the archive: https://nursing-ai.org/en/article/0853ofm1cr.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ AI-nurse collaboration for peritoneal dialysis education: a feasibility study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246375/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246375/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Three language models created educational materials based on anonymized medical records of 30 peritoneal dialysis patients, which 8 subject-matter experts rated; Deepseek-R1 and Qwen3 performed better than ChatGPT-4o. When a specialist nurse revised the AI draft, the materials were better than those created by nurses alone and were produced more efficiently. Patients also rated the readability and completeness of these materials higher.
 
-Frontiers in nephrology · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0y79hmx021
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Preparing nurses for an artificial intelligence-enabled healthcare future: a framework for nursing education, digital competence and professional transformation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43245439/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43245439/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>The article presents a framework for how nurses can be prepared for AI-supported healthcare through education and digital competencies. No abstract is available.
-
-Journal of research in nursing : JRN · Study · International · published 22 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1mtuvwb0k5
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Leveraging Artificial Intelligence to Build Contraceptive Counseling Skills.</title><link>https://pubmed.ncbi.nlm.nih.gov/43244056/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43244056/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>In a reproductive health course for midwifery students and nurse practitioners, customized Google Gem chatbots were used: the students worked independently through five evolving case scenarios based on the US Medical Eligibility Criteria for Contraceptive Use (USMEC). According to a survey, they felt safe making mistakes, and the majority reported more knowledge and confidence in applying the criteria. According to the authors, instructors still need to supervise the simulations.
-
-Journal of midwifery &amp; women's health · Study · International · published 27 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=06cj9n11tz
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Sustainable health management in Saudi Arabian mass gatherings: a conceptual framework for digital climate-health adaptation</title><link>https://doi.org/10.3389/fpubh.2026.2051887</link><guid isPermaLink="true">https://doi.org/10.3389/fpubh.2026.2051887</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>For mass gatherings in Saudi Arabia such as the Hajj pilgrimage, researchers propose a conceptual model that combines wearable biosensors, environmental data and explainable AI to detect heat stress early and support nurse-led triage. Community nurses should thereby be able to act before clinical deterioration. According to the authors, the expected benefits have not yet been demonstrated; pilot trials, simulations and field studies are needed next.
-
-Frontiers in Public Health · Study · International · published 24 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0od60y00zb
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Cross-sectional Study to assess the Knowledge, Attitude, Responsible Practice and Utilization of Generative Artificial Intelligence among Nursing Faculty in Nursing colleges southern District Tamil Nadu:</title><link>https://doi.org/10.21203/rs.3.rs-11945742/v1</link><guid isPermaLink="true">https://doi.org/10.21203/rs.3.rs-11945742/v1</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>Preprint (not peer-reviewed): In October 2026, 218 faculty members from 18 nursing colleges in the Tenkasi and Tirunelveli districts (Tamil Nadu, India) were surveyed about generative AI. Although 93.1% used it at least occasionally, only 19.3% had formal AI training, and knowledge of the tools' limitations was weakest. Respondents named the cost of paid tools (52.8%) and a lack of training at their own institution (46.8%) as the biggest barriers.
-
-Research Square · Preprint · International · published 25 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=05p5zb404u
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Generative artificial intelligence in Nursing Simulation: From Application to Evidence and Governance.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243336/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243336/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>According to its title, the article deals with generative AI in nursing simulation, from application through evidence to questions of governance and regulation. No abstract is available.
-
-Asian Nursing Research · Study · International · published 8 Oct 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=03h4mi50n5
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Student and educator perceptions of Generative Artificial Intelligence misuse in undergraduate nursing education: An Integrative review</title><link>https://openalex.org/works/W7163850624</link><guid isPermaLink="true">https://openalex.org/works/W7163850624</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): An integrative review addresses how nursing students and educators perceive and experience the misuse of generative AI such as ChatGPT in undergraduate nursing education. The focus is on how misuse is defined and prevented, since shortcuts during studies can have consequences for clinical reasoning and patient safety. No results are given in the source text.
-
-Open Science Framework · Preprint · International · published 22 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0xcajl115l
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Artificial Intelligence Utilization in Nursing Professional Courses Among Senior Nursing Students: Extent, Access, Familiarity, and Institutional Support</title><link>https://doi.org/10.65166/0ejte403</link><guid isPermaLink="true">https://doi.org/10.65166/0ejte403</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><description>A survey of 190 fourth-year nursing students assessed how they use AI in two professional nursing courses. Most frequently named were Canva (96.84%) and ChatGPT (97.89%); familiarity with AI was high, institutional support was rated lower, and seminars and training were rated worst. The authors see a need for structured AI competence training, clear guidelines and exercises in verifying information.
-
-Asian Journal of Educational Leadership, Management and Pedagogy · Study · International · published 25 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0jemekk0m9
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Artificial Intelligence in Nursing Education: Innovative Approaches and Future Perspectives</title><link>https://doi.org/10.53490/egehemsire.1740214</link><guid isPermaLink="true">https://doi.org/10.53490/egehemsire.1740214</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><description>A literature review of works from 2019 to 2025 describes how AI is used in nursing education, for example through simulations, virtual reality, personalised learning platforms and decision support. Benefits such as interactive learning and relief for educators are weighed against data protection, ethical issues, costs and less human interaction. Updated curricula, technology training for educators and legal frameworks are recommended.
-
-Ege Üniversitesi Hemşirelik Fakültesi Dergisi · Study · International · published 24 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0pg0ww91x7
+Frontiers in Nephrology · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0y79hmx021.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>

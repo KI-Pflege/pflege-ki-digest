@@ -1,109 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/css" href="../../feed-en.css"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Pflege-KI-Digest (English) · Research &amp; methods</title><link>https://ki-pflege.github.io/pflege-ki-digest/?lang=en</link>
-<atom:link href="https://ki-pflege.github.io/pflege-ki-digest/feeds/en/topic-research-methods.xml" rel="self" type="application/rss+xml"/>
+<title>Pflege-KI-Digest (English) · Research &amp; methods</title><link>https://nursing-ai.org/?lang=en</link>
+<atom:link href="https://nursing-ai.org/feeds/en/topic-research-methods.xml" rel="self" type="application/rss+xml"/>
 <description>Selection: Research &amp; methods. Selected news and studies on AI in nursing, with a short summary and source. Curated in Austria. Summaries are generated automatically in German, reviewed by hand before publication and machine-translated into English; the linked originals are authoritative.</description>
-<language>en</language><lastBuildDate>Thu, 31 Dec 2026 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<language>en</language><lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0100</lastBuildDate><ttl>360</ttl>
+<item><title>A narrative review of frontier prevention and improvement strategies of perioperative neurocognitive disorder.</title><link>https://pubmed.ncbi.nlm.nih.gov/43264580/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43264580/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>This narrative review addresses perioperative neurocognitive disorders, including postoperative delirium, their possible mechanisms and prevention strategies such as early mobilization, sleep optimization or multimodal pain management. Their effect varies by population and protocol. AI-supported risk prediction and wearable digital biomarkers are still at an exploratory stage and mostly rely on small single-center studies with short-term endpoints.
+
+Frontiers in Aging Neuroscience · Study · International · published 17 Dec 2026
+In the archive: https://nursing-ai.org/en/article/14bkjgb0zi.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies</title><link>
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</link><guid isPermaLink="true">
+https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1
+</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers tested 23 versions of large language models in three paired medical simulations on how they handle changed causal assumptions. 37 of 49 evaluable pairs (75.5%) met the main criteria, but even correct reports sometimes contained unsupported additional interpretations. The evaluation was carried out by a language model whose accuracy was not independently checked.
+
+medRxiv · Preprint · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/13zt8gs1q0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Digital technologies for delirium care in hospitalized older adults: From prevention to continuous monitoring.</title><link>https://pubmed.ncbi.nlm.nih.gov/43263703/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43263703/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review gives an overview of digital solutions for delirium management in older hospital patients, including wearable sensors, AI-based prediction models and multimodal monitoring systems. It discusses how they could support continuous assessment, early risk stratification and individual non-drug measures in everyday clinical practice. The authors see open questions regarding feasibility, data integration and ethics.
+
+Medicina Clínica · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0r8umub0o9.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Narrative Documentation, the Age-Friendly 4Ms, and Potentially Avoidable Nursing Home Hospital Transfers.</title><link>https://pubmed.ncbi.nlm.nih.gov/43259741/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43259741/</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): The analysis covered 3,673 transfers of 1,721 residents from 16 nursing homes in Missouri (2016–2020); half were considered potentially avoidable. Structured data achieved an AUC of 0.625, rising to 0.660 with additional nursing documentation texts, most strongly for residents with dementia or aged 85 and older. The authors see the model as an aid for prioritizing quality reviews, not for bedside decisions.
+
+medRxiv · Preprint · International · published 5 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0uv8ht80k0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Autonomous intelligence, integrated care: agentic AI's emerging role in mental and community health nursing</title><link>https://doi.org/10.18203/2394-6040.ijcmph20265099</link><guid isPermaLink="true">https://doi.org/10.18203/2394-6040.ijcmph20265099</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>An integrative review of 28 studies examines agentic and conversational AI in mental health nursing and community nursing. Chatbots moderately reduced depressive symptoms, while the effect on anxiety was weak; safety tests showed delayed escalation and unreliable responses in crises, and nurses were open but hardly prepared. The authors recommend use only in care pathways supervised by nurses.
+
+International Journal of Community Medicine and Public Health · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0uyes8o0a0.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Fine-Tuning Automatic Speech Recognition Models on Synthetic Medical Speech Using Large Language and Text-to-Speech Models: Framework Development and Evaluation Study</title><link>https://medinform.jmir.org/2026/1/e99797</link><guid isPermaLink="true">https://medinform.jmir.org/2026/1/e99797</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>MumbleED was not the name; with MumbleMED, a privacy-friendly method was developed that retrains Whisper speech recognition models with synthetic German clinical speech: texts were generated by a language model and voiced by speech synthesis, in total 26,840 samples or 126 hours of audio. On 175 professionally recorded clinical reports, the word error rate fell from 68.22% to 27.74%. For discharge letters it remained much higher at 52.35% than for radiology reports at 19.18%.
+
+JMIR Medical Informatics · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1pg2njh0y1.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
+<item><title>★ Digital Competencies and AI Literacy in Nursing Education: A Systematic Review</title><link>https://doi.org/10.64923/ceniiac.e0012</link><guid isPermaLink="true">https://doi.org/10.64923/ceniiac.e0012</guid><pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>A systematic review summarizes 22 studies with 5,130 participants on digital competencies and AI literacy in nursing education. Learning outcomes were more favorable when technologies were linked to clear tasks, structured teaching methods, support from instructors and suitable infrastructure. However, AI-supported teaching strategies produced inconsistent results and were not consistently superior to conventional approaches.
+
+Ceniiac · Study · International · published 31 Dec 2026
+In the archive: https://nursing-ai.org/en/article/0p9va9n0jq.html
+Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>[How to design an interobserver reliability study for categorical variables: a literature review (second part)].</title><link>https://pubmed.ncbi.nlm.nih.gov/43257975/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43257975/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>The second part of a literature review looks at how to design studies on agreement between observers for categorical variables. The methods of Rotondi and Gwet are recommended for sample size in classifications, as well as the extended Fleiss kappa and the Dice score for image segmentation. The assessment of pressure ulcer images serves as a case example.
 
 Revista de la Facultad de Ciencias Medicas (Cordoba, Argentina) · Study · International · published 30 Oct 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1uz6fp5163
+In the archive: https://nursing-ai.org/en/article/1uz6fp5163.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>A New Approach in Adolescent Health: Artificial Intelligence-Supported Mobile Applications in Supporting Nutrition, Exercise and Sleep</title><link>https://doi.org/10.64684/jicah.142</link><guid isPermaLink="true">https://doi.org/10.64684/jicah.142</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>A review examines, from a nursing perspective, AI-supported apps for promoting nutrition, exercise and sleep in adolescents. Digital interventions can support health behavior, but robust evidence specifically for AI-supported apps in this age group is still lacking. Before integration into school health services, further research and clarification of data protection and algorithmic bias are needed.
 
 Journal of Infant, Child and Adolescent Health · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=04m1gxb19c
+In the archive: https://nursing-ai.org/en/article/04m1gxb19c.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Comparing US Adult Evaluations of AI Avatars and Human Speakers in COVID-19 Videos: Randomized Experiment</title><link>https://ai.jmir.org/2026/1/e111392</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e111392</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>In a randomized online experiment, 903 adults from the US watched COVID-19 vaccination videos presented by realistic AI avatars, animated AI avatars or real humans. Animated avatars were rated worse as speakers and their videos were liked less, while realistic AI avatars performed similarly to real people. No significant differences were found in credibility and perceived effectiveness; in comments, animated avatars were seen as unprofessional and distracting.
 
 JMIR AI · Study · International · published 29 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1g0xtb617q
+In the archive: https://nursing-ai.org/en/article/1g0xtb617q.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>AI-Assisted Chest X-Ray Triage Workflow in Primary Care: Real-World Pilot Implementation Evaluation</title><link>https://ai.jmir.org/2026/1/e106556</link><guid isPermaLink="true">https://ai.jmir.org/2026/1/e106556</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>At a primary care polyclinic in Singapore, AI-supported triage of chest X-rays was introduced into routine care under the PRIME CXR program and compared with a control site. Of the eligible images, 77.5% were successfully triaged, and the time to clinical decision fell by a relative 22.4% more than at the control site. The report also describes the stepwise rollout with clinical, technical and AI oversight tracks.
 
 JMIR AI · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=066o6a41iy
+In the archive: https://nursing-ai.org/en/article/066o6a41iy.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Motives, Facilitators, Barriers, and Outcomes in the Process of Implementing AI in Health Care: Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43258128/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43258128/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>A scoping review of 65 studies examined how AI is implemented in health care, mainly in high-income countries. Nurses were intended users in 28% of cases, patients in only 11%. 40 barriers and 56 facilitators were identified; data protection, regulatory uncertainty and the patient perspective remained little researched.
 
 Journal of medical Internet research · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=12aecai0r4
+In the archive: https://nursing-ai.org/en/article/12aecai0r4.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Generative Artificial Intelligence in Primary Care: A Review of Benefits, Risks, and Interaction Paradigms as Described by Clinicians, Staff, Administrators, and Technologists in News Media.</title><link>https://pubmed.ncbi.nlm.nih.gov/43256476/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43256476/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Language models &amp; chatbots</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>Researchers analyzed 421 quotes from 172 US media articles on generative AI in primary care. Executives and technologists shaped the discourse, while nurses were hardly heard; the focus was on administrative tasks such as ambient listening and documentation. Alongside efficiency gains, clinicians more often named risks such as hallucinations and excessive trust in the technology.
 
 PubMed · Study · International · published 1 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1nj737o1iy
+In the archive: https://nursing-ai.org/en/article/1nj737o1iy.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Human-Artificial Intelligence Collaboration in Psychiatric and Mental Health Nursing: Nursing Roles, Clinical Accountability, and Person-Centred Care-A Scoping Review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43251634/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43251634/</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A scoping review of 15 studies examined how tasks, decision-making authority and responsibility are distributed between nurses and AI in psychiatric nursing. Only three studies observed nurses in a real or prototype workflow, only three described escalation pathways, and a formal accountability framework was never empirically evaluated. The evidence supports AI as a supplement, not as an autonomous authority, but relies mainly on simulations.
 
 Journal of Nursing Scholarship · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1wc0pxh0xb
+In the archive: https://nursing-ai.org/en/article/1wc0pxh0xb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Usability Evaluation of the Apple AirPods Pro 2 Hearing Aid Feature Among Older Adults With Age-Related Hearing Loss: Usability Study</title><link>https://humanfactors.jmir.org/2026/1/e107323</link><guid isPermaLink="true">https://humanfactors.jmir.org/2026/1/e107323</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>How well do older people with mild to moderate hearing loss cope on their own with the hearing aid feature of the Apple AirPods Pro 2? In a laboratory study of 15 people aged 55 to 81, 13 activated the feature, but 14 resorted to external help such as Google or YouTube and 12 needed direct support at least once. The self-administered hearing test was the phase most prone to errors, and usability was rated as borderline (mean SUS 63.3).
 
 JMIR Human Factors · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0nvx9ze1ke
+In the archive: https://nursing-ai.org/en/article/0nvx9ze1ke.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Governing Artificial Intelligence in Nursing Practice: An Equity-Centred Ethical and Policy Framework for Low- and Middle-Income Countries</title><link>https://doi.org/10.65655/ocp.oj-aes.196</link><guid isPermaLink="true">https://doi.org/10.65655/ocp.oj-aes.196</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Ethics, law &amp; trust</category><category>Policy, funding &amp; organisation</category><category>Research &amp; methods</category><description>For low- and middle-income countries, a critical policy analysis proposes a nursing-specific framework for governing AI. It comprises seven dimensions, including equitable infrastructure, nursing competence and agency, algorithmic fairness, data sovereignty and accountability, as well as clear conditions under which a deployment should be suspended or ended. Nurses and patients are regarded in it as co-creators; the framework has not yet been empirically validated.
 
 Open Journal of AI Ethics &amp; Society · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1yyddad1bj
+In the archive: https://nursing-ai.org/en/article/1yyddad1bj.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Leadership Competencies of Nurse Managers in Digital Health and Artificial Intelligence Contexts: A Scoping Review</title><link>https://doi.org/10.34089/jknr.2026.10.4.8</link><guid isPermaLink="true">https://doi.org/10.34089/jknr.2026.10.4.8</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>A scoping review of seven studies, based on the AONL competencies, examined which leadership competencies nurse managers need in the context of digital health and AI. Communication and relationship building were named most often, business competencies in only two studies. The authors see a need for support in dealing with emotional reactions to digitalization and for knowledge of AI governance.
 
 OpenAlex – KI + Pflege · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0lolikn1e7
+In the archive: https://nursing-ai.org/en/article/0lolikn1e7.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Cardiovascular Imaging Education: A Scoping Review of Educational Applications, Training Platforms, and Future Directions</title><link>https://doi.org/10.1093/ehjimp/qyag210</link><guid isPermaLink="true">https://doi.org/10.1093/ehjimp/qyag210</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A scoping review examined how AI and simulation are used in cardiovascular imaging education: of 2,710 hits, 19 studies were included, 18 of them on echocardiography or cardiac point-of-care ultrasound. Nurses were the learners in 4 studies. The results are mixed; AI-assisted image acquisition and simulation could support the start of echo training, but the evidence is limited, heterogeneous and mostly short-term.
 
 European Heart Journal - Imaging Methods and Practice · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=02j0am90jm
+In the archive: https://nursing-ai.org/en/article/02j0am90jm.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Writing Simulation Scenarios in Nursing Student Education: From Theory to Practice</title><link>https://openalex.org/works/W7255132318</link><guid isPermaLink="true">https://openalex.org/works/W7255132318</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>This Thai journal article explains how educators develop simulation scenarios for nursing students, based on the INACSL standards and the literature. It leads from learning objectives through scenario flow, prebriefing and debriefing to validation and pilot testing. It also contains a guide to using generative AI as a supporting tool and co-creator in scenario development.
 
 Kuakarun Journal of Nursing · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1r1zrak1hw
+In the archive: https://nursing-ai.org/en/article/1r1zrak1hw.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ 6 Peer-Review Studies in 6 Years: What the Evidence Shows on Mobility Analysis via App</title><link>https://lindera.de/de/blog/blog/blog/6-peer-review-studien-in-6-jahren-was-die-evidenz-zur-mobilit%C3%A4tsanalyse-per-app-zeigt</link><guid isPermaLink="true">https://lindera.de/de/blog/blog/blog/6-peer-review-studien-in-6-jahren-was-die-evidenz-zur-mobilit%C3%A4tsanalyse-per-app-zeigt</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>Lindera summarizes six peer-reviewed studies from 2020 to 2025 on its app-based mobility analysis. The studies examined the accuracy of gait measurement, the assessment of fall risk and the association of the risk score with later falls. According to the provider, none of the studies shows that the app prevents falls; further research is needed for that.
 
 Lindera – Blog · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=077ckm60nq
+In the archive: https://nursing-ai.org/en/article/077ckm60nq.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence in Nursing Education: A Critical Review</title><link>https://doi.org/10.9734/ajrnh/2026/v9i1447</link><guid isPermaLink="true">https://doi.org/10.9734/ajrnh/2026/v9i1447</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>A critical narrative review classifies the use of AI in nursing education, from chatbots to large language models. Controlled studies mostly show favorable short-term effects, but some show no advantage over conventional teaching; the evidence comes predominantly from small, short, single-site studies. AI can support targeted learning tasks, but claims of a transformation go beyond the available data.
 
 OpenAlex – KI + Pflege · Study · International · published 27 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=096b1t3019
+In the archive: https://nursing-ai.org/en/article/096b1t3019.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Artificial Intelligence Assisted Triage and Clinical Decision Support in Urgent Care Clinics: A Systematic Review of Diagnostic Accuracy, Patient Flow, and Safety Outcomes</title><link>https://doi.org/10.65759/d12ccc44</link><guid isPermaLink="true">https://doi.org/10.65759/d12ccc44</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>A systematic review of 13 studies examined AI-assisted triage and decision support in urgent care clinics. Symptom checkers matched nurse triage exactly in 33.9% and 53.7% of cases respectively, and 94.7% and 97.6% of recommendations were considered safe; over-triage reached 57.1% in one study. The tools mostly advise safely and cautiously, but an effect on waiting times in routine operation is not proven.
 
 OpenAlex – KI + Pflege · Study · International · published 30 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0sei49j179
+In the archive: https://nursing-ai.org/en/article/0sei49j179.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Preparing nurses for AI-enabled healthcare: A transformative education and lifelong learning framework for professional competency development</title><link>https://doi.org/10.65655/ocp.oj-tell.197</link><guid isPermaLink="true">https://doi.org/10.65655/ocp.oj-tell.197</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>A critical narrative review based on ten selected publications examines how nurses are prepared for AI in healthcare. It shows gaps between positive attitudes and actual competence, fragmented curricula and unequal access to continuing education. The proposed TACLL framework with six competency domains views AI competence as an ability that must be continually renewed, but it still needs empirical testing.
 
 Open Journal of Transformative Education &amp; Lifelong Learning · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0dkz3ii0qe
+In the archive: https://nursing-ai.org/en/article/0dkz3ii0qe.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ ARTIFICIAL INTELLIGENCE IN NURSING PRACTICE: OPPORTUNITIES, CHALLENGES AND IMPLICATIONS FOR PATIENT SAFETY –A NARRATIVE REVIEW</title><link>https://doi.org/10.5281/zenodo.25711303</link><guid isPermaLink="true">https://doi.org/10.5281/zenodo.25711303</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): A narrative review weighs the opportunities and risks of AI in nursing practice with regard to patient safety. Potential is seen in early detection of deterioration, decision support and workflows, but use is held back by few prospective evaluations, algorithmic bias, alarm fatigue and data protection issues. AI should complement nursing judgment, not replace it; this requires local validation, human oversight and ongoing monitoring.
 
 Zenodo (CERN European Organization for Nuclear Research) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0155sj81ee
+In the archive: https://nursing-ai.org/en/article/0155sj81ee.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Development and Effectiveness of EdTech and Generative AI-Based Education Programs for Nursing Students: An Integrative Literature Review</title><link>https://doi.org/10.23149/jdp.2026.5.4.307</link><guid isPermaLink="true">https://doi.org/10.23149/jdp.2026.5.4.307</guid><pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Education &amp; training</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>An integrative review summarizes 16 studies (2020–2026) on educational programs for nursing students using EdTech and generative AI such as ChatGPT. Positive effects are reported, for example on critical thinking, self-regulation, AI competence, self-efficacy and clinical competencies, although with a high selection bias. It is recommended to embed critical AI competence and bioethical principles in curricula and to evaluate them over the longer term.
 
 디지털정책학회지 · Study · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1454o791sl
+In the archive: https://nursing-ai.org/en/article/1454o791sl.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>The integration of artificial intelligence into anesthetic decision-making: a narrative review.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247865/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247865/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review summarizes how AI supports decisions in anesthesia before, during and after surgery, for example in airway prediction, depth of anesthesia, early warning of hypotension and the prediction of pain, nausea or delirium. Prospective validation, bias, integration into workflows, costs and legal issues slow implementation; improvements in patient-relevant outcomes are rarely demonstrated. AI is seen as a complement to, not a replacement for, anesthesiologists.
 
-Frontiers in medicine · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1v1jbw20ve
+Frontiers in Medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1v1jbw20ve.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Artificial intelligence for nutritional-care bottlenecks in gynecologic cancer: a structured narrative review from a nursing perspective.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246378/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246378/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Ethics, law &amp; trust</category><category>Research &amp; methods</category><description>A narrative review from a nursing perspective examined at which bottlenecks in nutritional care for patients with gynecologic cancers AI has already been used. Of eleven studies found, none was developed or externally validated in a gynecologic oncology cohort, and none measured effects on nursing workflows. AI-supported nutritional care is therefore considered unproven here.
 
-Frontiers in nutrition · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1xqadx80ax
+Frontiers in Nutrition · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1xqadx80ax.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>Extracting what patients need from portal messages across cardiovascular-kidney-metabolic stages</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
@@ -112,7 +151,7 @@ https://www.medrxiv.org/content/10.64898/2026.12.28.26371356v1?rss=1
 </guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): Researchers developed HEARD, a physician-validated pipeline based on large language models that extracts individual concerns from patient portal messages and groups them into topics. 55 million messages from Stanford Health Care (2009–2026) were analyzed, yielding 19,591,683 concerns from 603,327 patients. Five of the ten largest topic clusters concerned the organization of care, and the number of concerns per patient year nearly doubled between cardiovascular-kidney-metabolic stages 0 and 4.
 
 medRxiv – Health Informatics (Preprints) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0y6wzg60xb
+In the archive: https://nursing-ai.org/en/article/0y6wzg60xb.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules and zero-shot time-series models</title><link>
 https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1?rss=1
@@ -121,46 +160,11 @@ https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1?rss=1
 </guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>Preprint (not peer-reviewed): A compact AI model for continuous glucose monitoring (CGFM) was trained with data from 3,389 people from Fukui, Japan, and compared with simple personal rules and other time-series models. In Japan it predicted glucose values more accurately, but in 45 adults from the USA it was less accurate than Chronos-2. It also detected micro- and macrovascular complications in a Chinese cohort better than standard CGM metrics.
 
 medRxiv – Health Informatics (Preprints) · Preprint · International · published 28 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1amcqcs0sk
+In the archive: https://nursing-ai.org/en/article/1amcqcs0sk.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 <item><title>★ Diagnostic accuracy of EHR-based artificial intelligence and machine learning models for delirium prediction: a systematic review and meta-analysis.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247626/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247626/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A systematic review with meta-analysis evaluated 17 studies on AI and machine learning models that predict delirium based on electronic health records and were compared with standardized bedside delirium assessments. Pooled results showed a sensitivity of 0.735 and a specificity of 0.767; the summary AUROC was 0.843, although with marked heterogeneity between studies.
 
-Frontiers in medicine · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1bvc5pv0uz
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Machine learning prediction of postoperative delirium in gastric cancer patients.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246465/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246465/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>Using data from 477 patients after gastric cancer surgery, researchers compared seven machine learning methods for predicting postoperative delirium. XGBoost performed best (AUC 0.952 in the validation cohort); the most important predictors were psychiatric history, alcohol consumption and dementia. The model could identify high-risk patients for preventive measures but still needs external validation.
-
-Frontiers in oncology · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0o7c0d11gm
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice.</title><link>https://pubmed.ncbi.nlm.nih.gov/43247115/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43247115/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A mini-review examines whether AI-supported tools such as sensor toothbrushes, smartphone plaque analysis and chatbots change oral hygiene behavior. Studies show less plaque in the short term, but behavior changes were mostly self-reported; the studies were often small, shorter than six months and partly manufacturer-affiliated, and older people were hardly studied. Nurse-supported, combined models are considered a promising hypothesis that still needs to be tested.
-
-Frontiers in public health · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=10lr3w60st
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Development and external validation of an interpretable machine learning model to predict feeding intolerance in neonates: a multicenter retrospective study.</title><link>https://pubmed.ncbi.nlm.nih.gov/43246951/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43246951/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>Researchers developed an interpretable machine learning model that uses five routinely recorded features up to day 7 of life to predict whether neonates will miss the enteral feeding target on day 14. It was based on 639 neonates and externally validated in 191 infants from a second neonatal intensive care unit (AUC 0.798 internal, 0.762 external). The model could help identify infants whose feeding plan should be reviewed earlier.
-
-Frontiers in nutrition · Study · International · published 11 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0lqq47511o
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Preparing nurses for an artificial intelligence-enabled healthcare future: a framework for nursing education, digital competence and professional transformation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43245439/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43245439/</guid><pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Education &amp; training</category><category>Research &amp; methods</category><description>The article presents a framework for how nurses can be prepared for AI-supported healthcare through education and digital competencies. No abstract is available.
-
-Journal of research in nursing : JRN · Study · International · published 22 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1mtuvwb0k5
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>★ Feasibility and Client Acceptance of Conversational AI for Outbound Scheduling Calls in Home Aged Care: Mixed Methods Service Evaluation</title><link>https://aging.jmir.org/2026/1/e93655</link><guid isPermaLink="true">https://aging.jmir.org/2026/1/e93655</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate><category>Research &amp; methods</category><description>From August to November 2025, the Australian provider Silverchain trialed AI-driven calls in Western Australia for appointment confirmations, changes and cancellations in home care for older people. Of 570 clients, 86.8 percent remained in the pilot, 74.2 percent of calls delivered the message successfully, and complaints were below 0.5 percent. There were no short-term efficiency gains, and staff workload temporarily increased.
-
-JMIR Aging · Study · International · published 15 Dec 2026 · from the archive
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0c9j5pf1ea
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Assessing the reliability of LLM-generated phenotype-genotype associations through external validation.</title><link>https://pubmed.ncbi.nlm.nih.gov/43243076/</link><guid isPermaLink="true">https://pubmed.ncbi.nlm.nih.gov/43243076/</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Language models &amp; chatbots</category><category>Research &amp; methods</category><description>Four large language models generated 4,196 associations between phenotype and genotype, which were checked against genomic databases. 64.8 percent found strong or moderate confirmation, with less at the level of individual gene variants and for rare diseases; 12.0 percent of the documented associations were false positives. The models can provide candidates but require careful validation.
-
-Journal of the American Medical Informatics Association · Study · International · published 26 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=1t2lq560w9
-Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
-<item><title>Beyond Complete Blood Counts: Integrating Advanced Hematological Indices, Inflammatory Biomarkers, and Machine Learning for Early Disease Risk Prediction</title><link>https://doi.org/10.70957/1658-9823.1209</link><guid isPermaLink="true">https://doi.org/10.70957/1658-9823.1209</guid><pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate><category>Documentation &amp; administration</category><category>Nursing practice &amp; patient safety</category><category>Research &amp; methods</category><description>A narrative review summarises literature from 2017 to 2025 on how advanced blood count indices, inflammatory markers and machine learning could contribute to early risk prediction for cancer, infections and ageing. The associations are consistent but nonspecific, and the ML models were rarely validated prospectively. The authors recommend a cautious introduction in which nurses are involved in follow-up and communication.
-
-Saudi Toxicology Journal · Study · International · published 23 Dec 2026
-In the archive: https://ki-pflege.github.io/pflege-ki-digest/?lang=en&amp;id=0nnox0s0m3
+Frontiers in Medicine · Study · International · published 11 Dec 2026
+In the archive: https://nursing-ai.org/en/article/1bvc5pv0uz.html
 Summary automatically translated from German (Claude). The linked original is authoritative.</description></item>
 </channel></rss>
